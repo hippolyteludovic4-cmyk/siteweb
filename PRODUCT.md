@@ -19,7 +19,7 @@ Quatre publics confirmés, tous à servir :
 - **Entreprises et groupes** (comités d'entreprise, séminaires, associations) qui organisent une sortie collective.
 - **Prestataires à recruter** : guides, hébergeurs et acteurs locaux qui peuvent proposer leurs offres sur la plateforme.
 
-Ordre de priorité entre ces publics : non décidé.
+Priorité fixée par la charte graphique : **cœur de cible, les 18-35 ans qui vivent en Guyane** (« Ce week-end, on part où ? »), puis les visiteurs déjà sur place, puis ceux qui préparent leur voyage depuis les Antilles, l'Hexagone ou l'étranger (à rassurer et à inspirer). Site en français et en anglais.
 
 ## Product Purpose
 
@@ -54,20 +54,26 @@ Confirmé par le propriétaire, face à GetYourGuide, Airbnb ou le contact direc
 - Existant à conserver : réservation et paiement en ligne, comptes clients, favoris, cartes cadeaux, inscription et tableau de bord prestataires, blog, newsletter, bandeau de consentement cookies.
 - **Nouvelle fonctionnalité demandée : proposition de date par le client.** Un client peut proposer ses propres dates pour une activité ou un hébergement. Non décidé : si la proposition passe par le prestataire qui accepte ou refuse, par l'équipe Tropixory, ou par les deux ; et si elle concerne toutes les offres ou seulement certaines.
 - Le référencement existant doit être préservé : adresses des pages conservées ou redirigées.
-- Canaux de contact à mettre en avant : non décidés.
+- Canaux de contact à mettre en avant : non décidés. Adresse officielle connue : contact@tropixory.com.
+- La charte range les activités en **huit rayons** (Fleuve, Forêt, Faune, Mer & îles, Culture, Saveurs, Sensations, Espace), différents des catégories actuelles : le passage demandera des redirections pour ne pas perdre le référencement.
 
 ## Brand Commitments
 
-- **Le logo Tropixory est conservé** (demande du propriétaire).
-- **Une nouvelle charte graphique existe** (annoncée par le propriétaire, pas encore transmise). Dès réception, elle fait autorité sur les couleurs, typographies et usages du logo ; aucune direction visuelle ne se décide avant.
-- Nom : Tropixory. Le site vouvoie le visiteur.
-- Valeurs affichées : tourisme responsable et durable, respect de l'environnement et des communautés locales, valorisation des savoir-faire traditionnels, développement local.
+**La charte graphique v1 (novembre 2026) fait autorité** : `docs/charte/charte-graphique-tropixory-v1.pdf`, résumée dans `docs/charte/README.md`.
+
+- Concept : **l'univers du voyage**. Chaque activité est un départ : carte d'embarquement, passeport et tampons, étiquette de bagage, tableau des départs. Signature : « Ta story commence ici. » (Tropixory = tropique + story).
+- Promesse : « Toutes les aventures de Guyane, testées et approuvées, à réserver au même endroit. » Garantie : chaque activité proposée a été testée par l'équipe.
+- Personnalité : authentique, aventure, nature, chaleureux. Enthousiaste mais jamais naïve ; proche mais jamais vulgaire ; experte mais jamais donneuse de leçons ; aventurière mais jamais imprudente.
+- **Ton : on tutoie**, comme un ami d'ici qui a déjà fait la sortie. On raconte ce qu'on a vécu, on parle voyage (on embarque, on ne réserve pas), on est précis (lieu, durée, pour qui), on emploie et explique les mots d'ici (carbet, dégrad, layon, pripri).
+- **Le logo est conservé tel qu'il a été dessiné** : symbole des arches et logotype rond, quatre versions, six façons de le poser, zone de protection, interdits.
+- Couleurs, typographies, composants (vignette-billet, boutons, étiquettes de rayon, note) et règles photo : voir le résumé de la charte.
 
 ## Evidence on Hand
 
 - Photos réelles des activités et des lieux, fournies par les prestataires.
 - Un témoignage client affiché sur l'accueil (Excursion sur le lac de Petit Saut).
 - Logos Hiscox, APST et Atout France affichés sur le site actuel.
+- Les avis, notes et chiffres visibles dans la charte (4,8 · 126 avis, 142 publications, 8,6 k abonnés, « il reste 4 places ») sont des exemples de mise en page, pas des données.
 - Non confirmé : avis clients en ligne, chiffres (prestataires, voyageurs), réalité des partenariats affichés, photos professionnelles libres de droits. Tant qu'ils ne sont pas confirmés, aucun avis, chiffre ou partenaire ne doit être ajouté ou inventé.
 
 ## Product Principles
