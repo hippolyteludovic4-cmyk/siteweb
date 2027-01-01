@@ -30,6 +30,7 @@ Dernière mise à jour : 1er janvier 2027
 - [ ] Accès de Claude à la copie de test : mot de passe d'application WordPress, ajouté via le formulaire sécurisé (jamais dans la conversation)
 - [x] Cadrage produit : `PRODUCT.md` écrit avec `/impeccable init`
 - [ ] Points encore ouverts dans `PRODUCT.md` : priorité entre les publics, preuves réelles (avis, chiffres, partenaires), canaux de contact, fonctionnement de la proposition de date
+- [ ] **À faire par l'utilisateur** : transmettre la nouvelle charte graphique (PDF ou images, logo en SVG ou PNG, fichiers de police si personnalisées)
 - [ ] Spécification de la refonte avec EGM (pages, fonctionnalités dont la proposition de date, redirections)
 - [ ] Maquettes ordinateur **et** mobile présentées et validées par l'utilisateur, page par page, avant toute construction
 

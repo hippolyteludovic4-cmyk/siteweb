@@ -59,6 +59,7 @@ Confirmé par le propriétaire, face à GetYourGuide, Airbnb ou le contact direc
 ## Brand Commitments
 
 - **Le logo Tropixory est conservé** (demande du propriétaire).
+- **Une nouvelle charte graphique existe** (annoncée par le propriétaire, pas encore transmise). Dès réception, elle fait autorité sur les couleurs, typographies et usages du logo ; aucune direction visuelle ne se décide avant.
 - Nom : Tropixory. Le site vouvoie le visiteur.
 - Valeurs affichées : tourisme responsable et durable, respect de l'environnement et des communautés locales, valorisation des savoir-faire traditionnels, développement local.
 
