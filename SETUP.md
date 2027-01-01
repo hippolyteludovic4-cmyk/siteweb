@@ -24,8 +24,11 @@ Dernière mise à jour : 1er janvier 2027
 - Site actuel : WordPress + Elementor + WooCommerce (réservations, paiement, espace prestataires multi-vendeurs)
 - Objectifs : site plus moderne et agréable, plus de demandes de contact, image plus professionnelle, plus rapide, mieux référencé
 - À conserver : le logo
-- [ ] Choisir l'approche de la refonte (dans WordPress, façade moderne au-dessus de WordPress, ou reconstruction complète)
-- [ ] Obtenir un accès au site (copie de test ou administrateur) selon l'approche choisie
+- [x] Approche choisie : refonte dans WordPress (on garde WooCommerce, les réservations et l'espace prestataires ; on refait le design et on allège le site)
+- [x] Propriétaire du site : l'utilisateur
+- [ ] **À faire par l'utilisateur** : créer une copie de test (staging) du site chez l'hébergeur, ou avec l'extension WP Staging, et indiquer le nom de l'hébergeur
+- [ ] Accès de Claude à la copie de test : mot de passe d'application WordPress, ajouté via le formulaire sécurisé (jamais dans la conversation)
+- [ ] Cadrage : `/impeccable init` → `PRODUCT.md`, puis spécification de la refonte avec EGM
 
 ## À faire
 
