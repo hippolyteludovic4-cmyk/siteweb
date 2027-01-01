@@ -15,6 +15,7 @@ Dernière mise à jour : 1er janvier 2027
   - anthropics/claude-plugins-official (claude-code-setup) : `claude-automation-recommender`
   - heydamir/unslop : `unslop` (licence CC BY 4.0 : créditer Damir Sokolovsky ; captures et vidéos « story » nécessitent Playwright et ffmpeg)
   - DietrichGebert/ponytail : `ponytail`, `ponytail-review`, `ponytail-audit`, `ponytail-task-to-pr`, `ponytail-help`, `ponytail-debt`, `ponytail-gain` (hooks du plugin non installés)
+- [x] Plugin google/elephant-goldfish-model (`egm`, 9 skills et 10 agents) déclaré dans `.claude/settings.json`. Il s'installe comme plugin, pas comme copie dans `.claude/skills/`. Si `/egm` est absent dans une nouvelle session : `claude plugin install egm@egm --scope project`
 
 ## À faire
 
