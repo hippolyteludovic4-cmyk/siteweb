@@ -7,12 +7,13 @@ Dernière mise à jour : 1er janvier 2027
 ## Fait
 
 - [x] Dépôt GitHub `siteweb` créé
-- [x] Skills Claude installés dans `.claude/skills/` (20 skills, 4 agents)
+- [x] Skills Claude installés dans `.claude/skills/` (21 skills, 4 agents)
   - ibelick/ui-skills : `baseline-ui`, `fixing-accessibility`, `fixing-metadata`, `fixing-motion-performance`, `improve-ui`, `create-design-md`, `component-canvas`, `ui-skills-root`
   - pbakaus/impeccable : `impeccable` et ses 4 agents (hooks automatiques non activés)
   - nextlevelbuilder/ui-ux-pro-max : `ui-ux-pro-max`, `design`, `design-system`, `brand`, `banner-design`, `slides`, `ui-styling`
   - microsoft/playwright : `playwright-cli`, `playwright-trace`, `playwright-component-testing`
   - anthropics/claude-plugins-official (claude-code-setup) : `claude-automation-recommender`
+  - heydamir/unslop : `unslop` (licence CC BY 4.0 : créditer Damir Sokolovsky ; captures et vidéos « story » nécessitent Playwright et ffmpeg)
 
 ## À faire
 
