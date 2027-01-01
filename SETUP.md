@@ -28,7 +28,9 @@ Dernière mise à jour : 1er janvier 2027
 - [x] Propriétaire du site : l'utilisateur
 - [ ] **À faire par l'utilisateur** : créer une copie de test (staging) du site chez l'hébergeur, ou avec l'extension WP Staging, et indiquer le nom de l'hébergeur
 - [ ] Accès de Claude à la copie de test : mot de passe d'application WordPress, ajouté via le formulaire sécurisé (jamais dans la conversation)
-- [ ] Cadrage : `/impeccable init` → `PRODUCT.md`, puis spécification de la refonte avec EGM
+- [x] Cadrage produit : `PRODUCT.md` écrit avec `/impeccable init`
+- [ ] Points encore ouverts dans `PRODUCT.md` : priorité entre les publics, preuves réelles (avis, chiffres, partenaires), canaux de contact, fonctionnement de la proposition de date
+- [ ] Spécification de la refonte avec EGM (pages, fonctionnalités dont la proposition de date, redirections)
 - [ ] Maquettes ordinateur **et** mobile présentées et validées par l'utilisateur, page par page, avant toute construction
 
 ## À faire
