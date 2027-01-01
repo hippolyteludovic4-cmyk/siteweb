@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tropixory · Toutes les aventures de Guyane, testées et approuvées</title>
+<meta name="description" content="Activités et hébergements en Guyane, testés par l'équipe Tropixory. Pirogue, forêt, îles, culture : choisis ton départ et réserve au même endroit.">
+<style>
+@font-face{font-family:Outfit;src:url(assets/fonts/outfit.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Carlito;src:url(assets/fonts/carlito-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Carlito;src:url(assets/fonts/carlito-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Anton;src:url(assets/fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Material Symbols Rounded";src:url(assets/fonts/symbols.woff2) format("woff2");font-display:block}
+
+:root{
+  --blanc:#fff; --canopee:#0F4031; --feuille:#DCEBE3; --nuit:#0B1F18; --orange:#F95A39; --gris:#6B7670;
+  --canopee-2:#174d3c; --ligne:#d3e2da;
+  --r-lg:28px; --r-md:20px; --r-sm:14px;
+  --ombre:0 18px 40px -18px rgba(11,31,24,.35);
+  --max:1240px;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Carlito,Calibri,sans-serif;font-size:18px;line-height:1.5;color:var(--nuit);background:var(--blanc)}
+::selection{background:var(--feuille);color:var(--canopee)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
+h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+.ico{font-family:"Material Symbols Rounded";font-weight:500;font-size:22px;line-height:1;font-variation-settings:"FILL" 1;display:inline-block;vertical-align:middle;user-select:none}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:40px}
+.code{font-family:Anton,sans-serif;letter-spacing:.01em;line-height:1}
+.btn{font-family:Outfit,sans-serif;font-weight:700;font-size:17px;display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:14px 26px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s cubic-bezier(.2,.8,.2,1),background-color .2s}
+.btn-o{background:var(--orange);color:#fff}
+.btn-o:hover{background:#e84a2a;transform:translateY(-1px)}
+.btn-c{border-color:var(--canopee);color:var(--canopee);background:transparent}
+.btn-c:hover{background:var(--feuille)}
+.btn-w{border-color:#fff;color:#fff}
+.link{font-family:Outfit,sans-serif;font-weight:600;color:var(--canopee);text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+.link:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* En-tête */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid #e7efeb}
+.top .wrap{display:flex;align-items:center;gap:32px;height:80px}
+.logo{display:block;width:170px;color:var(--canopee)}
+.logo svg{display:block;width:100%;height:auto;fill:currentColor}
+.nav{display:flex;gap:28px;margin-left:auto;font-family:Outfit,sans-serif;font-weight:500;font-size:16px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--canopee);text-decoration:underline;text-underline-offset:6px}
+.top-actions{display:flex;align-items:center;gap:14px}
+.wa{display:inline-flex;align-items:center;gap:6px;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;text-decoration:none;color:var(--canopee)}
+.lang{font-family:Outfit,sans-serif;font-size:14px;font-weight:600;color:var(--gris);text-decoration:none}
+.burger{display:none;background:none;border:0;color:var(--canopee);padding:6px}
+.burger .ico{font-size:30px}
+
+/* Héros */
+.hero{background:var(--canopee);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22150%22%20height%3D%2296%22%20viewBox%3D%220%200%20150%2096%22%3E%3Cg%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.055%22%3E%3Cg%20transform%3D%22translate%2810%208%29%20scale%281.35%29%22%3E%3Cpath%20d%3D%22M18.762%2C14.469A19.743%2C19.743%2C0%2C0%2C0%2C1.635%2C4.29Q.81%2C4.29%2C0%2C4.36V9.1a14.9%2C14.9%2C0%2C0%2C1%2C1.635-.09%2C15.412%2C15.412%2C0%2C0%2C1%2C14.7%2C11.453A19.484%2C19.484%2C0%2C0%2C0%2C1.9%2C13.993c-.64%2C0-1.271.034-1.9.094v4.744a14.939%2C14.939%2C0%2C0%2C1%2C1.9-.121A15.361%2C15.361%2C0%2C0%2C1%2C16.274%2C29.156h4.944A15.352%2C15.352%2C0%2C0%2C1%2C35.537%2C18.872a14.83%2C14.83%2C0%2C0%2C1%2C2%2C.136V14.26a19.2%2C19.2%2C0%2C0%2C0-2-.105A19.484%2C19.484%2C0%2C0%2C0%2C21.1%2C20.622%2C15.411%2C15.411%2C0%2C0%2C1%2C35.8%2C9.168a14.817%2C14.817%2C0%2C0%2C1%2C1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736%2C19.736%2C0%2C0%2C0%2C18.762%2C14.469Z%22%20transform%3D%22translate%280%20-4.242%29%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2885%2056%29%20scale%281.35%29%22%3E%3Cpath%20d%3D%22M18.762%2C14.469A19.743%2C19.743%2C0%2C0%2C0%2C1.635%2C4.29Q.81%2C4.29%2C0%2C4.36V9.1a14.9%2C14.9%2C0%2C0%2C1%2C1.635-.09%2C15.412%2C15.412%2C0%2C0%2C1%2C14.7%2C11.453A19.484%2C19.484%2C0%2C0%2C0%2C1.9%2C13.993c-.64%2C0-1.271.034-1.9.094v4.744a14.939%2C14.939%2C0%2C0%2C1%2C1.9-.121A15.361%2C15.361%2C0%2C0%2C1%2C16.274%2C29.156h4.944A15.352%2C15.352%2C0%2C0%2C1%2C35.537%2C18.872a14.83%2C14.83%2C0%2C0%2C1%2C2%2C.136V14.26a19.2%2C19.2%2C0%2C0%2C0-2-.105A19.484%2C19.484%2C0%2C0%2C0%2C21.1%2C20.622%2C15.411%2C15.411%2C0%2C0%2C1%2C35.8%2C9.168a14.817%2C14.817%2C0%2C0%2C1%2C1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736%2C19.736%2C0%2C0%2C0%2C18.762%2C14.469Z%22%20transform%3D%22translate%280%20-4.242%29%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");background-size:150px 96px;opacity:1;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-block:64px 72px}
+.hero h1{font-size:clamp(44px,5vw,70px);font-weight:700}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero .lead{font-size:21px;color:#d9e8e0;margin:22px 0 34px;max-width:32ch}
+.search{background:#fff;border-radius:999px;display:flex;align-items:center;padding:8px;gap:4px;box-shadow:var(--ombre);max-width:640px}
+.field:first-child{flex:1.5}
+.field{flex:1;display:flex;flex-direction:column;padding:6px 18px;border-right:1px solid #e3ece7;min-width:0}
+.field:last-of-type{border-right:0}
+.field label{font-family:Outfit,sans-serif;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--canopee)}
+.field input{border:0;font:inherit;font-size:16px;color:var(--nuit);background:transparent;padding:2px 0;min-width:0;outline:none}
+.field input::placeholder{color:#58655f}
+.search .btn{padding:16px 26px}
+.hero-note{margin-top:18px;font-size:16px;color:#cfe1d7}
+.hero-note .ico{margin-right:6px;vertical-align:-5px}
+.hero-note a{white-space:nowrap}
+.hero-note a{color:#fff;font-weight:700;text-underline-offset:3px}
+
+.hero-visual{position:relative;padding-bottom:70px}
+.hero-photo{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/3.7;box-shadow:var(--ombre)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-visual .pass{position:absolute;left:-48px;right:36px;bottom:0}
+.hero-credit{position:absolute;top:16px;right:16px;background:rgba(11,31,24,.7);color:#fff;font-size:14px;padding:6px 12px;border-radius:999px}
+
+/* Carte d'embarquement */
+.pass{display:grid;grid-template-columns:1fr 120px;background:#fff;color:var(--nuit);border-radius:var(--r-md);box-shadow:0 24px 50px -20px rgba(0,0,0,.5);position:relative}
+.pass-main{padding:20px 24px 18px;min-width:0}
+.pass-stub{background:var(--feuille);border-radius:0 var(--r-md) var(--r-md) 0;border-left:2px dashed #9dbfae;padding:20px 16px;display:flex;flex-direction:column;justify-content:space-between;color:var(--canopee)}
+.pass::before,.pass::after{content:"";position:absolute;right:111px;width:18px;height:18px;border-radius:50%;background:var(--canopee)}
+.pass::before{top:-9px}.pass::after{bottom:-9px}
+.pass-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.pass-head svg{width:88px;fill:var(--canopee)}
+.pass-head .tag{white-space:nowrap;font-size:10px}
+.tag{font-family:Outfit,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--canopee)}
+.route{display:flex;align-items:center;gap:12px}
+.route .code{font-size:44px;color:var(--nuit)}
+.route .dash{flex:1;border-top:2px dashed #9fb3a9;position:relative;height:0}
+.route .dash .ico{position:absolute;left:50%;top:50%;transform:translate(-50%,-55%);background:#fff;padding:0 6px;color:var(--canopee);font-size:26px}
+.route small{display:block;font-size:13px;color:var(--gris);margin-top:2px}
+.pass-title{font-family:Outfit,sans-serif;font-weight:600;font-size:17px;color:var(--canopee);margin:10px 0 12px}
+.pass-meta{display:grid;grid-template-columns:repeat(3,auto);gap:4px 22px;justify-content:start}
+.pass-meta dt{font-family:Outfit,sans-serif;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
+.pass-meta dd{font-family:Outfit,sans-serif;font-weight:600;font-size:16px}
+.stub-price{font-family:Outfit,sans-serif;font-size:13px;color:var(--canopee)}
+.stub-price b{display:block;font-size:26px;font-weight:700;letter-spacing:-.02em}
+.barcode{height:34px;background:repeating-linear-gradient(90deg,var(--canopee) 0 2px,transparent 2px 4px,var(--canopee) 4px 5px,transparent 5px 8px,var(--canopee) 8px 11px,transparent 11px 12px)}
+
+/* Sections */
+section{padding-block:96px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(32px,3.6vw,48px);font-weight:700}
+.sec-head p{color:#3c4a44;max-width:46ch;margin-top:10px}
+
+/* Rayons */
+.rayons{padding-block:56px 0}
+.rayon-list{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.rayon{display:inline-flex;align-items:center;gap:9px;padding:7px 16px 7px 7px;white-space:nowrap;border:1.5px solid var(--ligne);border-radius:999px;text-decoration:none;font-family:Outfit,sans-serif;font-weight:600;font-size:16px;transition:background-color .2s,border-color .2s}
+.rayon .ico{width:34px;height:34px;border-radius:50%;background:var(--canopee);color:#fff;display:grid;place-items:center;font-size:21px}
+.rayon small{font-family:Carlito,sans-serif;font-weight:400;color:var(--gris);font-size:15px}
+.rayon:hover{border-color:var(--canopee);background:var(--feuille)}
+.rayon[aria-current]{background:var(--canopee);border-color:var(--canopee);color:#fff}
+.rayon[aria-current] .ico{background:#fff;color:var(--orange)}
+.rayon[aria-current] small{color:#cfe1d7}
+
+/* Vignettes-billets */
+.tickets{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.ticket{background:#fff;border-radius:var(--r-md);border:1px solid #e3ece7;overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.ticket:hover{transform:translateY(-4px);box-shadow:var(--ombre)}
+.t-photo{position:relative;aspect-ratio:4/3.2;overflow:hidden}
+.t-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.chip{position:absolute;left:12px;top:12px;background:#fff;border-radius:999px;padding:6px 12px 6px 8px;font-family:Outfit,sans-serif;font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center}
+.chip .ico{font-size:18px;color:var(--canopee)}
+.fav{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;background:#fff;border:0;display:grid;place-items:center;color:var(--canopee);cursor:pointer}
+.fav .ico{font-variation-settings:"FILL" 0;font-size:21px}
+.t-body{padding:16px 18px 14px;flex:1;display:flex;flex-direction:column}
+.t-route{display:flex;align-items:center;gap:8px}
+.t-route .code{font-size:26px}
+.t-route .dash{flex:1;border-top:2px dashed #b3c6bc;position:relative}
+.t-route .dash .ico{position:absolute;left:50%;top:50%;transform:translate(-50%,-55%);background:#fff;padding:0 4px;font-size:20px;color:var(--canopee)}
+.t-body h3{font-size:20px;font-weight:600;margin:12px 0 6px;letter-spacing:-.02em;line-height:1.2}
+.t-body h3 a{text-decoration:none}
+.t-body h3 a::after{content:"";position:absolute;inset:0}
+.t-meta{font-size:15px;color:var(--gris)}
+.t-stub{margin-top:auto;padding-top:14px;border-top:2px dashed #cddcd4;display:flex;justify-content:space-between;align-items:center;position:relative}
+.t-stub::before,.t-stub::after{content:"";position:absolute;top:-10px;width:18px;height:18px;border-radius:50%;background:#fff;border:1px solid #e3ece7}
+.t-stub::before{left:-28px}.t-stub::after{right:-28px}
+.t-price{font-size:15px;color:var(--gris)}
+.t-price b{font-family:Outfit,sans-serif;color:var(--nuit);font-size:18px}
+.t-stub .btn{padding:9px 18px;font-size:15px;position:relative;z-index:1}
+
+/* Testé par l'équipe */
+.teste{background:var(--feuille)}
+.teste .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.teste-photo{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:5/4;position:relative}
+.teste-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.stamp{position:absolute;right:22px;bottom:22px;width:132px;height:132px;border-radius:50%;border:3px solid #fff;color:#fff;display:grid;place-items:center;text-align:center;transform:rotate(-8deg);background:rgba(15,64,49,.82)}
+.stamp span:not(.ico){font-family:Outfit,sans-serif;font-weight:700;font-size:15px;line-height:1.15;letter-spacing:.04em;text-transform:uppercase}
+.stamp-sym{display:block;width:44px;margin:0 auto 6px}.stamp-sym svg{display:block;width:100%;fill:var(--orange)}
+.teste h2{font-size:clamp(32px,3.6vw,48px);font-weight:700;color:var(--canopee)}
+.teste .intro{margin:16px 0 30px;color:#2b3a33;max-width:46ch}
+.steps{list-style:none;padding:0;display:grid;gap:0;border-top:1px solid #b9d3c6}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:4px 14px;padding:18px 0;border-bottom:1px solid #b9d3c6}
+.steps .n{font-family:Outfit,sans-serif;font-weight:700;font-size:30px;color:var(--canopee);line-height:1;grid-row:span 2}
+.steps b{font-family:Outfit,sans-serif;font-size:19px;color:var(--canopee)}
+.steps p{color:#2b3a33;font-size:17px}
+
+/* Propose ta date */
+.date .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.date h2{font-size:clamp(32px,3.6vw,48px);font-weight:700}
+.date h2 em{font-style:normal;color:var(--orange)}
+.date .intro{margin:16px 0 26px;color:#3c4a44;max-width:44ch}
+.how{list-style:none;padding:0;display:flex;flex-direction:column;gap:14px}
+.how li{display:flex;gap:14px;align-items:center;font-size:17px}
+.how .ico{width:42px;height:42px;flex:none;border-radius:50%;background:var(--feuille);color:var(--canopee);display:grid;place-items:center}
+.propose{background:var(--feuille);border-radius:var(--r-lg);padding:32px}
+.propose-card{background:#fff;border-radius:var(--r-md);padding:26px;box-shadow:0 10px 30px -18px rgba(11,31,24,.35)}
+.propose-card h3{font-size:22px;font-weight:600;margin-bottom:18px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+.f label{font-family:Outfit,sans-serif;font-weight:600;font-size:14px;color:var(--canopee)}
+.f .in{border:1.5px solid #c9dad1;border-radius:var(--r-sm);padding:12px 14px;font:inherit;font-size:16px;color:var(--nuit);background:#fff;display:flex;align-items:center;gap:10px}
+.f .in .ico{color:var(--canopee);font-size:20px}
+.f .hint{font-size:14px;color:var(--gris)}
+.propose-card .btn{margin-top:20px;width:100%;justify-content:center}
+.cal{display:flex;gap:8px;margin-top:4px}
+.day{flex:1;border:1.5px solid #c9dad1;border-radius:12px;text-align:center;padding:8px 0;font-family:Outfit,sans-serif;font-size:13px;color:var(--gris)}
+.day b{display:block;font-size:19px;color:var(--nuit)}
+.day.off{background:repeating-linear-gradient(135deg,#eef3f0 0 6px,#fff 6px 12px);color:#5f6b65}
+.day.off b{color:#5f6b65}
+.day.pick{background:var(--canopee);border-color:var(--canopee);color:#cfe1d7}
+.day.pick b{color:#fff}
+
+/* Tableau des départs */
+.board-sec{padding-top:0}
+.board{background:var(--nuit);color:#fff;border-radius:var(--r-lg);padding:48px 56px;position:relative;overflow:hidden}
+.board-top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.board h2{font-size:clamp(30px,3.2vw,44px);font-weight:700}
+.board-top p{color:#b8cbc1;margin-top:8px;max-width:44ch}
+.board .tag{color:var(--orange)}
+.rows{list-style:none;padding:0}
+.row{display:grid;grid-template-columns:270px 1fr auto;gap:28px;align-items:center;padding:20px 0;border-top:1px solid #23392f}
+.flap{display:flex;gap:4px}
+.flap span{font-family:Anton,sans-serif;font-size:22px;width:26px;height:36px;display:grid;place-items:center;background:#14302a;border-radius:5px;position:relative;color:#fff}
+.flap span::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid #0b1f18}
+.row-txt b{font-family:Outfit,sans-serif;font-size:20px;display:block}
+.row-txt span{color:#b8cbc1;font-size:16px}
+.row .status{font-family:Outfit,sans-serif;font-weight:600;font-size:14px;color:var(--orange);margin-right:18px}
+.row-act{display:flex;align-items:center}
+.row .btn{padding:11px 20px;font-size:15px}
+.board-foot{margin-top:26px;padding-top:22px;border-top:1px solid #23392f;display:flex;gap:32px;flex-wrap:wrap;color:#b8cbc1;font-size:16px}
+.board-foot a{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.board-foot a .ico{color:var(--orange)}
+
+/* Pied de page */
+.foot{background:var(--canopee);color:#d9e8e0;position:relative;overflow:hidden}
+.foot::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22150%22%20height%3D%2296%22%20viewBox%3D%220%200%20150%2096%22%3E%3Cg%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.055%22%3E%3Cg%20transform%3D%22translate%2810%208%29%20scale%281.35%29%22%3E%3Cpath%20d%3D%22M18.762%2C14.469A19.743%2C19.743%2C0%2C0%2C0%2C1.635%2C4.29Q.81%2C4.29%2C0%2C4.36V9.1a14.9%2C14.9%2C0%2C0%2C1%2C1.635-.09%2C15.412%2C15.412%2C0%2C0%2C1%2C14.7%2C11.453A19.484%2C19.484%2C0%2C0%2C0%2C1.9%2C13.993c-.64%2C0-1.271.034-1.9.094v4.744a14.939%2C14.939%2C0%2C0%2C1%2C1.9-.121A15.361%2C15.361%2C0%2C0%2C1%2C16.274%2C29.156h4.944A15.352%2C15.352%2C0%2C0%2C1%2C35.537%2C18.872a14.83%2C14.83%2C0%2C0%2C1%2C2%2C.136V14.26a19.2%2C19.2%2C0%2C0%2C0-2-.105A19.484%2C19.484%2C0%2C0%2C0%2C21.1%2C20.622%2C15.411%2C15.411%2C0%2C0%2C1%2C35.8%2C9.168a14.817%2C14.817%2C0%2C0%2C1%2C1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736%2C19.736%2C0%2C0%2C0%2C18.762%2C14.469Z%22%20transform%3D%22translate%280%20-4.242%29%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2885%2056%29%20scale%281.35%29%22%3E%3Cpath%20d%3D%22M18.762%2C14.469A19.743%2C19.743%2C0%2C0%2C0%2C1.635%2C4.29Q.81%2C4.29%2C0%2C4.36V9.1a14.9%2C14.9%2C0%2C0%2C1%2C1.635-.09%2C15.412%2C15.412%2C0%2C0%2C1%2C14.7%2C11.453A19.484%2C19.484%2C0%2C0%2C0%2C1.9%2C13.993c-.64%2C0-1.271.034-1.9.094v4.744a14.939%2C14.939%2C0%2C0%2C1%2C1.9-.121A15.361%2C15.361%2C0%2C0%2C1%2C16.274%2C29.156h4.944A15.352%2C15.352%2C0%2C0%2C1%2C35.537%2C18.872a14.83%2C14.83%2C0%2C0%2C1%2C2%2C.136V14.26a19.2%2C19.2%2C0%2C0%2C0-2-.105A19.484%2C19.484%2C0%2C0%2C0%2C21.1%2C20.622%2C15.411%2C15.411%2C0%2C0%2C1%2C35.8%2C9.168a14.817%2C14.817%2C0%2C0%2C1%2C1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736%2C19.736%2C0%2C0%2C0%2C18.762%2C14.469Z%22%20transform%3D%22translate%280%20-4.242%29%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");background-size:150px 96px}
+.foot .wrap{position:relative;padding-block:72px 36px}
+.foot-top{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:40px}
+.foot .logo{color:#fff;width:180px;margin-bottom:22px}
+.foot .sign{font-family:Outfit,sans-serif;font-weight:700;font-size:36px;color:#fff;letter-spacing:-.03em;line-height:1.05}
+.news{margin-top:22px;display:flex;background:#fff;border-radius:999px;padding:6px;max-width:380px}
+.news input{flex:1;border:0;font:inherit;font-size:16px;padding:0 16px;outline:none;min-width:0;border-radius:999px}
+.news .btn{padding:10px 18px;font-size:15px}
+.foot h3{font-size:16px;font-weight:600;color:#fff;margin-bottom:14px;letter-spacing:0}
+.foot ul{list-style:none;padding:0;display:grid;gap:8px;font-size:16px}
+.foot ul a{text-decoration:none}
+.foot ul a:hover{color:#fff;text-decoration:underline}
+.foot-bot{margin-top:56px;padding-top:22px;border-top:1px solid #2a5a4a;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:15px;color:#b8cfc3}
+.social{display:flex;gap:18px}
+.social a{text-decoration:none}
+
+/* Mobile */
+@media (max-width:1024px){
+  .nav,.wa-label{display:none}
+  .tickets{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap,.teste .wrap,.date .wrap{grid-template-columns:1fr;gap:48px}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .wrap{padding-inline:20px}
+  .top .wrap{height:64px;gap:12px}
+  .logo{width:132px}
+  .top-actions{margin-left:auto;gap:6px}
+  .top-actions .btn{padding:9px 16px;font-size:15px}
+  .lang{display:none}
+  .burger{display:block}
+  .hero .wrap{padding-block:40px 56px;gap:36px}
+  .hero h1{font-size:40px}
+  .hero .lead{font-size:18px;margin:16px 0 24px}
+  .search{flex-direction:column;align-items:stretch;border-radius:var(--r-md);padding:8px}
+  .field{border-right:0;border-bottom:1px solid #e3ece7;padding:10px 12px}
+  .field:last-of-type{border-bottom:0}
+  .search .btn{justify-content:center;margin-top:4px}
+  .hero-visual{padding-bottom:96px}
+  .hero-photo{aspect-ratio:4/3.4}
+  .hero-visual .pass{left:10px;right:10px}
+  .pass{grid-template-columns:1fr 92px}
+  .pass::before,.pass::after{right:83px}
+  .pass-main{padding:16px 16px 14px}
+  .route .code{font-size:34px}
+  .pass-head .tag{display:none}
+  .pass-head svg{width:92px}
+  .pass-meta{grid-template-columns:repeat(3,auto);gap:2px 14px}
+  .pass-meta dd{font-size:14px;white-space:nowrap}
+  .pass-meta div:first-child{display:none}
+  .pass-meta{grid-template-columns:repeat(2,auto)}
+  .pass-stub{padding:16px 10px}
+  .stub-price b{font-size:21px}
+  section{padding-block:64px}
+  .rayons{padding-block:40px 0}
+  .rayon-list{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:2px 20px 8px;scrollbar-width:none}
+  .rayon{flex:none}
+  .sec-head{flex-direction:column;align-items:start;margin-bottom:24px}
+  .tickets{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:4px 20px 12px;gap:14px;scrollbar-width:none}
+  .ticket{flex:0 0 82%;scroll-snap-align:start}
+  .teste .wrap,.date .wrap{gap:36px}
+  .stamp{width:104px;height:104px;right:14px;bottom:14px}
+  .stamp span:not(.ico){font-size:12px}
+  .propose{padding:14px;border-radius:var(--r-md)}
+  .propose-card{padding:20px}
+  .f .in{white-space:nowrap;padding:12px 10px}
+  .board{padding:32px 20px;border-radius:var(--r-md);margin-inline:-4px}
+  .board-top{flex-direction:column;align-items:start}
+  .row{grid-template-columns:1fr;gap:10px}
+  .flap span{width:22px;height:31px;font-size:19px}
+  .row-act{justify-content:space-between}
+  .foot-top{grid-template-columns:1fr 1fr;gap:32px}
+  .foot-brand{grid-column:1/-1}
+  .foot .sign{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Tropixory, accueil"><svg viewBox="0 4.242 155 25.009" role="img" aria-hidden="true"><path d="M55.378,22.638a6.078,6.078,0,0,1-3.644,1.14c-2.91,0-4.33-1.9-4.33-5.22V12.172H45.13V9.791h2.3V4.951h2.666v4.84h4.55v2.381h-4.55v6.436c0,1.647.562,2.609,2.03,2.609a4.459,4.459,0,0,0,2.324-.76l.929,2.179Z"/><path d="M57.188,9.791h2.568v1.952A3.915,3.915,0,0,1,63.5,9.437a5.2,5.2,0,0,1,1.565.228l-.245,2.712a4.214,4.214,0,0,0-1.443-.253c-1.907,0-3.5,1.293-3.5,4.333v6.993H57.188Z"/><path d="M65.6,16.608a6.974,6.974,0,1,1,13.942,0,6.975,6.975,0,1,1-13.942,0Zm11.227,0a4.268,4.268,0,1,0-8.511,0,4.268,4.268,0,1,0,8.511,0Z"/><path d="M96.006,16.632c0,3.953-2.763,7.146-6.579,7.146a5.535,5.535,0,0,1-4.5-2.229v7.526H82.236V9.791h2.691v1.976A5.648,5.648,0,0,1,89.451,9.46c3.791,0,6.556,3.193,6.556,7.171Zm-2.715-.026a4.234,4.234,0,1,0-8.439,0,4.236,4.236,0,1,0,8.439,0Z"/><path d="M98.256,6.091a1.806,1.806,0,0,1,1.834-1.849,1.787,1.787,0,0,1,1.81,1.849,1.824,1.824,0,1,1-3.644,0Zm.464,17.356V9.791h2.691V23.448Z"/><path d="M112.491,23.449l-2.96-4.915L106.5,23.449h-3.2l4.549-7.043-4.085-6.613h3.13l2.691,4.612,2.788-4.612H115.5l-4.306,6.766,4.428,6.892h-3.129Z"/><path d="M116.256,16.608a6.974,6.974,0,1,1,13.942,0,6.975,6.975,0,1,1-13.942,0Zm11.227,0a4.268,4.268,0,1,0-8.512,0,4.268,4.268,0,1,0,8.512,0Z"/><path d="M132.889,9.791h2.568v1.952A3.916,3.916,0,0,1,139.2,9.437a5.2,5.2,0,0,1,1.565.228l-.244,2.712a4.22,4.22,0,0,0-1.443-.253c-1.908,0-3.5,1.293-3.5,4.333v6.993h-2.69Z"/><path d="M155,9.791l-5.454,14.9c-1.174,3.218-2.691,4.561-4.917,4.561a4.039,4.039,0,0,1-2.251-.582l.392-2.407a4.048,4.048,0,0,0,1.639.431c1.052,0,1.884-.633,2.593-2.332l.417-1.014L141.7,9.792H144.8l3.864,9.856,3.375-9.856H155Z"/><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg></a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#departs">Départs</a>
+      <a href="#rayons">Rayons</a>
+      <a href="#teste">Testé par l'équipe</a>
+      <a href="#groupes">Groupes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <a class="wa" href="#contact"><span class="ico" aria-hidden="true">chat</span><span class="wa-label">WhatsApp</span></a>
+      <a class="lang" href="#" hreflang="en" lang="en">EN</a>
+      <a class="btn btn-o" href="#departs">Embarquer</a>
+      <button class="burger" aria-label="Ouvrir le menu"><span class="ico" aria-hidden="true">menu</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <h1 id="h1">Toutes les aventures de Guyane, <em>testées et approuvées.</em></h1>
+      <p class="lead">Pirogue, forêt, îles, villages : on y est allés avant toi. Choisis ton départ, on s'occupe du reste.</p>
+      <form class="search" role="search" onsubmit="return false">
+        <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
+        <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
+        <div class="field"><label for="p">Voyageurs</label><input id="p" placeholder="2 personnes"></div>
+        <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
+      </form>
+      <p class="hero-note"><span class="ico" aria-hidden="true">edit_calendar</span>Pas de créneau le jour où tu es libre ? <a href="#date">Propose ta date</a></p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-photo"><img src="assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw, vu depuis le lodge flottant"></div>
+      <article class="pass" aria-label="Départ à la une : une nuit dans les marais de Kaw">
+        <div class="pass-main">
+          <div class="pass-head"><svg viewBox="0 4.242 155 25.009" role="img" aria-hidden="true"><path d="M55.378,22.638a6.078,6.078,0,0,1-3.644,1.14c-2.91,0-4.33-1.9-4.33-5.22V12.172H45.13V9.791h2.3V4.951h2.666v4.84h4.55v2.381h-4.55v6.436c0,1.647.562,2.609,2.03,2.609a4.459,4.459,0,0,0,2.324-.76l.929,2.179Z"/><path d="M57.188,9.791h2.568v1.952A3.915,3.915,0,0,1,63.5,9.437a5.2,5.2,0,0,1,1.565.228l-.245,2.712a4.214,4.214,0,0,0-1.443-.253c-1.907,0-3.5,1.293-3.5,4.333v6.993H57.188Z"/><path d="M65.6,16.608a6.974,6.974,0,1,1,13.942,0,6.975,6.975,0,1,1-13.942,0Zm11.227,0a4.268,4.268,0,1,0-8.511,0,4.268,4.268,0,1,0,8.511,0Z"/><path d="M96.006,16.632c0,3.953-2.763,7.146-6.579,7.146a5.535,5.535,0,0,1-4.5-2.229v7.526H82.236V9.791h2.691v1.976A5.648,5.648,0,0,1,89.451,9.46c3.791,0,6.556,3.193,6.556,7.171Zm-2.715-.026a4.234,4.234,0,1,0-8.439,0,4.236,4.236,0,1,0,8.439,0Z"/><path d="M98.256,6.091a1.806,1.806,0,0,1,1.834-1.849,1.787,1.787,0,0,1,1.81,1.849,1.824,1.824,0,1,1-3.644,0Zm.464,17.356V9.791h2.691V23.448Z"/><path d="M112.491,23.449l-2.96-4.915L106.5,23.449h-3.2l4.549-7.043-4.085-6.613h3.13l2.691,4.612,2.788-4.612H115.5l-4.306,6.766,4.428,6.892h-3.129Z"/><path d="M116.256,16.608a6.974,6.974,0,1,1,13.942,0,6.975,6.975,0,1,1-13.942,0Zm11.227,0a4.268,4.268,0,1,0-8.512,0,4.268,4.268,0,1,0,8.512,0Z"/><path d="M132.889,9.791h2.568v1.952A3.916,3.916,0,0,1,139.2,9.437a5.2,5.2,0,0,1,1.565.228l-.244,2.712a4.22,4.22,0,0,0-1.443-.253c-1.908,0-3.5,1.293-3.5,4.333v6.993h-2.69Z"/><path d="M155,9.791l-5.454,14.9c-1.174,3.218-2.691,4.561-4.917,4.561a4.039,4.039,0,0,1-2.251-.582l.392-2.407a4.048,4.048,0,0,0,1.639.431c1.052,0,1.884-.633,2.593-2.332l.417-1.014L141.7,9.792H144.8l3.864,9.856,3.375-9.856H155Z"/><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg><span class="tag">Carte d'embarquement</span></div>
+          <div class="route">
+            <div><span class="code">CAY</span><small>Cayenne</small></div>
+            <div class="dash"><span class="ico" aria-label="en pirogue">rowing</span></div>
+            <div style="text-align:right"><span class="code">KAW</span><small>Marais de Kaw</small></div>
+          </div>
+          <p class="pass-title">Une nuit sur un lodge flottant, au cœur des marais</p>
+          <dl class="pass-meta">
+            <div><dt>Passager</dt><dd>Toi</dd></div>
+            <div><dt>Durée</dt><dd>1 nuit</dd></div>
+            <div><dt>Porte</dt><dd>Dégrad de Kaw</dd></div>
+          </dl>
+        </div>
+        <div class="pass-stub">
+          <span class="stub-price">dès<b>95 €</b></span>
+          <div class="barcode" aria-hidden="true"></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="rayons" id="rayons" aria-labelledby="h-rayons">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="h-rayons">Choisis ton rayon</h2></div></div>
+    <ul class="rayon-list">
+      <li><a class="rayon" href="#" aria-current="true"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</a></li>
+      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">forest</span>Forêt</a></li>
+      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">pets</span>Faune</a></li>
+      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">sailing</span>Mer &amp; îles</a></li>
+      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">museum</span>Culture</a></li>
+      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">restaurant</span>Saveurs</a></li>
+      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">paragliding</span>Sensations</a></li>
+      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">rocket_launch</span>Espace</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="departs" aria-labelledby="h-departs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 id="h-departs">Prochains départs</h2><p>Activités et nuits insolites, proposées par des guides et hôtes d'ici.</p></div>
+      <a class="link" href="#">Tous les départs <span class="ico" aria-hidden="true">arrow_forward</span></a>
+    </div>
+    <div class="tickets">
+      <article class="ticket">
+        <div class="t-photo"><img src="assets/photos/voltaire.jpg" alt="Les chutes Voltaire vues du ciel, au milieu de la forêt"><span class="chip"><span class="ico" aria-hidden="true">forest</span>Forêt</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <div class="t-route"><span class="code">SLM</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">VOL</span></div>
+          <h3><a href="#">Les chutes Voltaire, deux jours en forêt</a></h3>
+          <p class="t-meta">2 jours · 1 nuit · avec un guide</p>
+          <div class="t-stub"><span class="t-price">dès <b>150 €</b></span><a class="btn btn-o" href="#">Embarquer</a></div>
+        </div>
+      </article>
+      <article class="ticket">
+        <div class="t-photo"><img src="assets/photos/petitsaut.jpg" alt="Kayaks sur le lac de Petit-Saut, entre les arbres morts de la forêt engloutie"><span class="chip"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <div class="t-route"><span class="code">KOU</span><span class="dash"><span class="ico" aria-label="en kayak">kayaking</span></span><span class="code">PTS</span></div>
+          <h3><a href="#">En kayak sur la forêt engloutie de Petit-Saut</a></h3>
+          <p class="t-meta">Lac de Petit-Saut · avec un guide</p>
+          <div class="t-stub"><span class="t-price">dès <b>75 €</b></span><a class="btn btn-o" href="#">Embarquer</a></div>
+        </div>
+      </article>
+      <article class="ticket">
+        <div class="t-photo"><img src="assets/photos/ilesalut.jpg" alt="Arrivée en bateau aux îles du Salut, bouée orange au premier plan"><span class="chip"><span class="ico" aria-hidden="true">sailing</span>Mer &amp; îles</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <div class="t-route"><span class="code">KOU</span><span class="dash"><span class="ico" aria-label="en bateau">directions_boat</span></span><span class="code">SALUT</span></div>
+          <h3><a href="#">Une journée aux îles du Salut, entre bagne et lagon</a></h3>
+          <p class="t-meta">À la journée · en catamaran</p>
+          <div class="t-stub"><span class="t-price">dès <b>39 €</b></span><a class="btn btn-o" href="#">Embarquer</a></div>
+        </div>
+      </article>
+      <article class="ticket">
+        <div class="t-photo"><img src="assets/photos/perlerie.jpg" alt="Colliers de perles amérindiennes posés sur un tissu rouge"><span class="chip"><span class="ico" aria-hidden="true">museum</span>Culture</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">NOR</span></div>
+          <h3><a href="#">Initiation à la perlerie amérindienne au village Norino</a></h3>
+          <p class="t-meta">Macouria · atelier avec une artisane</p>
+          <div class="t-stub"><span class="t-price">dès <b>25 €</b></span><a class="btn btn-o" href="#">Embarquer</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="teste" id="teste" aria-labelledby="h-teste">
+  <div class="wrap">
+    <div class="teste-photo">
+      <img src="assets/photos/comte.jpg" alt="Un groupe débarque d'une pirogue, les pieds dans la rivière de la Comté">
+      <div class="stamp" aria-hidden="true"><span><span class="stamp-sym"><svg viewBox="0 4.242 37 20" aria-hidden="true"><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg></span>Testé<br>par l'équipe</span></div>
+    </div>
+    <div>
+      <h2 id="h-teste">On ne te propose que ce qu'on a vécu.</h2>
+      <p class="intro">Avant d'arriver sur le site, chaque sortie passe par nous. On raconte ce qu'on a testé, jamais ce qu'on a lu.</p>
+      <ol class="steps">
+        <li><span class="n">1</span><b>On y va</b><p>On embarque avec le guide ou l'hôte, comme n'importe quel voyageur.</p></li>
+        <li><span class="n">2</span><b>On note tout</b><p>Durée, niveau, accès, ce qu'il faut prévoir : l'info utile, sans superlatifs.</p></li>
+        <li><span class="n">3</span><b>On te le raconte</b><p>Sur chaque fiche, tu sais exactement où tu mets les pieds.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="date" id="date" aria-labelledby="h-date">
+  <div class="wrap">
+    <div>
+      <h2 id="h-date">Pas de départ le jour où tu es libre ? <em>Propose ta date.</em></h2>
+      <p class="intro">Tu choisis l'activité, tu proposes ton jour et le nombre de voyageurs. Le prestataire regarde s'il peut t'emmener.</p>
+      <ul class="how">
+        <li><span class="ico" aria-hidden="true">edit_calendar</span>Tu proposes ta date, sans payer</li>
+        <li><span class="ico" aria-hidden="true">event_available</span>Le prestataire accepte ou te propose un autre jour</li>
+        <li><span class="ico" aria-hidden="true">lock</span>Tu paies seulement quand c'est confirmé</li>
+      </ul>
+    </div>
+    <div class="propose">
+      <form class="propose-card" onsubmit="return false" aria-label="Proposer une date">
+        <h3>Propose ton départ</h3>
+        <div class="form-grid">
+          <div class="f full"><label>Activité</label><div class="in"><span class="ico" aria-hidden="true">sailing</span>Une journée aux îles du Salut</div></div>
+          <div class="f full"><label>Ta date</label>
+            <div class="cal" aria-label="Choix de la date">
+              <div class="day off">jeu.<b>12</b></div><div class="day off">ven.<b>13</b></div><div class="day pick">sam.<b>14</b></div><div class="day">dim.<b>15</b></div><div class="day off">lun.<b>16</b></div>
+            </div>
+            <span class="hint">Hachuré : pas de départ prévu ce jour-là. Tu peux quand même le proposer.</span>
+          </div>
+          <div class="f"><label>Voyageurs</label><div class="in"><span class="ico" aria-hidden="true">group</span>4 personnes</div></div>
+          <div class="f"><label>Moment</label><div class="in"><span class="ico" aria-hidden="true">schedule</span>Matin</div></div>
+        </div>
+        <button class="btn btn-o" type="submit">Proposer ma date</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="board-sec" id="groupes" aria-labelledby="h-board">
+  <div class="wrap">
+    <div class="board">
+      <div class="board-top">
+        <div><span class="tag">Départs sur demande</span><h2 id="h-board">Ton départ n'est pas sur la liste ?</h2><p>Groupe, séjour complet ou envie de proposer tes sorties : il y a une porte pour toi.</p></div>
+      </div>
+      <ul class="rows">
+        <li class="row"><div class="flap" aria-hidden="true"><span>G</span><span>R</span><span>O</span><span>U</span><span>P</span><span>E</span></div><div class="row-txt"><b>Groupes et entreprises</b><span>Sortie de CE, séminaire, association, anniversaire</span></div><div class="row-act"><span class="status">Devis gratuit</span><a class="btn btn-o" href="#">Demander un devis</a></div></li>
+        <li class="row"><div class="flap" aria-hidden="true"><span>S</span><span>É</span><span>J</span><span>O</span><span>U</span><span>R</span></div><div class="row-txt"><b>Séjour sur mesure</b><span>Plusieurs jours, plusieurs départs : on compose ton voyage</span></div><div class="row-act"><span class="status">Sur demande</span><a class="btn btn-w" href="#">Composer mon séjour</a></div></li>
+        <li class="row"><div class="flap" aria-hidden="true"><span>G</span><span>U</span><span>I</span><span>D</span><span>E</span></div><div class="row-txt"><b>Guides et hôtes d'ici</b><span>Fais découvrir ta Guyane et développe ton activité</span></div><div class="row-act"><span class="status">Inscription gratuite</span><a class="btn btn-w" href="#">Proposer mes sorties</a></div></li>
+      </ul>
+      <div class="board-foot" id="contact">
+        <span>Une question avant d'embarquer ?</span>
+        <a href="#"><span class="ico" aria-hidden="true">chat</span>Écris-nous sur WhatsApp</a>
+        <a href="mailto:contact@tropixory.com"><span class="ico" aria-hidden="true">mail</span>contact@tropixory.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="logo" href="#" aria-label="Tropixory"><svg viewBox="0 4.242 155 25.009" role="img" aria-hidden="true"><path d="M55.378,22.638a6.078,6.078,0,0,1-3.644,1.14c-2.91,0-4.33-1.9-4.33-5.22V12.172H45.13V9.791h2.3V4.951h2.666v4.84h4.55v2.381h-4.55v6.436c0,1.647.562,2.609,2.03,2.609a4.459,4.459,0,0,0,2.324-.76l.929,2.179Z"/><path d="M57.188,9.791h2.568v1.952A3.915,3.915,0,0,1,63.5,9.437a5.2,5.2,0,0,1,1.565.228l-.245,2.712a4.214,4.214,0,0,0-1.443-.253c-1.907,0-3.5,1.293-3.5,4.333v6.993H57.188Z"/><path d="M65.6,16.608a6.974,6.974,0,1,1,13.942,0,6.975,6.975,0,1,1-13.942,0Zm11.227,0a4.268,4.268,0,1,0-8.511,0,4.268,4.268,0,1,0,8.511,0Z"/><path d="M96.006,16.632c0,3.953-2.763,7.146-6.579,7.146a5.535,5.535,0,0,1-4.5-2.229v7.526H82.236V9.791h2.691v1.976A5.648,5.648,0,0,1,89.451,9.46c3.791,0,6.556,3.193,6.556,7.171Zm-2.715-.026a4.234,4.234,0,1,0-8.439,0,4.236,4.236,0,1,0,8.439,0Z"/><path d="M98.256,6.091a1.806,1.806,0,0,1,1.834-1.849,1.787,1.787,0,0,1,1.81,1.849,1.824,1.824,0,1,1-3.644,0Zm.464,17.356V9.791h2.691V23.448Z"/><path d="M112.491,23.449l-2.96-4.915L106.5,23.449h-3.2l4.549-7.043-4.085-6.613h3.13l2.691,4.612,2.788-4.612H115.5l-4.306,6.766,4.428,6.892h-3.129Z"/><path d="M116.256,16.608a6.974,6.974,0,1,1,13.942,0,6.975,6.975,0,1,1-13.942,0Zm11.227,0a4.268,4.268,0,1,0-8.512,0,4.268,4.268,0,1,0,8.512,0Z"/><path d="M132.889,9.791h2.568v1.952A3.916,3.916,0,0,1,139.2,9.437a5.2,5.2,0,0,1,1.565.228l-.244,2.712a4.22,4.22,0,0,0-1.443-.253c-1.908,0-3.5,1.293-3.5,4.333v6.993h-2.69Z"/><path d="M155,9.791l-5.454,14.9c-1.174,3.218-2.691,4.561-4.917,4.561a4.039,4.039,0,0,1-2.251-.582l.392-2.407a4.048,4.048,0,0,0,1.639.431c1.052,0,1.884-.633,2.593-2.332l.417-1.014L141.7,9.792H144.8l3.864,9.856,3.375-9.856H155Z"/><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg></a>
+        <p class="sign">Ta story commence ici.</p>
+        <form class="news" onsubmit="return false"><input aria-label="Ton e-mail" placeholder="Ton e-mail pour les prochains départs"><button class="btn btn-o">S'inscrire</button></form>
+      </div>
+      <div><h3>Départs</h3><ul><li><a href="#">Fleuve</a></li><li><a href="#">Forêt</a></li><li><a href="#">Mer &amp; îles</a></li><li><a href="#">Culture</a></li><li><a href="#">Nuits insolites</a></li><li><a href="#">Cartes cadeaux</a></li></ul></div>
+      <div><h3>Tropixory</h3><ul><li><a href="#">Le concept</a></li><li><a href="#">Testé par l'équipe</a></li><li><a href="#">Carnet de route (blog)</a></li><li><a href="#">Groupes et entreprises</a></li></ul></div>
+      <div><h3>Aide</h3><ul><li><a href="#">Contact</a></li><li><a href="#">Questions fréquentes</a></li><li><a href="#">Devenir prestataire</a></li><li><a href="#">Espace prestataire</a></li><li><a href="#">CGV et mentions légales</a></li></ul></div>
+    </div>
+    <div class="foot-bot"><span>© Tropixory · Guyane · 973</span><div class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div></div>
+  </div>
+</footer>
+</body>
+</html>

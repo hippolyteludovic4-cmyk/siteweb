@@ -33,6 +33,7 @@ Dernière mise à jour : 1er janvier 2027
 - [x] Charte graphique v1 reçue : `docs/charte/` (PDF + résumé)
 - [ ] **À faire par l'utilisateur** : envoyer les fichiers du logo (dossier `02-identite-visuelle/logos/`, idéalement en SVG) et le motif des arches (`papiers-peints/`)
 - [ ] Spécification de la refonte avec EGM (pages, fonctionnalités dont la proposition de date, redirections)
+- [ ] Maquette accueil v1 livrée (`docs/maquettes/accueil/`) : en attente de validation
 - [ ] Maquettes ordinateur **et** mobile présentées et validées par l'utilisateur, page par page, avant toute construction
 
 ## À faire
