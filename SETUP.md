@@ -2,16 +2,17 @@
 
 Suivi des étapes de configuration : ce qui est fait, ce qui reste à faire, et quand chaque étape devient nécessaire.
 
-Dernière mise à jour : 18 octobre 2026
+Dernière mise à jour : 1er janvier 2027
 
 ## Fait
 
 - [x] Dépôt GitHub `siteweb` créé
-- [x] Skills Claude installés dans `.claude/skills/` (19 skills, 4 agents)
+- [x] Skills Claude installés dans `.claude/skills/` (20 skills, 4 agents)
   - ibelick/ui-skills : `baseline-ui`, `fixing-accessibility`, `fixing-metadata`, `fixing-motion-performance`, `improve-ui`, `create-design-md`, `component-canvas`, `ui-skills-root`
   - pbakaus/impeccable : `impeccable` et ses 4 agents (hooks automatiques non activés)
   - nextlevelbuilder/ui-ux-pro-max : `ui-ux-pro-max`, `design`, `design-system`, `brand`, `banner-design`, `slides`, `ui-styling`
   - microsoft/playwright : `playwright-cli`, `playwright-trace`, `playwright-component-testing`
+  - anthropics/claude-plugins-official (claude-code-setup) : `claude-automation-recommender`
 
 ## À faire
 
@@ -24,6 +25,7 @@ Dernière mise à jour : 18 octobre 2026
 - [ ] Définir le projet : type, public, pages, style → `/impeccable init` génère `PRODUCT.md`
 - [ ] Choisir la technologie (Next.js pressenti si l'application a une partie serveur)
 - [ ] Créer `package.json`, `.gitignore` et installer Playwright (`@playwright/test`)
+- [ ] Une fois le code en place : demander « recommande des automatisations pour ce projet » (skill `claude-automation-recommender`)
 
 ### Quand l'application a besoin de données ou de comptes utilisateurs
 
