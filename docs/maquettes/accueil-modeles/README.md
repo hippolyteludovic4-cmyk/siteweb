@@ -8,7 +8,7 @@ Chaque modèle change le haut de page et ajoute une section signature. La suite 
 |---|---|---|
 | 1. Plein cadre | Grande photo de la Guyane, la recherche posée dessus dans une carte blanche | Six images, six départs |
 | 2. Tableau des départs | Un tableau d'aéroport : heure, destination, porte, statut, prix | Trois décors : fleuve, forêt, océan |
-| 3. Photo et billet (retenu) | Titre et barre de recherche à gauche, grande photo de Kaw à droite avec un billet posé dessus. La carte de la Guyane a été écartée le 2 janvier 2027 : elle laissait de côté les autres communes | — |
+| 3. Photo et billet (retenu) | Titre et barre de recherche à gauche, grande photo à droite avec un billet posé dessus ; photo et billet changent toutes les 5 secondes (Kaw, îles du Salut, la Comté, Yiyi, Wapa), avec un bouton pause. Le diaporama s'arrête au survol et quand le visiteur a demandé moins d'animations. La carte de la Guyane a été écartée le 2 janvier 2027 : elle laissait de côté les autres communes | — |
 | 4. Par envie | On choisit ses envies (dormir en nature, voir des animaux…) et on voit les départs qui vont avec | — |
 | 5. Le carnet de voyage | Titre éditorial et bande de photos, puis une semaine type jour par jour | Ta semaine en Guyane |
 
