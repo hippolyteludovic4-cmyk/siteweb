@@ -57,6 +57,7 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 /* Héros */
 .hero{background:var(--bleu);color:#fff;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22150%22%20height%3D%2296%22%20viewBox%3D%220%200%20150%2096%22%3E%3Cg%20fill%3D%22%23ffffff%22%20fill-opacity%3D%22.055%22%3E%3Cg%20transform%3D%22translate%2810%208%29%20scale%281.35%29%22%3E%3Cpath%20d%3D%22M18.762%2C14.469A19.743%2C19.743%2C0%2C0%2C0%2C1.635%2C4.29Q.81%2C4.29%2C0%2C4.36V9.1a14.9%2C14.9%2C0%2C0%2C1%2C1.635-.09%2C15.412%2C15.412%2C0%2C0%2C1%2C14.7%2C11.453A19.484%2C19.484%2C0%2C0%2C0%2C1.9%2C13.993c-.64%2C0-1.271.034-1.9.094v4.744a14.939%2C14.939%2C0%2C0%2C1%2C1.9-.121A15.361%2C15.361%2C0%2C0%2C1%2C16.274%2C29.156h4.944A15.352%2C15.352%2C0%2C0%2C1%2C35.537%2C18.872a14.83%2C14.83%2C0%2C0%2C1%2C2%2C.136V14.26a19.2%2C19.2%2C0%2C0%2C0-2-.105A19.484%2C19.484%2C0%2C0%2C0%2C21.1%2C20.622%2C15.411%2C15.411%2C0%2C0%2C1%2C35.8%2C9.168a14.817%2C14.817%2C0%2C0%2C1%2C1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736%2C19.736%2C0%2C0%2C0%2C18.762%2C14.469Z%22%20transform%3D%22translate%280%20-4.242%29%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2885%2056%29%20scale%281.35%29%22%3E%3Cpath%20d%3D%22M18.762%2C14.469A19.743%2C19.743%2C0%2C0%2C0%2C1.635%2C4.29Q.81%2C4.29%2C0%2C4.36V9.1a14.9%2C14.9%2C0%2C0%2C1%2C1.635-.09%2C15.412%2C15.412%2C0%2C0%2C1%2C14.7%2C11.453A19.484%2C19.484%2C0%2C0%2C0%2C1.9%2C13.993c-.64%2C0-1.271.034-1.9.094v4.744a14.939%2C14.939%2C0%2C0%2C1%2C1.9-.121A15.361%2C15.361%2C0%2C0%2C1%2C16.274%2C29.156h4.944A15.352%2C15.352%2C0%2C0%2C1%2C35.537%2C18.872a14.83%2C14.83%2C0%2C0%2C1%2C2%2C.136V14.26a19.2%2C19.2%2C0%2C0%2C0-2-.105A19.484%2C19.484%2C0%2C0%2C0%2C21.1%2C20.622%2C15.411%2C15.411%2C0%2C0%2C1%2C35.8%2C9.168a14.817%2C14.817%2C0%2C0%2C1%2C1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736%2C19.736%2C0%2C0%2C0%2C18.762%2C14.469Z%22%20transform%3D%22translate%280%20-4.242%29%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");background-size:150px 96px;opacity:1;pointer-events:none}
+.hero .wrap>*{min-width:0}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-block:64px 72px}
 .hero h1{font-size:clamp(44px,5vw,70px);font-weight:700}
 .hero h1 em{font-style:normal;color:var(--orange)}
@@ -75,9 +76,9 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 .hero-note a{color:#fff;font-weight:700;text-underline-offset:3px}
 
 .hero-visual{position:relative;padding-bottom:70px}
+.hero-visual .pass-sh{position:absolute;left:-48px;right:36px;bottom:0;filter:drop-shadow(0 22px 30px rgba(0,0,0,.35))}
 .hero-photo{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/3.7;box-shadow:var(--ombre)}
 .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.hero-visual .pass{position:absolute;left:-48px;right:36px;bottom:0}
 .hero-credit{position:absolute;top:16px;right:16px;background:rgba(16,26,44,.7);color:#fff;font-size:14px;padding:6px 12px;border-radius:999px}
 
 /* Carte d'embarquement */
@@ -103,6 +104,58 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 
 .dash .ico{display:none}
 
+/* Accès rapides */
+.quick{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin-top:18px}
+.quick a{display:inline-flex;align-items:center;gap:7px;padding:8px 15px 8px 11px;border:1.5px solid #3A4A68;border-radius:999px;color:#fff;text-decoration:none;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;white-space:nowrap;transition:background-color .2s,border-color .2s}
+.quick a:hover{background:#1C3156;border-color:#fff}
+.quick .ico{font-size:19px;color:var(--orange)}
+
+/* Garanties */
+.promesses{padding-block:36px;border-bottom:1px solid #E6EAF1}
+.promesses ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.promesses li{display:flex;gap:14px;align-items:flex-start}
+.promesses .ico{flex:none;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:23px}
+.promesses b{font-family:Outfit,sans-serif;font-size:18px;display:block}
+.promesses p{font-size:16px;color:#3B4456;margin-top:2px}
+
+/* Rayons en tuiles */
+.rayons{padding-block:96px 0}
+.tiles{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tile{display:block;position:relative;border-radius:var(--r-md);overflow:hidden;aspect-ratio:4/4.4;text-decoration:none;background:var(--brume)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.tile:hover img{transform:scale(1.05)}
+.tile-lab{position:absolute;left:10px;right:10px;bottom:10px;background:#fff;border-radius:var(--r-sm);padding:10px 12px;display:flex;gap:10px;align-items:center}
+.tile-lab .ico{flex:none;width:36px;height:36px;border-radius:50%;background:var(--bleu);color:#fff;display:grid;place-items:center;font-size:20px}
+.tile-lab b{font-family:Outfit,sans-serif;font-size:17px;display:block;line-height:1.15}
+.tile-lab small{font-size:14px;color:var(--gris);display:block;line-height:1.25}
+.tile:hover .tile-lab .ico{background:var(--orange)}
+
+/* Nuits */
+.nuit-list{display:grid;grid-template-columns:1fr 1fr;gap:24px;filter:drop-shadow(0 0 .6px rgba(16,26,44,.35)) drop-shadow(0 14px 20px rgba(16,26,44,.16))}
+.nuit{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:var(--r-md);overflow:hidden;position:relative}
+.nuit-photo{--m:radial-gradient(circle 11px at 100% 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) bottom/100% 51% no-repeat;-webkit-mask:var(--m);mask:var(--m)}
+.nuit-photo img{width:100%;height:100%;object-fit:cover;display:block;min-height:280px}
+.nuit-b{padding:22px;display:flex;flex-direction:column;gap:10px;border-left:2px dashed #CED6E2;--m:radial-gradient(circle 11px at 0 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at 0 100%,#0000 96%,#000) bottom/100% 51% no-repeat;-webkit-mask:var(--m);mask:var(--m)}
+.nuit-b .t-route .code{font-size:26px}
+.nuit-b h3{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.nuit-b h3 a{text-decoration:none}
+.nuit-b h3 a::after{content:"";position:absolute;inset:0}
+.nuit-b .t-pass{margin-top:0;padding-top:4px}
+.nuit-f{margin-top:auto;display:flex;justify-content:space-between;align-items:center}
+.nuit-f .btn{padding:9px 18px;font-size:15px;position:relative;z-index:1}
+
+/* Carnet de route */
+.posts3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.post{position:relative}
+.post-photo{border-radius:var(--r-md);overflow:hidden;aspect-ratio:16/10;margin-bottom:14px}
+.post-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.post:hover .post-photo img{transform:scale(1.03)}
+.rub{display:inline-block;font-family:Outfit,sans-serif;font-weight:600;font-size:14px;color:var(--bleu);background:var(--brume);border-radius:999px;padding:4px 12px}
+.post h3{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.2;margin:10px 0 6px}
+.post h3 a{text-decoration:none}
+.post h3 a::after{content:"";position:absolute;inset:0}
+.post .meta{font-size:15px;color:var(--gris)}
+
 /* Sections */
 section{padding-block:96px}
 .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
@@ -122,27 +175,39 @@ section{padding-block:96px}
 
 /* Vignettes-billets */
 .tickets{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.tickets{filter:drop-shadow(0 0 .6px rgba(16,26,44,.45))}
-.ticket{background:#fff;border-radius:var(--r-md);overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.ombre{filter:drop-shadow(0 0 .6px rgba(16,26,44,.35)) drop-shadow(0 14px 20px rgba(16,26,44,.16))}
+.tickets{filter:drop-shadow(0 0 .6px rgba(16,26,44,.35)) drop-shadow(0 14px 20px rgba(16,26,44,.16))}
+.ticket{--n:68px;background:#fff;border-radius:var(--r-md);overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .25s cubic-bezier(.2,.8,.2,1);-webkit-mask:radial-gradient(circle 12px at 0 calc(100% - var(--n)),#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% calc(100% - var(--n)),#0000 96%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 12px at 0 calc(100% - var(--n)),#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% calc(100% - var(--n)),#0000 96%,#000) right/51% 100% no-repeat}
 .ticket:hover{transform:translateY(-4px)}
-.t-photo{position:relative;aspect-ratio:4/3.2;overflow:hidden;-webkit-mask:radial-gradient(circle 11px at 0 100%,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 11px at 0 100%,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) right/51% 100% no-repeat}
+.t-photo{position:relative;aspect-ratio:4/3;overflow:hidden}
 .t-photo img{width:100%;height:100%;object-fit:cover;display:block}
 .chip{position:absolute;left:12px;top:12px;background:#fff;border-radius:999px;padding:6px 12px 6px 8px;font-family:Outfit,sans-serif;font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center}
 .chip .ico{font-size:18px;color:var(--bleu)}
-.fav{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;background:#fff;border:0;display:grid;place-items:center;color:var(--bleu);cursor:pointer}
+.fav{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;background:#fff;border:0;display:grid;place-items:center;cursor:pointer}
 .fav .ico{font-variation-settings:"FILL" 1;font-size:21px;color:var(--orange)}
-.t-body{padding:16px 18px 14px;flex:1;display:flex;flex-direction:column;border-top:2px dashed #CED6E2;-webkit-mask:radial-gradient(circle 11px at 0 0,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 0,#0000 96%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 11px at 0 0,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 0,#0000 96%,#000) right/51% 100% no-repeat}
+.t-body{padding:12px 18px 14px;flex:1;display:flex;flex-direction:column}
+.t-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-family:Outfit,sans-serif;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:10px;white-space:nowrap}
+.t-sym{display:inline-flex;align-items:center;gap:5px;text-transform:none;letter-spacing:-.01em;font-size:13px;color:var(--bleu)}
+.t-sym svg{width:17px;fill:var(--bleu)}
 .t-route{display:flex;align-items:center;gap:8px}
-.t-route .code{font-size:26px}
+.t-route .code{font-size:28px}
 .t-route .dash{flex:1;border-top:2px dashed var(--orange);position:relative}
-.t-route .dash .ico{position:absolute;left:50%;top:50%;transform:translate(-50%,-55%);background:#fff;padding:0 4px;font-size:20px;color:var(--bleu)}
-.t-body h3{font-size:20px;font-weight:600;margin:12px 0 6px;letter-spacing:-.02em;line-height:1.2}
+.t-cities{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--gris);margin-top:3px}
+.t-body h3{font-size:19px;font-weight:600;margin:10px 0 6px;letter-spacing:-.02em;line-height:1.2}
 .t-body h3 a{text-decoration:none}
 .t-body h3 a::after{content:"";position:absolute;inset:0}
 .t-meta{font-size:15px;color:var(--gris)}
-.t-stub{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;position:relative}
+.t-rate{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:14px;color:var(--gris)}
+.t-rate b{font-family:Outfit,sans-serif;color:var(--encre);font-size:14px}
+.st{display:inline-flex}
+.st i{font-family:"Material Symbols Rounded";font-style:normal;font-size:17px;line-height:1;color:#F6B92B;font-variation-settings:"FILL" 1}
+.st i.e{color:#D6DDE8}
+.t-pass{display:flex;gap:6px 18px;flex-wrap:wrap;margin-top:auto;padding-top:12px}
+.t-pass dt{font-family:Outfit,sans-serif;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.t-pass dd{margin:0;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;color:var(--encre);white-space:nowrap}
+.t-stub{height:var(--n);flex:none;padding:0 18px;border-top:2px dashed #B7C2D3;background:var(--brume);display:flex;justify-content:space-between;align-items:center;position:relative}
 .t-price{font-size:15px;color:var(--gris)}
-.t-price b{font-family:Outfit,sans-serif;color:var(--encre);font-size:16px;font-weight:600}
+.t-price b{font-family:Outfit,sans-serif;color:var(--encre);font-size:18px;font-weight:700}
 .t-note{color:#F6B92B}
 .t-stub .btn{padding:9px 18px;font-size:15px;position:relative;z-index:1}
 
@@ -239,12 +304,31 @@ section{padding-block:96px}
   .burger{display:block}
 }
 @media (max-width:1024px){
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .nuit-list{grid-template-columns:1fr}
+  .posts3{grid-template-columns:1fr 1fr}
+  .promesses ul{grid-template-columns:1fr;gap:18px}
   .nav,.wa-label{display:none}
   .tickets{grid-template-columns:repeat(2,1fr)}
   .hero .wrap,.teste .wrap,.date .wrap{grid-template-columns:1fr;gap:48px}
   .foot-top{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){
+  .quick{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:2px 20px 6px;scrollbar-width:none}
+  .promesses{padding-block:28px}
+  .rayons{padding-block:64px 0}
+  .tiles{gap:12px}
+  .tile{aspect-ratio:4/5}
+  .tile-lab{left:6px;right:6px;bottom:6px;padding:8px;gap:8px}
+  .tile-lab .ico{width:30px;height:30px;font-size:17px}
+  .tile-lab b{font-size:15px}
+  .tile-lab small{display:none}
+  .nuit{grid-template-columns:1fr}
+  .nuit-photo{--m:radial-gradient(circle 11px at 0 100%,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) right/51% 100% no-repeat}
+  .nuit-photo img{min-height:0;aspect-ratio:16/10}
+  .nuit-b{border-left:0;border-top:2px dashed #CED6E2;--m:radial-gradient(circle 11px at 0 0,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 0,#0000 96%,#000) right/51% 100% no-repeat}
+  .posts3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 8px;gap:14px;scrollbar-width:none}
+  .posts3 .post{flex:0 0 78%;scroll-snap-align:start}
   body{font-size:17px}
   .wrap{padding-inline:20px}
   .top .wrap{height:64px;gap:12px}
@@ -262,7 +346,7 @@ section{padding-block:96px}
   .search .btn{justify-content:center;margin-top:4px}
   .hero-visual{padding-bottom:96px}
   .hero-photo{aspect-ratio:4/3.4}
-  .hero-visual .pass{left:10px;right:10px}
+  .hero-visual .pass-sh{left:10px;right:10px}
   .pass{--stub:92px}
   .pass-main{padding:16px 16px 14px}
   .route .code{font-size:34px}
@@ -641,10 +725,54 @@ section{padding-block:96px}
   <div class="wrap">
     <div class="sec-head"><div><h2 id="h-sim">Tu aimeras aussi</h2></div><a class="link" href="#">Tout le rayon Mer &amp; îles <span class="ico" aria-hidden="true">arrow_forward</span></a></div>
     <div class="tickets">
-      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/ilet.jpg" alt="L'îlet la Mère vu du ciel"><span class="chip"><span class="ico" aria-hidden="true">sailing</span>Mer &amp; îles</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en bateau">directions_boat</span></span><span class="code">MÈRE</span></div><h3><a href="#">L'îlet la Mère et ses singes saïmiris</a></h3><p class="t-meta">Au départ de Cayenne</p><div class="t-stub"><span class="t-price">dès <b>39 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div></article>
-      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/kite.jpg" alt="Kitefoil sur la plage de Rémire-Montjoly"><span class="chip"><span class="ico" aria-hidden="true">paragliding</span>Sensations</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">RÉM</span></div><h3><a href="#">Kitesurf et kitefoil à Rémire-Montjoly</a></h3><p class="t-meta">Avec un moniteur</p><div class="t-stub"><span class="t-price">dès <b>60 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div></article>
-      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw"><span class="chip"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en pirogue">rowing</span></span><span class="code">KAW</span></div><h3><a href="#">Une nuit sur un lodge flottant à Kaw</a></h3><p class="t-meta">1 nuit · marais de Kaw</p><div class="t-stub"><span class="t-price">dès <b>95 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div></article>
-      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/cacao.jpg" alt="Le marché du dimanche à Cacao"><span class="chip"><span class="ico" aria-hidden="true">museum</span>Culture</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">CAC</span></div><h3><a href="#">Cacao, un village entre Asie et Amazonie</a></h3><p class="t-meta">Visite guidée</p><div class="t-stub"><span class="t-price">dès <b>26,60 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div></article>
+      <article class="ticket">
+        <div class="t-photo"><img src="../accueil/assets/photos/ilet.jpg" alt="L'îlet la Mère vu du ciel"><span class="chip"><span class="ico" aria-hidden="true">sailing</span>Mer &amp; îles</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <p class="t-top"><span class="t-sym"><svg viewBox="0 4.242 37 20" aria-hidden="true"><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg>tropixory</span><span>Embarquement</span></p>
+          <div class="t-route"><span class="code">CAY</span><span class="dash"></span><span class="code">MÈRE</span></div>
+          <p class="t-cities"><span>Cayenne</span><span>Îlet la Mère</span></p>
+          <h3><a href="#">L'îlet la Mère en bateau privé, avec les saïmiris</a></h3>
+          <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 2 avis</p>
+          <dl class="t-pass"><div><dt>À bord</dt><dd>Bateau privé</dd></div><div><dt>Porte</dt><dd>Cayenne</dd></div></dl>
+        </div>
+        <div class="t-stub"><span class="t-price">dès <b>54 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </article>
+      <article class="ticket">
+        <div class="t-photo"><img src="../accueil/assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw"><span class="chip"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <p class="t-top"><span class="t-sym"><svg viewBox="0 4.242 37 20" aria-hidden="true"><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg>tropixory</span><span>Embarquement</span></p>
+          <div class="t-route"><span class="code">CAY</span><span class="dash"></span><span class="code">KAW</span></div>
+          <p class="t-cities"><span>Cayenne</span><span>Marais de Kaw</span></p>
+          <h3><a href="#">Une nuit sur un lodge flottant, au cœur des marais de Kaw</a></h3>
+          <p class="t-rate"><span class="st" role="img" aria-label="Note 4,7 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star_half</i></span><b>4,7</b>· 3 avis</p>
+          <dl class="t-pass"><div><dt>Durée</dt><dd>1 nuit</dd></div><div><dt>Porte</dt><dd>Dégrad de Kaw</dd></div></dl>
+        </div>
+        <div class="t-stub"><span class="t-price">dès <b>95 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </article>
+      <article class="ticket">
+        <div class="t-photo"><img src="../accueil/assets/photos/comte2.jpg" alt="Une pirogue sur la rivière de la Comté, entre les arbres"><span class="chip"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <p class="t-top"><span class="t-sym"><svg viewBox="0 4.242 37 20" aria-hidden="true"><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg>tropixory</span><span>Embarquement</span></p>
+          <div class="t-route"><span class="code">ROU</span><span class="dash"></span><span class="code">CMT</span></div>
+          <p class="t-cities"><span>Roura</span><span>La Comté</span></p>
+          <h3><a href="#">La Comté en pirogue, au cœur de la forêt</a></h3>
+          <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 2 avis</p>
+          <dl class="t-pass"><div><dt>À bord</dt><dd>Pirogue</dd></div><div><dt>Porte</dt><dd>Roura</dd></div></dl>
+        </div>
+        <div class="t-stub"><span class="t-price">dès <b>89 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </article>
+      <article class="ticket">
+        <div class="t-photo"><img src="../accueil/assets/photos/yiyi.jpg" alt="Les pripris de Yiyi vus du ciel, des aigrettes sur l'eau"><span class="chip"><span class="ico" aria-hidden="true">pets</span>Faune</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <p class="t-top"><span class="t-sym"><svg viewBox="0 4.242 37 20" aria-hidden="true"><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg>tropixory</span><span>Embarquement</span></p>
+          <div class="t-route"><span class="code">SIN</span><span class="dash"></span><span class="code">YIYI</span></div>
+          <p class="t-cities"><span>Sinnamary</span><span>Pripris de Yiyi</span></p>
+          <h3><a href="#">Les pripris de Yiyi en kayak, un marais classé Ramsar</a></h3>
+          <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 1 avis</p>
+          <dl class="t-pass"><div><dt>Embarq.</dt><dd>9 h 30</dd></div><div><dt>Durée</dt><dd>6 h</dd></div><div><dt>Porte</dt><dd>Sinnamary</dd></div></dl>
+        </div>
+        <div class="t-stub"><span class="t-price">dès <b>73 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </article>
     </div>
   </div>
 </section>

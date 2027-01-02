@@ -76,9 +76,9 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 .hero-note a{color:#fff;font-weight:700;text-underline-offset:3px}
 
 .hero-visual{position:relative;padding-bottom:70px}
+.hero-visual .pass-sh{position:absolute;left:-48px;right:36px;bottom:0;filter:drop-shadow(0 22px 30px rgba(0,0,0,.35))}
 .hero-photo{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/3.7;box-shadow:var(--ombre)}
 .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.hero-visual .pass{position:absolute;left:-48px;right:36px;bottom:0}
 .hero-credit{position:absolute;top:16px;right:16px;background:rgba(16,26,44,.7);color:#fff;font-size:14px;padding:6px 12px;border-radius:999px}
 
 /* Carte d'embarquement */
@@ -131,7 +131,7 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 .tile:hover .tile-lab .ico{background:var(--orange)}
 
 /* Nuits */
-.nuit-list{display:grid;grid-template-columns:1fr 1fr;gap:24px;filter:drop-shadow(0 0 .6px rgba(16,26,44,.45))}
+.nuit-list{display:grid;grid-template-columns:1fr 1fr;gap:24px;filter:drop-shadow(0 0 .6px rgba(16,26,44,.35)) drop-shadow(0 14px 20px rgba(16,26,44,.16))}
 .nuit{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:var(--r-md);overflow:hidden;position:relative}
 .nuit-photo{--m:radial-gradient(circle 11px at 100% 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) bottom/100% 51% no-repeat;-webkit-mask:var(--m);mask:var(--m)}
 .nuit-photo img{width:100%;height:100%;object-fit:cover;display:block;min-height:280px}
@@ -140,6 +140,7 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 .nuit-b h3{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
 .nuit-b h3 a{text-decoration:none}
 .nuit-b h3 a::after{content:"";position:absolute;inset:0}
+.nuit-b .t-pass{margin-top:0;padding-top:4px}
 .nuit-f{margin-top:auto;display:flex;justify-content:space-between;align-items:center}
 .nuit-f .btn{padding:9px 18px;font-size:15px;position:relative;z-index:1}
 
@@ -174,27 +175,39 @@ section{padding-block:96px}
 
 /* Vignettes-billets */
 .tickets{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.tickets{filter:drop-shadow(0 0 .6px rgba(16,26,44,.45))}
-.ticket{background:#fff;border-radius:var(--r-md);overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.ombre{filter:drop-shadow(0 0 .6px rgba(16,26,44,.35)) drop-shadow(0 14px 20px rgba(16,26,44,.16))}
+.tickets{filter:drop-shadow(0 0 .6px rgba(16,26,44,.35)) drop-shadow(0 14px 20px rgba(16,26,44,.16))}
+.ticket{--n:68px;background:#fff;border-radius:var(--r-md);overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .25s cubic-bezier(.2,.8,.2,1);-webkit-mask:radial-gradient(circle 12px at 0 calc(100% - var(--n)),#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% calc(100% - var(--n)),#0000 96%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 12px at 0 calc(100% - var(--n)),#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 12px at 100% calc(100% - var(--n)),#0000 96%,#000) right/51% 100% no-repeat}
 .ticket:hover{transform:translateY(-4px)}
-.t-photo{position:relative;aspect-ratio:4/3.2;overflow:hidden;-webkit-mask:radial-gradient(circle 11px at 0 100%,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 11px at 0 100%,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) right/51% 100% no-repeat}
+.t-photo{position:relative;aspect-ratio:4/3;overflow:hidden}
 .t-photo img{width:100%;height:100%;object-fit:cover;display:block}
 .chip{position:absolute;left:12px;top:12px;background:#fff;border-radius:999px;padding:6px 12px 6px 8px;font-family:Outfit,sans-serif;font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center}
 .chip .ico{font-size:18px;color:var(--bleu)}
-.fav{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;background:#fff;border:0;display:grid;place-items:center;color:var(--bleu);cursor:pointer}
+.fav{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;background:#fff;border:0;display:grid;place-items:center;cursor:pointer}
 .fav .ico{font-variation-settings:"FILL" 1;font-size:21px;color:var(--orange)}
-.t-body{padding:16px 18px 14px;flex:1;display:flex;flex-direction:column;border-top:2px dashed #CED6E2;-webkit-mask:radial-gradient(circle 11px at 0 0,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 0,#0000 96%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 11px at 0 0,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 0,#0000 96%,#000) right/51% 100% no-repeat}
+.t-body{padding:12px 18px 14px;flex:1;display:flex;flex-direction:column}
+.t-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-family:Outfit,sans-serif;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:10px;white-space:nowrap}
+.t-sym{display:inline-flex;align-items:center;gap:5px;text-transform:none;letter-spacing:-.01em;font-size:13px;color:var(--bleu)}
+.t-sym svg{width:17px;fill:var(--bleu)}
 .t-route{display:flex;align-items:center;gap:8px}
-.t-route .code{font-size:26px}
+.t-route .code{font-size:28px}
 .t-route .dash{flex:1;border-top:2px dashed var(--orange);position:relative}
-.t-route .dash .ico{position:absolute;left:50%;top:50%;transform:translate(-50%,-55%);background:#fff;padding:0 4px;font-size:20px;color:var(--bleu)}
-.t-body h3{font-size:20px;font-weight:600;margin:12px 0 6px;letter-spacing:-.02em;line-height:1.2}
+.t-cities{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--gris);margin-top:3px}
+.t-body h3{font-size:19px;font-weight:600;margin:10px 0 6px;letter-spacing:-.02em;line-height:1.2}
 .t-body h3 a{text-decoration:none}
 .t-body h3 a::after{content:"";position:absolute;inset:0}
 .t-meta{font-size:15px;color:var(--gris)}
-.t-stub{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;position:relative}
+.t-rate{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:14px;color:var(--gris)}
+.t-rate b{font-family:Outfit,sans-serif;color:var(--encre);font-size:14px}
+.st{display:inline-flex}
+.st i{font-family:"Material Symbols Rounded";font-style:normal;font-size:17px;line-height:1;color:#F6B92B;font-variation-settings:"FILL" 1}
+.st i.e{color:#D6DDE8}
+.t-pass{display:flex;gap:6px 18px;flex-wrap:wrap;margin-top:auto;padding-top:12px}
+.t-pass dt{font-family:Outfit,sans-serif;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.t-pass dd{margin:0;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;color:var(--encre);white-space:nowrap}
+.t-stub{height:var(--n);flex:none;padding:0 18px;border-top:2px dashed #B7C2D3;background:var(--brume);display:flex;justify-content:space-between;align-items:center;position:relative}
 .t-price{font-size:15px;color:var(--gris)}
-.t-price b{font-family:Outfit,sans-serif;color:var(--encre);font-size:16px;font-weight:600}
+.t-price b{font-family:Outfit,sans-serif;color:var(--encre);font-size:18px;font-weight:700}
 .t-note{color:#F6B92B}
 .t-stub .btn{padding:9px 18px;font-size:15px;position:relative;z-index:1}
 
@@ -333,7 +346,7 @@ section{padding-block:96px}
   .search .btn{justify-content:center;margin-top:4px}
   .hero-visual{padding-bottom:96px}
   .hero-photo{aspect-ratio:4/3.4}
-  .hero-visual .pass{left:10px;right:10px}
+  .hero-visual .pass-sh{left:10px;right:10px}
   .pass{--stub:92px}
   .pass-main{padding:16px 16px 14px}
   .route .code{font-size:34px}
@@ -514,40 +527,52 @@ section{padding-block:96px}
       </div>
     <div class="tickets">
       <article class="ticket">
-        <div class="t-photo"><img src="../accueil/assets/photos/voltaire.jpg" alt="Les chutes Voltaire vues du ciel, au milieu de la forêt"><span class="chip"><span class="ico" aria-hidden="true">forest</span>Forêt</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-photo"><img src="../accueil/assets/photos/ilesalut.jpg" alt="Bouée à bord d'un catamaran face aux îles du Salut"><span class="chip"><span class="ico" aria-hidden="true">sailing</span>Mer &amp; îles</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
         <div class="t-body">
-          <div class="t-route"><span class="code">SLM</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">VOL</span></div>
-          <h3><a href="#">Les chutes Voltaire, deux jours en forêt</a></h3>
-          <p class="t-meta">2 jours · 1 nuit · avec un guide</p>
-          <div class="t-stub"><span class="t-price">dès <b>150 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
-        </div>
-      </article>
-      <article class="ticket">
-        <div class="t-photo"><img src="../accueil/assets/photos/petitsaut.jpg" alt="Kayaks sur le lac de Petit-Saut, entre les arbres morts de la forêt engloutie"><span class="chip"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
-        <div class="t-body">
-          <div class="t-route"><span class="code">KOU</span><span class="dash"><span class="ico" aria-label="en kayak">kayaking</span></span><span class="code">PTS</span></div>
-          <h3><a href="#">En kayak sur la forêt engloutie de Petit-Saut</a></h3>
-          <p class="t-meta">Lac de Petit-Saut · avec un guide</p>
-          <div class="t-stub"><span class="t-price">dès <b>75 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
-        </div>
-      </article>
-      <article class="ticket">
-        <div class="t-photo"><img src="../accueil/assets/photos/ilesalut.jpg" alt="Arrivée en bateau aux îles du Salut, bouée orange au premier plan"><span class="chip"><span class="ico" aria-hidden="true">sailing</span>Mer &amp; îles</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
-        <div class="t-body">
-          <div class="t-route"><span class="code">KOU</span><span class="dash"><span class="ico" aria-label="en bateau">directions_boat</span></span><span class="code">SALUT</span></div>
+          <p class="t-top"><span class="t-sym"><svg viewBox="0 4.242 37 20" aria-hidden="true"><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg>tropixory</span><span>Embarquement</span></p>
+          <div class="t-route"><span class="code">KOU</span><span class="dash"></span><span class="code">SALUT</span></div>
+          <p class="t-cities"><span>Kourou</span><span>Îles du Salut</span></p>
           <h3><a href="#">Une journée aux îles du Salut, entre bagne et lagon</a></h3>
-          <p class="t-meta"><span class="t-note" aria-hidden="true">★</span> 5,0 (5 avis) · À la journée · en catamaran</p>
-          <div class="t-stub"><span class="t-price">dès <b>39 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+          <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 5 avis</p>
+          <dl class="t-pass"><div><dt>Embarq.</dt><dd>7 h 30</dd></div><div><dt>Durée</dt><dd>10 h</dd></div><div><dt>Porte</dt><dd>Kourou</dd></div></dl>
         </div>
+        <div class="t-stub"><span class="t-price">dès <b>39 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
       </article>
       <article class="ticket">
-        <div class="t-photo"><img src="../accueil/assets/photos/perlerie.jpg" alt="Colliers de perles amérindiennes posés sur un tissu rouge"><span class="chip"><span class="ico" aria-hidden="true">museum</span>Culture</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-photo"><img src="../accueil/assets/photos/comte2.jpg" alt="Une pirogue sur la rivière de la Comté, entre les arbres"><span class="chip"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
         <div class="t-body">
-          <div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">NOR</span></div>
-          <h3><a href="#">Initiation à la perlerie amérindienne au village Norino</a></h3>
-          <p class="t-meta">Macouria · atelier avec une artisane</p>
-          <div class="t-stub"><span class="t-price">dès <b>25 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+          <p class="t-top"><span class="t-sym"><svg viewBox="0 4.242 37 20" aria-hidden="true"><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg>tropixory</span><span>Embarquement</span></p>
+          <div class="t-route"><span class="code">ROU</span><span class="dash"></span><span class="code">CMT</span></div>
+          <p class="t-cities"><span>Roura</span><span>La Comté</span></p>
+          <h3><a href="#">La Comté en pirogue, au cœur de la forêt</a></h3>
+          <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 2 avis</p>
+          <dl class="t-pass"><div><dt>À bord</dt><dd>Pirogue</dd></div><div><dt>Porte</dt><dd>Roura</dd></div></dl>
         </div>
+        <div class="t-stub"><span class="t-price">dès <b>89 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </article>
+      <article class="ticket">
+        <div class="t-photo"><img src="../accueil/assets/photos/yiyi.jpg" alt="Les pripris de Yiyi vus du ciel, des aigrettes sur l'eau"><span class="chip"><span class="ico" aria-hidden="true">pets</span>Faune</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <p class="t-top"><span class="t-sym"><svg viewBox="0 4.242 37 20" aria-hidden="true"><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg>tropixory</span><span>Embarquement</span></p>
+          <div class="t-route"><span class="code">SIN</span><span class="dash"></span><span class="code">YIYI</span></div>
+          <p class="t-cities"><span>Sinnamary</span><span>Pripris de Yiyi</span></p>
+          <h3><a href="#">Les pripris de Yiyi en kayak, un marais classé Ramsar</a></h3>
+          <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 1 avis</p>
+          <dl class="t-pass"><div><dt>Embarq.</dt><dd>9 h 30</dd></div><div><dt>Durée</dt><dd>6 h</dd></div><div><dt>Porte</dt><dd>Sinnamary</dd></div></dl>
+        </div>
+        <div class="t-stub"><span class="t-price">dès <b>73 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </article>
+      <article class="ticket">
+        <div class="t-photo"><img src="../accueil/assets/photos/petitsaut.jpg" alt="Kayaks sur le lac de Petit-Saut, entre les arbres morts de la forêt engloutie"><span class="chip"><span class="ico" aria-hidden="true">forest</span>Forêt</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div>
+        <div class="t-body">
+          <p class="t-top"><span class="t-sym"><svg viewBox="0 4.242 37 20" aria-hidden="true"><path d="M18.762,14.469A19.743,19.743,0,0,0,1.635,4.29Q.81,4.29,0,4.36V9.1a14.9,14.9,0,0,1,1.635-.09,15.412,15.412,0,0,1,14.7,11.453A19.484,19.484,0,0,0,1.9,13.993c-.64,0-1.271.034-1.9.094v4.744a14.939,14.939,0,0,1,1.9-.121A15.361,15.361,0,0,1,16.274,29.156h4.944A15.352,15.352,0,0,1,35.537,18.872a14.83,14.83,0,0,1,2,.136V14.26a19.2,19.2,0,0,0-2-.105A19.484,19.484,0,0,0,21.1,20.622,15.411,15.411,0,0,1,35.8,9.168a14.817,14.817,0,0,1,1.738.1V4.532c-.572-.051-1.153-.08-1.738-.08A19.736,19.736,0,0,0,18.762,14.469Z"/></svg>tropixory</span><span>Embarquement</span></p>
+          <div class="t-route"><span class="code">KOU</span><span class="dash"></span><span class="code">PTS</span></div>
+          <p class="t-cities"><span>Kourou</span><span>Petit-Saut</span></p>
+          <h3><a href="#">En kayak sur la forêt engloutie de Petit-Saut</a></h3>
+          <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 1 avis</p>
+          <dl class="t-pass"><div><dt>Embarq.</dt><dd>9 h 30</dd></div><div><dt>Durée</dt><dd>Journée</dd></div></dl>
+        </div>
+        <div class="t-stub"><span class="t-price">dès <b>75 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
       </article>
     </div>
     </div>
