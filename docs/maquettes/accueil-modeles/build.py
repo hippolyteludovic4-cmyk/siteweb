@@ -21,7 +21,7 @@ for i in range(1, 6):
     fix = lambda t: re.sub(r' ([?!:;»])(?=[\s<])', '\u202f\\1', t).replace('« ', '«\u202f')
     hero, sig = fix(hero), fix(sig)
     html = base.replace('</style>', css + '\n</style>', 1)
-    a = html.index('<section class="hero"'); b = html.index('<section class="promesses"')
+    a = html.find('<section class="hero"'); a = a if a >= 0 else html.index('<section class="v3-hero"'); b = html.index('<section class="promesses"')
     html = html[:a] + hero + html[b:]
     if sig.strip():
         j = html.index('</section>', html.index('<section id="departs"')) + len('</section>')

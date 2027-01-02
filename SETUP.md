@@ -34,7 +34,7 @@ Dernière mise à jour : 1er janvier 2027
 - [ ] **À faire par l'utilisateur** : envoyer les fichiers du logo (dossier `02-identite-visuelle/logos/`, idéalement en SVG) et le motif des arches (`papiers-peints/`)
 - [ ] Spécification de la refonte avec EGM (pages, fonctionnalités dont la proposition de date, redirections)
 - [x] Billets d'activité validés par le propriétaire (2 janvier 2027) : carte d'embarquement avec talon perforé et encoches, étoiles et nombre d'avis, infos d'embarquement, ombre portée
-- [ ] Maquette accueil v2 livrée (`docs/maquettes/accueil/`, charte v4) : en attente de validation
+- [x] Maquette accueil validée par le propriétaire (2 janvier 2027) : haut de page du modèle 3 (titre, barre de recherche, photo et billet qui changent toutes les secondes), fonds clairs, bleu réservé à l'en-tête, au pied de page et aux moments forts (`docs/maquettes/accueil/`, modèles comparés dans `docs/maquettes/accueil-modeles/`)
 - [ ] Maquette fiche activité v1 livrée (`docs/maquettes/fiche-activite/`) : en attente de validation
 - [x] Plan du site : `docs/plan-du-site.md` (41 pages et modèles, dont espace client et espace pro)
 - [ ] Maquette blog « Carnet de route » v1 livrée (`docs/maquettes/blog/`, liste + article) : en attente de validation

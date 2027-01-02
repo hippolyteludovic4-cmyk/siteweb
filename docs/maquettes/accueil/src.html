@@ -379,6 +379,57 @@ section{padding-block:96px}
   .foot .sign{font-size:24px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Haut de page : photo et billet (modèle 3 validé) */
+.v3-hero{background:var(--brume);color:var(--encre);overflow:hidden;padding:0}
+.v3-hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-block:48px 40px}
+.v3-hero h1{font-size:clamp(42px,4.8vw,66px);font-weight:700}
+.v3-hero h1 em{font-style:normal;color:var(--orange)}
+.v3-hero .lead{font-size:20px;color:#3B4456;margin:16px 0 26px;max-width:44ch}
+.v3-legend{display:flex;gap:18px;margin-top:22px;font-size:15px;color:var(--gris);flex-wrap:wrap}
+.v3-legend span{display:inline-flex;align-items:center;gap:8px}
+.v3-legend i{width:12px;height:12px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 3px #fff}
+.v3-legend i.b{background:var(--bleu);box-shadow:0 0 0 3px #fff}
+.map{position:relative}
+.map svg{display:block;width:100%;height:auto;max-height:640px}
+.map .land{fill:#fff;stroke:#B7C2D3;stroke-width:2;filter:drop-shadow(0 18px 24px rgba(16,26,44,.10))}
+.map .route{fill:none;stroke:var(--orange);stroke-width:2;stroke-dasharray:6 6;opacity:.9}
+.map .pin{fill:var(--orange);stroke:#fff;stroke-width:3}
+.map .pin.home{fill:var(--bleu);stroke:#fff}
+.map .lab{font-family:Anton,sans-serif;font-size:22px;fill:var(--encre);letter-spacing:.02em}
+.map .sub{font-family:Carlito,sans-serif;font-size:13px;fill:var(--gris)}
+.map .sea{font-family:Outfit,sans-serif;font-size:13px;letter-spacing:.3em;fill:#8A96AA;text-transform:uppercase}
+.pop{position:absolute;right:-6px;top:auto;bottom:4%;width:250px;background:#fff;color:var(--encre);border-radius:var(--r-md);padding:14px 16px;box-shadow:0 24px 40px -18px rgba(16,26,44,.45)}
+.pop .t-route .code{font-size:22px}
+.pop b{display:block;font-family:Outfit,sans-serif;font-size:16px;line-height:1.25;margin:8px 0 6px}
+.pop .t-rate{margin-bottom:10px}
+.pop .row{display:flex;justify-content:space-between;align-items:center}
+.pop .btn{padding:8px 16px;font-size:14px}
+@media (max-width:1024px){.v3-hero .wrap{grid-template-columns:1fr}.map{max-width:520px;margin-inline:auto}}
+@media (max-width:640px){
+  .v3-hero .wrap{padding-block:32px 24px;gap:20px}
+  .v3-hero h1{font-size:38px}.v3-hero .lead{font-size:17px}
+  .map .lab{font-size:26px}.map .sub{display:none}
+  .pop{position:relative;right:auto;top:auto;width:auto;margin-top:-20px}
+}
+.v3-hero .search{border:1.5px solid var(--ligne);box-shadow:0 14px 30px -18px rgba(16,26,44,.35)}
+.v3-hero .hero-note{color:#3B4456}.v3-hero .hero-note a{color:var(--bleu)}.v3-hero .hero-note .ico{color:var(--orange)}
+.v3-photo{padding:0 0 70px 0}
+.v3-photo .ph{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/3.6}
+.v3-photo .ph{position:relative;background:var(--ligne)}
+.v3-photo .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .35s ease}
+.v3-photo .ph img.on{opacity:1}
+.v3-photo .pop{opacity:0;visibility:hidden;transition:opacity .2s ease,visibility 0s .2s}
+.v3-photo .pop.on{opacity:1;visibility:visible;transition:opacity .2s ease .1s}
+.dots{position:absolute;left:18px;top:18px;display:flex;gap:6px;background:#fff;border-radius:999px;padding:8px 10px}
+.dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:var(--ligne);cursor:pointer;transition:width .3s,background .3s}
+.dots button[aria-current]{width:24px;border-radius:999px;background:var(--orange)}
+.pause{position:absolute;right:18px;top:18px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;display:grid;place-items:center;cursor:pointer}
+.pause .ico{font-size:20px;color:var(--bleu);font-variation-settings:"FILL" 1}
+@media (prefers-reduced-motion:reduce){.v3-photo .ph img,.v3-photo .pop{transition:none}}
+.v3-photo .pop{left:auto;right:-28px;bottom:0;width:300px;filter:none}
+@media (max-width:640px){.v3-photo{padding:0;display:grid}.v3-photo .pop{grid-area:2/1;position:relative;left:auto;right:auto;bottom:auto;width:auto;margin:-40px 12px 0}}
+
 </style>
 </head>
 <body>
@@ -404,50 +455,57 @@ section{padding-block:96px}
 </header>
 
 <main>
-<section class="hero" aria-labelledby="h1">
+<section class="v3-hero" aria-labelledby="h1">
   <div class="wrap">
     <div>
-      <h1 id="h1">Toutes les aventures de Guyane, <em>testées et approuvées.</em></h1>
-      <p class="lead">Pirogue, forêt, îles, villages : on y est allés avant toi. Choisis ton départ, on s'occupe du reste.</p>
+      <h1 id="h1">De Saint-Laurent à Kaw, <em>toute la Guyane au départ.</em></h1>
+      <p class="lead">Toutes les aventures de Guyane, testées et approuvées par l'équipe, à réserver au même endroit.</p>
       <form class="search" role="search" onsubmit="return false">
-        <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
-        <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
-        <div class="field"><label for="p">Voyageurs</label><input id="p" placeholder="2 personnes"></div>
+        <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
+        <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
         <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
       </form>
-      <ul class="quick" aria-label="Accès rapides">
-        <li><a href="#departs"><span class="ico" aria-hidden="true">event_available</span>Ce week-end</a></li>
-        <li><a href="#nuits"><span class="ico" aria-hidden="true">bedtime</span>Nuits insolites</a></li>
-        <li><a href="#"><span class="ico" aria-hidden="true">group</span>En famille</a></li>
-        <li><a href="#"><span class="ico" aria-hidden="true">sell</span>Moins de 40 €</a></li>
-      </ul>
-      <p class="hero-note"><span class="ico" aria-hidden="true">edit_calendar</span>Pas de créneau le jour où tu es libre ? <a href="#date">Propose ta date</a></p>
     </div>
-
-    <div class="hero-visual">
-      <div class="hero-photo"><img src="assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw, vu depuis le lodge flottant"></div>
-      <div class="pass-sh">
-      <article class="pass" aria-label="Départ à la une : une nuit dans les marais de Kaw">
-        <div class="pass-main">
-          <div class="pass-head">{{LOGO}}<span class="tag">Carte d'embarquement</span></div>
-          <div class="route">
-            <div><span class="code">CAY</span><small>Cayenne</small></div>
-            <div class="dash"><span class="ico" aria-label="en pirogue">rowing</span></div>
-            <div style="text-align:right"><span class="code">KAW</span><small>Marais de Kaw</small></div>
-          </div>
-          <p class="pass-title">Une nuit sur un lodge flottant, au cœur des marais</p>
-          <dl class="pass-meta">
-            <div><dt>Passager</dt><dd>Toi</dd></div>
-            <div><dt>Durée</dt><dd>1 nuit</dd></div>
-            <div><dt>Porte</dt><dd>Dégrad de Kaw</dd></div>
-          </dl>
-        </div>
-        <div class="pass-stub">
-          <span class="stub-price">dès<b>95 €</b></span>
-          <div class="barcode" aria-hidden="true"></div>
-        </div>
-      </article>
+    <div class="map v3-photo" id="diapo" aria-roledescription="diaporama" aria-label="Départs à la une">
+      <div class="ph">
+        <img src="assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw, vu depuis le lodge flottant" class="on">
+        <img src="../fiche-activite/photos/s5.jpg" alt="Baignade dans le lagon des îles du Salut" aria-hidden="true">
+        <img src="assets/photos/comte2.jpg" alt="Une pirogue sur la rivière de la Comté, entre les arbres" aria-hidden="true">
+        <img src="assets/photos/yiyi.jpg" alt="Les pripris de Yiyi vus du ciel, des aigrettes sur l'eau" aria-hidden="true">
+        <img src="assets/photos/wapa.jpg" alt="Le carbet du Wapa Lodge éclairé le soir, en pleine forêt" aria-hidden="true">
       </div>
+      <div class="pop on">
+        <div class="t-route"><span class="code">CAY</span><span class="dash"></span><span class="code">KAW</span></div>
+        <b>Une nuit sur un lodge flottant, au cœur des marais</b>
+        <p class="t-rate"><span class="st" role="img" aria-label="Note 4,7 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star_half</i></span><b style="display:inline;margin:0">4,7</b>· 3 avis</p>
+        <div class="row"><span class="t-price">dès <b style="display:inline;margin:0">95 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </div>
+      <div class="pop" aria-hidden="true">
+        <div class="t-route"><span class="code">KOU</span><span class="dash"></span><span class="code">SALUT</span></div>
+        <b>Une journée aux îles du Salut, entre bagne et lagon</b>
+        <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b style="display:inline;margin:0">5,0</b>· 5 avis</p>
+        <div class="row"><span class="t-price">dès <b style="display:inline;margin:0">39 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </div>
+      <div class="pop" aria-hidden="true">
+        <div class="t-route"><span class="code">ROU</span><span class="dash"></span><span class="code">CMT</span></div>
+        <b>La Comté en pirogue, au cœur de la forêt</b>
+        <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b style="display:inline;margin:0">5,0</b>· 2 avis</p>
+        <div class="row"><span class="t-price">dès <b style="display:inline;margin:0">89 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </div>
+      <div class="pop" aria-hidden="true">
+        <div class="t-route"><span class="code">SIN</span><span class="dash"></span><span class="code">YIYI</span></div>
+        <b>Les pripris de Yiyi en kayak, un marais classé Ramsar</b>
+        <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b style="display:inline;margin:0">5,0</b>· 1 avis</p>
+        <div class="row"><span class="t-price">dès <b style="display:inline;margin:0">73 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </div>
+      <div class="pop" aria-hidden="true">
+        <div class="t-route"><span class="code">KOU</span><span class="dash"></span><span class="code">WAPA</span></div>
+        <b>Le Wapa Lodge, une nuit en pleine forêt amazonienne</b>
+        <p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b style="display:inline;margin:0">5,0</b>· 4 avis</p>
+        <div class="row"><span class="t-price">dès <b style="display:inline;margin:0">196 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </div>
+      <div class="dots" role="group" aria-label="Choisir une photo"><button aria-label="Photo 1 : KAW" aria-current="true"></button><button aria-label="Photo 2 : SALUT"></button><button aria-label="Photo 3 : CMT"></button><button aria-label="Photo 4 : YIYI"></button><button aria-label="Photo 5 : WAPA"></button></div>
+      <button class="pause" aria-label="Mettre le diaporama en pause"><span class="ico" aria-hidden="true">pause</span></button>
     </div>
   </div>
 </section>
@@ -666,5 +724,18 @@ section{padding-block:96px}
     <div class="foot-bot"><span>© Tropixory · Guyane · 973</span><div class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div></div>
   </div>
 </footer>
+<script>
+(function(){var d=document.getElementById('diapo');if(!d)return;
+var im=d.querySelectorAll('.ph img'),po=d.querySelectorAll('.pop'),dt=d.querySelectorAll('.dots button'),pb=d.querySelector('.pause'),i=0,t=null,
+rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches,stop=rm;
+function go(n){[im,po].forEach(function(l){l[i].classList.remove('on');l[i].setAttribute('aria-hidden','true')});dt[i].removeAttribute('aria-current');
+i=(n+im.length)%im.length;[im,po].forEach(function(l){l[i].classList.add('on');l[i].removeAttribute('aria-hidden')});dt[i].setAttribute('aria-current','true')}
+function run(){clearInterval(t);if(!stop)t=setInterval(function(){go(i+1)},1000)}
+dt.forEach(function(b,k){b.onclick=function(){go(k);run()}});
+pb.onclick=function(){stop=!stop;pb.querySelector('.ico').textContent=stop?'play_arrow':'pause';pb.setAttribute('aria-label',stop?'Relancer le diaporama':'Mettre le diaporama en pause');run()};
+if(rm){pb.querySelector('.ico').textContent='play_arrow';pb.setAttribute('aria-label','Relancer le diaporama')}
+d.addEventListener('mouseenter',function(){clearInterval(t)});d.addEventListener('mouseleave',run);
+d.addEventListener('focusin',function(){clearInterval(t)});d.addEventListener('focusout',run);run()})();
+</script>
 </body>
 </html>
