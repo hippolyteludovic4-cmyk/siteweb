@@ -8,7 +8,7 @@ Exemple : « Journée aux îles du Salut » (Tropic Alizés), avec le contenu r�
 Statut : **en attente de validation**.
 
 À confirmer :
-- le tampon « Testé par l'équipe », à n'afficher que si l'activité a vraiment été testée ;
+- le tampon « Testé par l'équipe » a été retiré à la demande du propriétaire (janvier 2027) ;
 - les horaires du programme, reconstitués à partir de la fiche actuelle ;
 - les jours de départ affichés dans le calendrier (exemple) ;
 - les engagements « confirmation par e-mail avec carte d'embarquement » et « une personne joignable pendant ton séjour ».
