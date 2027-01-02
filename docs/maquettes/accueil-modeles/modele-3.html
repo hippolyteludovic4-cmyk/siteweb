@@ -417,10 +417,10 @@ section{padding-block:96px}
 .v3-photo{padding:0 0 70px 0}
 .v3-photo .ph{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/3.6}
 .v3-photo .ph{position:relative;background:var(--ligne)}
-.v3-photo .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .9s ease}
+.v3-photo .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .35s ease}
 .v3-photo .ph img.on{opacity:1}
-.v3-photo .pop{opacity:0;visibility:hidden;transition:opacity .5s ease .2s,visibility 0s .7s}
-.v3-photo .pop.on{opacity:1;visibility:visible;transition:opacity .5s ease .25s}
+.v3-photo .pop{opacity:0;visibility:hidden;transition:opacity .2s ease,visibility 0s .2s}
+.v3-photo .pop.on{opacity:1;visibility:visible;transition:opacity .2s ease .1s}
 .dots{position:absolute;left:18px;top:18px;display:flex;gap:6px;background:#fff;border-radius:999px;padding:8px 10px}
 .dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:var(--ligne);cursor:pointer;transition:width .3s,background .3s}
 .dots button[aria-current]{width:24px;border-radius:999px;background:var(--orange)}
@@ -519,7 +519,7 @@ var im=d.querySelectorAll('.ph img'),po=d.querySelectorAll('.pop'),dt=d.querySel
 rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches,stop=rm;
 function go(n){[im,po].forEach(function(l){l[i].classList.remove('on');l[i].setAttribute('aria-hidden','true')});dt[i].removeAttribute('aria-current');
 i=(n+im.length)%im.length;[im,po].forEach(function(l){l[i].classList.add('on');l[i].removeAttribute('aria-hidden')});dt[i].setAttribute('aria-current','true')}
-function run(){clearInterval(t);if(!stop)t=setInterval(function(){go(i+1)},5000)}
+function run(){clearInterval(t);if(!stop)t=setInterval(function(){go(i+1)},1000)}
 dt.forEach(function(b,k){b.onclick=function(){go(k);run()}});
 pb.onclick=function(){stop=!stop;pb.querySelector('.ico').textContent=stop?'play_arrow':'pause';pb.setAttribute('aria-label',stop?'Relancer le diaporama':'Mettre le diaporama en pause');run()};
 if(rm){pb.querySelector('.ico').textContent='play_arrow';pb.setAttribute('aria-label','Relancer le diaporama')}
