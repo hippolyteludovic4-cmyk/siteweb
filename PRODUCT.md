@@ -52,7 +52,7 @@ Confirmé par le propriétaire, face à GetYourGuide, Airbnb ou le contact direc
 ## Capabilities and Constraints
 
 - Existant à conserver : réservation et paiement en ligne, comptes clients, favoris, cartes cadeaux, inscription et tableau de bord prestataires, blog, newsletter, bandeau de consentement cookies.
-- **Nouvelle fonctionnalité demandée : proposition de date par le client.** Un client peut proposer ses propres dates pour une activité ou un hébergement. Non décidé : si la proposition passe par le prestataire qui accepte ou refuse, par l'équipe Tropixory, ou par les deux ; et si elle concerne toutes les offres ou seulement certaines.
+- **Nouvelle fonctionnalité demandée : proposition de date par le client.** Elle concerne uniquement les activités (pas les hébergements). Cas d'usage : l'activité n'a pas encore de date ouverte (par exemple dans 3 mois), mais le client sait déjà quand il vient. Il propose son jour et le nombre de voyageurs depuis la page de l'activité qui l'intéresse, sans payer ; il paie une fois la date confirmée. Non décidé : qui accepte (le prestataire, l'équipe Tropixory, ou les deux).
 - Le référencement existant doit être préservé : adresses des pages conservées ou redirigées.
 - Canaux de contact à mettre en avant : non décidés. Adresse officielle connue : contact@tropixory.com.
 - La charte range les activités en **huit rayons** (Fleuve, Forêt, Faune, Mer & îles, Culture, Saveurs, Sensations, Espace), différents des catégories actuelles : le passage demandera des redirections pour ne pas perdre le référencement.

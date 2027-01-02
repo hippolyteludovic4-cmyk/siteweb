@@ -245,6 +245,9 @@ section{padding-block:96px}
 .f .in .ico{color:var(--bleu);font-size:20px}
 .f .hint{font-size:14px;color:var(--gris)}
 .propose-card .btn{margin-top:20px;width:100%;justify-content:center}
+.propose-lab{display:flex;align-items:center;gap:8px;font:600 14px Outfit,sans-serif;color:var(--gris);margin-bottom:12px}
+.propose-lab .ico{font-size:19px;color:var(--bleu)}
+.date-link{display:inline-flex;margin-top:24px}
 .cal{display:flex;gap:8px;margin-top:4px}
 .day{flex:1;border:1.5px solid #CBD4E1;border-radius:12px;text-align:center;padding:8px 0;font-family:Outfit,sans-serif;font-size:13px;color:var(--gris)}
 .day b{display:block;font-size:19px;color:var(--encre)}
@@ -713,24 +716,26 @@ d.addEventListener('focusin',function(){clearInterval(t)});d.addEventListener('f
 <section class="date" id="date" aria-labelledby="h-date">
   <div class="wrap">
     <div>
-      <h2 id="h-date">Pas de départ le jour où tu es libre ? <em>Propose ta date.</em></h2>
-      <p class="intro">Tu choisis l'activité, tu proposes ton jour et le nombre de voyageurs. Le prestataire regarde s'il peut t'emmener.</p>
+      <h2 id="h-date">Pas encore de départ à ta date ? <em>Propose-la.</em></h2>
+      <p class="intro">Certaines activités n'ouvrent leurs dates que quelques semaines à l'avance. Tu sais déjà quand tu viens ? Sur la page de l'activité qui te plaît, propose ton jour et le nombre de voyageurs.</p>
       <ul class="how">
-        <li><span class="ico" aria-hidden="true">edit_calendar</span>Tu proposes ta date, sans payer</li>
+        <li><span class="ico" aria-hidden="true">edit_calendar</span>Depuis la page de l'activité, tu proposes ta date, sans payer</li>
         <li><span class="ico" aria-hidden="true">event_available</span>Le prestataire accepte ou te propose un autre jour</li>
         <li><span class="ico" aria-hidden="true">lock</span>Tu paies seulement quand c'est confirmé</li>
       </ul>
+      <a class="link date-link" href="#departs">Choisir une activité <span class="ico" aria-hidden="true">arrow_forward</span></a>
     </div>
     <div class="propose">
-      <form class="propose-card" onsubmit="return false" aria-label="Proposer une date">
+      <p class="propose-lab"><span class="ico" aria-hidden="true">info</span>Aperçu : ce que tu verras sur la page de l'activité</p>
+      <form class="propose-card" onsubmit="return false" aria-label="Exemple de proposition de date sur une page d'activité">
         <h3>Propose ton départ</h3>
         <div class="form-grid">
           <div class="f full"><label>Activité</label><div class="in"><span class="ico" aria-hidden="true">sailing</span>Une journée aux îles du Salut</div></div>
           <div class="f full"><label>Ta date</label>
             <div class="cal" aria-label="Choix de la date">
-              <div class="day off">jeu.<b>12</b></div><div class="day off">ven.<b>13</b></div><div class="day pick">sam.<b>14</b></div><div class="day">dim.<b>15</b></div><div class="day off">lun.<b>16</b></div>
+              <div class="day off">jeu.<b>8</b></div><div class="day off">ven.<b>9</b></div><div class="day pick">sam.<b>10</b></div><div class="day off">dim.<b>11</b></div><div class="day off">lun.<b>12</b></div>
             </div>
-            <span class="hint">Hachuré : pas de départ prévu ce jour-là. Tu peux quand même le proposer.</span>
+            <span class="hint">Avril 2027 : aucun départ ouvert pour l'instant. Tu peux quand même proposer ton jour.</span>
           </div>
           <div class="f"><label>Voyageurs</label><div class="in"><span class="ico" aria-hidden="true">group</span>4 personnes</div></div>
           <div class="f"><label>Moment</label><div class="in"><span class="ico" aria-hidden="true">schedule</span>Matin</div></div>

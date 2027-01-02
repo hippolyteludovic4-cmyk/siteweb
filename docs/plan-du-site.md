@@ -17,7 +17,7 @@ Légende : ✅ maquette v1 faite · ⬜ à faire · (WooCommerce) / (WCFM) = pag
 | 6 | Page prestataire (vitrine publique) | ⬜ | présentation, offres, avis |
 | 7 | Le concept / Testé par l'équipe | ⬜ | |
 | 8 | Groupes et entreprises | ⬜ | avec demande de devis |
-| 9 | Propose ta date | ⬜ | formulaire, aussi accessible depuis chaque fiche |
+| 9 | Propose ta date | ✅ | pas une page à part : un volet de la fiche activité (page 4), pour les dates pas encore ouvertes. Uniquement pour les activités |
 | 10 | Cartes cadeaux (offrir) | ⬜ | |
 | 11 | Devenir prestataire | ⬜ | page de recrutement des guides et hébergeurs |
 | 12 | Carnet de route : liste des articles | ✅ | sert aussi aux pages de rubrique |
@@ -73,5 +73,5 @@ Légende : ✅ maquette v1 faite · ⬜ à faire · (WooCommerce) / (WCFM) = pag
 
 ## Points à décider
 
-- Le circuit « Propose ta date » : qui accepte (prestataire, équipe Tropixory ou les deux), et pour quelles offres. Il change les pages 9, 23 et 33.
+- Le circuit « Propose ta date » (activités uniquement, depuis la fiche activité) : qui accepte (prestataire, équipe Tropixory ou les deux). Il change les pages 23 et 33.
 - L'espace pro tourne sous WCFM : on peut l'habiller (couleurs, polices, logo, tableau de bord simplifié) sans le refaire entièrement. Une refonte complète de cet espace coûterait beaucoup plus cher.
