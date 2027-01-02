@@ -35,6 +35,7 @@ Dernière mise à jour : 1er janvier 2027
 - [ ] Spécification de la refonte avec EGM (pages, fonctionnalités dont la proposition de date, redirections)
 - [ ] Maquette accueil v1 livrée (`docs/maquettes/accueil/`) : en attente de validation
 - [ ] Maquette fiche activité v1 livrée (`docs/maquettes/fiche-activite/`) : en attente de validation
+- [x] Plan du site : `docs/plan-du-site.md` (41 pages et modèles, dont espace client et espace pro)
 - [ ] Maquette blog « Carnet de route » v1 livrée (`docs/maquettes/blog/`, liste + article) : en attente de validation
 - [ ] Maquettes ordinateur **et** mobile présentées et validées par l'utilisateur, page par page, avant toute construction
 
