@@ -173,6 +173,19 @@
 .day-acts .btn{justify-content:center}
 .agenda{display:none}
 
+.wk{margin-bottom:24px}
+.wk-g{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:6px}
+.wd{background:#F7F9FC;border-radius:12px;padding:8px 6px;display:flex;flex-direction:column;gap:4px;min-height:104px;min-width:0}
+.wd-h{font-family:Anton,sans-serif;font-size:22px;line-height:1;color:var(--encre);margin-bottom:4px}
+.wd-h small{display:block;font:600 11px Outfit,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gris);margin-bottom:2px}
+.wd.today{background:#fff;outline:2px solid var(--orange);outline-offset:-2px}
+.wd.today .wd-h{color:var(--orange)}
+.wd.closed{background:repeating-linear-gradient(135deg,#F1F4F8 0 6px,#fff 6px 12px)}
+.wd.closed em{font:600 12px Outfit,sans-serif;color:var(--gris);font-style:normal}
+.wd .ev{flex-direction:column;gap:0;font-size:11px;padding:4px 6px}
+@media (max-width:1100px){.wk-g{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media (max-width:640px){.wk-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-18px;padding-inline:18px}.wd{flex:0 0 84px;scroll-snap-align:start}.wk .card-h{flex-wrap:wrap}}
+
 /* coupons */
 .toggle{width:42px;height:24px;border-radius:999px;background:#CBD4E1;position:relative;border:0;cursor:pointer;flex:none}
 .toggle::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .2s}
