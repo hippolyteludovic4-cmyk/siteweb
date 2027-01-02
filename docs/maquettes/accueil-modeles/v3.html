@@ -1,24 +1,24 @@
 <style>
 /* Modèle 3 : la carte */
-.v3-hero{background:var(--bleu);color:#fff;overflow:hidden;padding:0}
+.v3-hero{background:var(--brume);color:var(--encre);overflow:hidden;padding:0}
 .v3-hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-block:48px 40px}
 .v3-hero h1{font-size:clamp(42px,4.8vw,66px);font-weight:700}
 .v3-hero h1 em{font-style:normal;color:var(--orange)}
-.v3-hero .lead{font-size:20px;color:#D8DFEA;margin:16px 0 26px;max-width:44ch}
-.v3-legend{display:flex;gap:18px;margin-top:22px;font-size:15px;color:#B7C2D3;flex-wrap:wrap}
+.v3-hero .lead{font-size:20px;color:#3B4456;margin:16px 0 26px;max-width:44ch}
+.v3-legend{display:flex;gap:18px;margin-top:22px;font-size:15px;color:var(--gris);flex-wrap:wrap}
 .v3-legend span{display:inline-flex;align-items:center;gap:8px}
 .v3-legend i{width:12px;height:12px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 3px #fff}
-.v3-legend i.b{background:#fff;box-shadow:0 0 0 3px var(--orange)}
+.v3-legend i.b{background:var(--bleu);box-shadow:0 0 0 3px #fff}
 .map{position:relative}
 .map svg{display:block;width:100%;height:auto;max-height:640px}
-.map .land{fill:#1C3156;stroke:#3A4A68;stroke-width:2}
+.map .land{fill:#fff;stroke:#B7C2D3;stroke-width:2;filter:drop-shadow(0 18px 24px rgba(16,26,44,.10))}
 .map .route{fill:none;stroke:var(--orange);stroke-width:2;stroke-dasharray:6 6;opacity:.9}
 .map .pin{fill:var(--orange);stroke:#fff;stroke-width:3}
-.map .pin.home{fill:#fff;stroke:var(--orange)}
-.map .lab{font-family:Anton,sans-serif;font-size:22px;fill:#fff;letter-spacing:.02em}
-.map .sub{font-family:Carlito,sans-serif;font-size:13px;fill:#B7C2D3}
-.map .sea{font-family:Outfit,sans-serif;font-size:13px;letter-spacing:.3em;fill:#5B6E92;text-transform:uppercase}
-.pop{position:absolute;right:-6px;top:47%;width:250px;background:#fff;color:var(--encre);border-radius:var(--r-md);padding:14px 16px;box-shadow:0 24px 40px -18px rgba(0,0,0,.55)}
+.map .pin.home{fill:var(--bleu);stroke:#fff}
+.map .lab{font-family:Anton,sans-serif;font-size:22px;fill:var(--encre);letter-spacing:.02em}
+.map .sub{font-family:Carlito,sans-serif;font-size:13px;fill:var(--gris)}
+.map .sea{font-family:Outfit,sans-serif;font-size:13px;letter-spacing:.3em;fill:#8A96AA;text-transform:uppercase}
+.pop{position:absolute;right:-6px;top:auto;bottom:4%;width:250px;background:#fff;color:var(--encre);border-radius:var(--r-md);padding:14px 16px;box-shadow:0 24px 40px -18px rgba(16,26,44,.45)}
 .pop .t-route .code{font-size:22px}
 .pop b{display:block;font-family:Outfit,sans-serif;font-size:16px;line-height:1.25;margin:8px 0 6px}
 .pop .t-rate{margin-bottom:10px}
@@ -31,6 +31,8 @@
   .map .lab{font-size:26px}.map .sub{display:none}
   .pop{position:relative;right:auto;top:auto;width:auto;margin-top:-20px}
 }
+.v3-hero .search{border:1.5px solid var(--ligne);box-shadow:0 14px 30px -18px rgba(16,26,44,.35)}
+.v3-hero .hero-note{color:#3B4456}.v3-hero .hero-note a{color:var(--bleu)}.v3-hero .hero-note .ico{color:var(--orange)}
 </style>
 <section class="v3-hero" aria-labelledby="h1">
   <div class="wrap">
@@ -45,7 +47,7 @@
       <p class="v3-legend"><span><i class="b"></i>Cayenne, ton point de départ</span><span><i></i>Une destination à réserver</span></p>
     </div>
     <div class="map">
-      <svg viewBox="-40 -30 {{MW}} 780" role="img" aria-label="Carte de la Guyane avec les destinations au départ de Cayenne">
+      <svg viewBox="-40 -40 680 800" role="img" aria-label="Carte de la Guyane avec les destinations au départ de Cayenne">
         <text class="sea" x="330" y="-6">Océan Atlantique</text>
         <path class="land" d="{{MAP}}"/>
         <path class="route" d="M{{X:CAY}},{{Y:CAY}} Q{{X:KOU}},60 {{X:SALUT}},{{Y:SALUT}}"/>
@@ -62,7 +64,7 @@
         <g><circle class="pin" cx="{{X:PTS}}" cy="{{Y:PTS}}" r="7"/><text class="lab" x="{{X:PTS}}" y="{{Y:PTS}}" dx="-20" dy="32">PTS</text></g>
         <g><circle class="pin" cx="{{X:SLM}}" cy="{{Y:SLM}}" r="7"/><text class="lab" x="{{X:SLM}}" y="{{Y:SLM}}" dx="12" dy="8">SLM</text><text class="sub" x="{{X:SLM}}" y="{{Y:SLM}}" dx="12" dy="26">Saint-Laurent</text></g>
         <g><circle class="pin" cx="{{X:VOL}}" cy="{{Y:VOL}}" r="7"/><text class="lab" x="{{X:VOL}}" y="{{Y:VOL}}" dx="12" dy="8">VOL</text><text class="sub" x="{{X:VOL}}" y="{{Y:VOL}}" dx="12" dy="26">Chutes Voltaire</text></g>
-        <g><circle class="pin" cx="{{X:SAÜL}}" cy="{{Y:SAÜL}}" r="8"/><text class="lab" x="{{X:SAÜL}}" y="{{Y:SAÜL}}" dx="14" dy="8">SAÜL</text><text class="sub" x="{{X:SAÜL}}" y="{{Y:SAÜL}}" dx="14" dy="26">Au cœur de la forêt</text></g>
+        <g><circle class="pin" cx="{{X:SAÜL}}" cy="{{Y:SAÜL}}" r="8"/><text class="lab" x="{{X:SAÜL}}" y="{{Y:SAÜL}}" dx="-62" dy="8">SAÜL</text><text class="sub" x="{{X:SAÜL}}" y="{{Y:SAÜL}}" dx="-100" dy="26">Au cœur de la forêt</text></g>
         <g><circle class="pin" cx="{{X:CMT}}" cy="{{Y:CMT}}" r="7"/><text class="lab" x="{{X:CMT}}" y="{{Y:CMT}}" dx="-62" dy="10">CMT</text></g>
         <g><circle class="pin" cx="{{X:CAC}}" cy="{{Y:CAC}}" r="7"/><text class="lab" x="{{X:CAC}}" y="{{Y:CAC}}" dx="-58" dy="14">CAC</text></g>
         <g><circle class="pin" cx="{{X:AWA}}" cy="{{Y:AWA}}" r="7"/><text class="lab" x="{{X:AWA}}" y="{{Y:AWA}}" dx="14" dy="14">AWA</text></g>

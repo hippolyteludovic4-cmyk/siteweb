@@ -1,5 +1,7 @@
 # Accueil : 5 modèles à comparer
 
+Version claire : fond blanc ou brume en haut de page, le bleu reste pour l'en-tête, le pied de page et le tableau du modèle 2. Même barre de recherche partout (celle du modèle 3).
+
 Chaque modèle change le haut de page et ajoute une section signature. La suite de la page (départs, rayons, nuits, blog) reste la même.
 
 | Modèle | Idée | Section signature |

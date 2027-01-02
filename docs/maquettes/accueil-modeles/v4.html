@@ -1,26 +1,26 @@
 <style>
 /* Modèle 4 : par envie */
-.v4-hero{background:var(--bleu);color:#fff;padding-block:56px 64px}
+.v4-hero{background:#fff;color:var(--encre);padding-block:56px 64px}
 .v4-hero .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:center}
 .v4-hero h1{font-size:clamp(42px,4.8vw,68px);font-weight:700}
 .v4-hero h1 em{font-style:normal;color:var(--orange)}
-.v4-hero .lead{font-size:20px;color:#D8DFEA;margin:16px 0 28px;max-width:42ch}
+.v4-hero .lead{font-size:20px;color:#3B4456;margin:16px 0 28px;max-width:42ch}
 .envies{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 26px}
-.envies button{font:600 17px/1 Outfit,sans-serif;color:#fff;background:transparent;border:1.5px solid #3A4A68;border-radius:999px;padding:12px 18px 12px 12px;display:inline-flex;align-items:center;gap:10px;cursor:pointer;transition:background .2s,border-color .2s}
-.envies button .ico{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#1C3156;font-size:19px;font-variation-settings:"FILL" 1}
-.envies button:hover{border-color:#fff}
-.envies button[aria-pressed="true"]{background:#fff;color:var(--encre);border-color:#fff}
+.envies button{font:600 17px/1 Outfit,sans-serif;color:var(--encre);background:#fff;border:1.5px solid var(--ligne);border-radius:999px;padding:12px 18px 12px 12px;display:inline-flex;align-items:center;gap:10px;cursor:pointer;transition:background .2s,border-color .2s}
+.envies button .ico{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--brume);color:var(--bleu);font-size:19px;font-variation-settings:"FILL" 1}
+.envies button:hover{border-color:var(--bleu)}
+.envies button[aria-pressed="true"]{background:var(--bleu);color:#fff;border-color:var(--bleu)}
 .envies button[aria-pressed="true"] .ico{background:var(--orange);color:#fff}
 .v4-go{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 .v4-go .btn{font-size:17px;padding:15px 26px}
-.v4-go p{color:#B7C2D3;font-size:16px}
-.v4-go p b{color:#fff;font-family:Outfit,sans-serif}
+.v4-go p{color:var(--gris);font-size:16px}
+.v4-go p b{color:var(--encre);font-family:Outfit,sans-serif}
 .mosaic{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:230px 180px 200px;gap:12px}
-.mosaic figure{margin:0;border-radius:var(--r-md);overflow:hidden;position:relative;background:#1C3156}
+.mosaic figure{margin:0;border-radius:var(--r-md);overflow:hidden;position:relative;background:var(--brume)}
 .mosaic figure:nth-child(1){grid-row:1/3}
 .mosaic figure:nth-child(4){grid-column:1/-1}
 .mosaic img{width:100%;height:100%;object-fit:cover;display:block}
-.mosaic figcaption{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--encre);border-radius:999px;padding:5px 12px;font:600 13px Outfit,sans-serif;display:inline-flex;gap:6px;align-items:center}
+.mosaic figcaption{box-shadow:0 6px 14px -6px rgba(16,26,44,.4);position:absolute;left:10px;bottom:10px;background:#fff;color:var(--encre);border-radius:999px;padding:5px 12px;font:600 13px Outfit,sans-serif;display:inline-flex;gap:6px;align-items:center}
 .mosaic figcaption .code{font-size:15px;color:var(--orange)}
 .mosaic figure.dim{opacity:.35}
 .v4-res{padding-block:88px 0}
@@ -34,12 +34,20 @@
   .mosaic{grid-template-rows:170px 130px 150px;gap:8px}
   .v4-go .btn{width:100%;justify-content:center}
 }
+.v4-hero .search{border:1.5px solid var(--ligne);box-shadow:0 14px 30px -18px rgba(16,26,44,.35)}
+.v4-or{font:600 15px Outfit,sans-serif;color:var(--gris);margin:26px 0 12px}
 </style>
 <section class="v4-hero" aria-labelledby="h1">
   <div class="wrap">
     <div>
       <h1 id="h1">Dis-nous ce qui te fait envie, <em>on te dit où aller.</em></h1>
-      <p class="lead">Toutes les aventures de Guyane, testées et approuvées par l'équipe. Choisis une ou plusieurs envies.</p>
+      <p class="lead">Toutes les aventures de Guyane, testées et approuvées par l'équipe. Cherche une destination, ou laisse-toi guider par tes envies.</p>
+      <form class="search" role="search" onsubmit="return false">
+        <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
+        <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
+        <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
+      </form>
+      <p class="v4-or">Ou choisis une ou plusieurs envies :</p>
       <ul class="envies" aria-label="Tes envies">
         <li><button aria-pressed="true"><span class="ico" aria-hidden="true">bedtime</span>Dormir en pleine nature</button></li>
         <li><button aria-pressed="true"><span class="ico" aria-hidden="true">pets</span>Voir des animaux</button></li>

@@ -1,11 +1,11 @@
 <style>
 /* Modèle 2 : tableau des départs */
-.v2-hero{background:var(--bleu);color:#fff;position:relative;padding:0}
+.v2-hero{background:var(--brume);color:var(--encre);position:relative;padding:0}
 .v2-hero .wrap{position:relative;padding-block:56px 72px}
 .v2-top{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end;margin-bottom:36px}
 .v2-top h1{font-size:clamp(44px,5vw,72px);font-weight:700}
 .v2-top h1 em{font-style:normal;color:var(--orange)}
-.v2-top .lead{font-size:20px;color:#D8DFEA;max-width:44ch}
+.v2-top .lead{font-size:20px;color:#3B4456;max-width:44ch}
 .board2{background:var(--encre);border-radius:var(--r-lg);padding:26px 30px 14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
 .b2-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .b2-head b{font-family:Outfit,sans-serif;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
@@ -46,6 +46,8 @@
   .b2-buy{justify-content:space-between;margin-top:8px}
   .v2-search .search{flex-direction:column;align-items:stretch;border-radius:var(--r-md)}
 }
+.v2-hero .search{border:1.5px solid var(--ligne);box-shadow:0 14px 30px -18px rgba(16,26,44,.35)}
+.v2-hero .hero-note{color:#3B4456}.v2-hero .hero-note a{color:var(--bleu)}.v2-hero .hero-note .ico{color:var(--orange)}
 </style>
 <section class="v2-hero" aria-labelledby="h1">
   <div class="wrap">

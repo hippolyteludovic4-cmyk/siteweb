@@ -1,13 +1,13 @@
 <style>
 /* Modèle 5 : le carnet de voyage */
-.v5-hero{background:var(--bleu);color:#fff;padding:0;position:relative;z-index:1}
+.v5-hero{background:#fff;color:var(--encre);padding:0;position:relative;z-index:1}
 .v5-hero .wrap{padding-block:56px 0}
-.v5-kicker{display:flex;align-items:center;gap:14px;font:600 14px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#B7C2D3}
+.v5-kicker{display:flex;align-items:center;gap:14px;font:600 14px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gris)}
 .v5-kicker .code{font-size:22px;color:var(--orange);letter-spacing:.02em}
 .v5-hero h1{font-size:clamp(48px,6.4vw,96px);font-weight:700;line-height:.98;margin:18px 0 0;max-width:13ch}
 .v5-hero h1 em{font-style:normal;color:var(--orange)}
 .v5-row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-top:28px}
-.v5-row .lead{font-size:20px;color:#D8DFEA;max-width:46ch}
+.v5-row .lead{font-size:20px;color:#3B4456;max-width:46ch}
 .v5-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:44px;transform:translateY(60px)}
 .v5-strip figure{margin:0}
 .v5-strip .ph{border-radius:var(--r-md);overflow:hidden;aspect-ratio:3/4}
@@ -50,6 +50,8 @@
   .jour h3{font-size:20px}.jour .txt p{font-size:16px}
   .semaine-foot{flex-direction:column;align-items:flex-start}
 }
+.v5-hero .search{border:1.5px solid var(--ligne);box-shadow:0 14px 30px -18px rgba(16,26,44,.35)}
+.v5-hero .hero-note{color:#3B4456}.v5-hero .hero-note a{color:var(--bleu)}.v5-hero .hero-note .ico{color:var(--orange)}
 </style>
 <section class="v5-hero" aria-labelledby="h1">
   <div class="wrap">
@@ -59,6 +61,7 @@
       <p class="lead">Toutes les aventures de Guyane, testées et approuvées par l'équipe, à réserver au même endroit. Voici par exemple la semaine qu'on te conseille.</p>
       <form class="search" role="search" onsubmit="return false">
         <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
+        <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
         <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
       </form>
     </div>

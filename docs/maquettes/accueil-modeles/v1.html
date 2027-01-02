@@ -34,6 +34,7 @@
   .film-strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 8px;gap:12px;scrollbar-width:none}
   .film-strip li{flex:0 0 62%;scroll-snap-align:start}
 }
+.v1-hero + *{}
 </style>
 <section class="v1-hero" aria-labelledby="h1">
   <div class="v1-photo"><img src="../blog/photos/rando.jpg" alt="La forêt tropicale descend jusqu'à l'océan, un îlet au large"></div>
@@ -44,11 +45,10 @@
         <h1 id="h1">Entre fleuve, forêt et océan, <em>la Guyane t'attend.</em></h1>
         <p class="lead">Toutes les aventures de Guyane, testées et approuvées par l'équipe, à réserver au même endroit.</p>
         <form class="search" role="search" onsubmit="return false">
-          <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
-          <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
-          <div class="field"><label for="p">Voyageurs</label><input id="p" placeholder="2 personnes"></div>
-          <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
-        </form>
+        <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
+        <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
+        <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
+      </form>
         <ul class="quick" aria-label="Accès rapides">
           <li><a href="#departs"><span class="ico" aria-hidden="true">event_available</span>Ce week-end</a></li>
           <li><a href="#nuits"><span class="ico" aria-hidden="true">bedtime</span>Nuits insolites</a></li>
