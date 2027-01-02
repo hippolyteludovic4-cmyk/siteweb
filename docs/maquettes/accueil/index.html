@@ -224,6 +224,15 @@ section{padding-block:96px}
 .social a{text-decoration:none}
 
 /* Mobile */
+.nav a{white-space:nowrap}
+@media (max-width:1279px){
+  .nav{gap:20px}
+  .wa-label{display:none}
+}
+@media (max-width:1180px){
+  .nav{display:none}
+  .burger{display:block}
+}
 @media (max-width:1024px){
   .nav,.wa-label{display:none}
   .tickets{grid-template-columns:repeat(2,1fr)}
@@ -295,6 +304,7 @@ section{padding-block:96px}
       <a href="#rayons">Rayons</a>
       <a href="#teste">Testé par l'équipe</a>
       <a href="#groupes">Groupes</a>
+      <a href="../blog/index.html">Carnet de route</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="top-actions">

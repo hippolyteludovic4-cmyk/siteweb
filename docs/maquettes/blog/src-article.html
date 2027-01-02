@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quand partir en Guyane ? La meilleure période pour voyager · Tropixory</title>
+<meta name="description" content="Saison sèche, saisons des pluies, tortues marines, carnaval, pêche, lancements de fusée : le calendrier de l'équipe Tropixory pour choisir quand partir en Guyane.">
+<style>
+{{BASE_CSS}}
+{{BLOG_CSS}}
+
+/* ---- Article ---- */
+.a-head{padding-block:28px 32px}
+.a-head>*{max-width:880px}
+.a-head h1{font-size:clamp(38px,4.4vw,60px);font-weight:700;letter-spacing:-.035em;margin:16px 0 18px}
+.a-head .lede{font-size:21px;line-height:1.5;color:#3c4a44;max-width:54ch}
+.byline{display:flex;align-items:center;gap:14px;margin-top:26px;flex-wrap:wrap}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--canopee);display:grid;place-items:center;flex:none}
+.avatar svg{width:28px;fill:#fff}
+.byline b{font-family:Outfit,sans-serif;font-weight:600;display:block}
+.byline .meta{gap:2px 12px}
+.share{margin-left:auto;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ligne);background:#fff;border-radius:999px;padding:8px 16px;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;color:var(--canopee);cursor:pointer}
+.share .ico{font-size:19px}
+
+.cover{margin-block:0}
+.cover img{width:100%;aspect-ratio:21/9;object-fit:cover;display:block;border-radius:var(--r-lg)}
+figcaption{font-size:14px;color:var(--gris);margin-top:10px}
+
+.a-layout{display:grid;grid-template-columns:minmax(0,720px) 300px;justify-content:space-between;gap:64px;padding-block:56px 40px}
+.toc{position:sticky;top:104px;align-self:start}
+.toc details{border:1.5px solid var(--ligne);border-radius:var(--r-md);padding:20px 22px}
+.toc summary{font-family:Outfit,sans-serif;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary .ico{transition:transform .2s}
+.toc details[open] summary .ico{transform:rotate(180deg)}
+.toc ol{list-style:none;padding:0;margin-top:14px;display:grid;gap:2px;counter-reset:t}
+.toc li a{display:block;padding:7px 0 7px 14px;border-left:2px solid var(--ligne);text-decoration:none;font-size:16px;color:#3c4a44;line-height:1.3}
+.toc li a:hover{color:var(--canopee);border-color:var(--canopee)}
+.toc li a[aria-current]{color:var(--canopee);border-color:var(--orange);font-weight:700}
+.toc-cta{margin-top:20px;background:var(--feuille);border-radius:var(--r-md);padding:22px}
+.toc-cta b{font-family:Outfit,sans-serif;font-size:19px;display:block;line-height:1.25;color:var(--canopee)}
+.toc-cta p{font-size:16px;color:#3c4a44;margin:8px 0 14px}
+.toc-cta .btn{padding:11px 20px;font-size:16px}
+
+.prose{font-size:19px;line-height:1.65;color:#1d2b25}
+.prose>*+*{margin-top:1.05em}
+.prose h2{font-size:clamp(28px,2.6vw,34px);font-weight:700;letter-spacing:-.025em;line-height:1.15;margin-top:2.1em;scroll-margin-top:100px;color:var(--nuit)}
+.prose h2 .ico{font-size:30px;color:var(--canopee);margin-right:10px;vertical-align:-4px}
+.prose .chapo{font-size:21px;line-height:1.55}
+.prose a:not(.btn){color:var(--canopee);text-underline-offset:3px}
+.prose figure{margin-top:1.6em;margin-bottom:.4em}
+.prose figure img{width:100%;display:block;border-radius:var(--r-md);aspect-ratio:3/2;object-fit:cover}
+
+/* Calendrier des saisons */
+.saisons{border:1.5px solid var(--ligne);border-radius:var(--r-md);padding:24px 24px 20px;font-size:15px;line-height:1.3}
+.saisons h3{font-size:19px;font-weight:700;margin-bottom:16px}
+.cal-grid{display:grid;grid-template-columns:150px repeat(24,1fr);row-gap:10px;align-items:center}
+.cal-m{grid-row:1;font-family:Outfit,sans-serif;font-weight:600;font-size:13px;color:var(--gris);text-align:center;grid-column:span 2}
+.cal-l{grid-column:1;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;padding-right:10px;color:var(--nuit)}
+.cal-l small{display:block;font-family:Carlito,sans-serif;font-weight:400;color:var(--gris);font-size:13px}
+.bar{height:30px;border-radius:8px;display:flex;align-items:center;padding-inline:8px;font-family:Outfit,sans-serif;font-weight:600;font-size:12.5px;white-space:nowrap;overflow:hidden;margin-inline:1px}
+.bar.seche{background:var(--canopee);color:#fff}
+.bar.pluie{background:#9dbfae;color:var(--nuit)}
+.bar.pluie2{background:#cfe1d7;color:var(--nuit)}
+.bar.ete{background:repeating-linear-gradient(135deg,#fff 0 5px,#cfe1d7 5px 8px);color:var(--nuit);border:1.5px solid #9dbfae}
+.bar.pic{background:var(--canopee);color:#fff}
+.bar.oui{background:var(--feuille);color:var(--canopee)}
+.bar.tout{background:repeating-linear-gradient(90deg,var(--feuille) 0 14px,#fff 14px 18px);color:var(--canopee);border:1.5px solid var(--ligne)}
+.cal-sep{grid-column:1/-1;border-top:1px dashed var(--ligne);margin-block:4px}
+.cal-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px;color:var(--gris)}
+.cal-key+.cal-key{margin-top:6px}
+.cal-key span{display:inline-flex;align-items:center;gap:7px}
+.cal-key i{width:16px;height:12px;border-radius:3px;display:inline-block}
+
+.tip{display:grid;grid-template-columns:auto 1fr;gap:16px;background:var(--feuille);border-radius:var(--r-md);padding:22px 24px;font-size:18px;line-height:1.5}
+.tip .ico{width:44px;height:44px;border-radius:50%;background:var(--canopee);color:#fff;display:grid;place-items:center;font-size:24px}
+.tip b{font-family:Outfit,sans-serif;display:block;color:var(--canopee);margin-bottom:2px}
+
+/* Billet horizontal dans l'article */
+.mini{--n:168px;display:grid;grid-template-columns:168px 1fr;background:#fff;border-radius:var(--r-md);overflow:hidden;position:relative;filter:drop-shadow(0 0 .6px rgba(11,31,24,.5));font-size:16px;line-height:1.35;
+  -webkit-mask:radial-gradient(circle 11px at var(--n) 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at var(--n) 100%,#0000 96%,#000) bottom/100% 51% no-repeat;
+  mask:radial-gradient(circle 11px at var(--n) 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at var(--n) 100%,#0000 96%,#000) bottom/100% 51% no-repeat}
+.mini-wrap{filter:drop-shadow(0 0 .6px rgba(11,31,24,.45))}
+.mini img{width:100%;height:100%;object-fit:cover;display:block;border-right:2px dashed #cddcd4}
+.mini-b{padding:16px 20px;display:flex;flex-direction:column;gap:6px}
+.mini-b small{font-family:Outfit,sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.mini-b .t-route .code{font-size:22px}
+.mini-b h3{font-size:19px;font-weight:600;letter-spacing:-.015em}
+.prose .mini-b h3 a{text-decoration:none;color:var(--nuit)}
+.mini-b h3 a::after{content:"";position:absolute;inset:0}
+.mini-f{display:flex;justify-content:space-between;align-items:center;margin-top:4px}
+.mini-f .btn{padding:9px 18px;font-size:15px;position:relative;z-index:1;color:#fff}
+
+.astuces{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none;padding:0}
+.astuces li{border:1.5px solid var(--ligne);border-radius:var(--r-md);padding:20px;font-size:16.5px;line-height:1.5}
+.astuces .ico{color:var(--canopee);font-size:28px}
+.astuces b{display:block;font-family:Outfit,sans-serif;font-size:18px;margin:10px 0 4px;color:var(--nuit)}
+
+/* Résumé façon tableau des départs */
+.resume{background:var(--nuit);color:#fff;border-radius:var(--r-md);padding:26px 28px 14px}
+.resume h3{font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#9fc3b2;margin-bottom:8px}
+.resume dl>div{display:grid;grid-template-columns:1fr auto;gap:16px;padding:14px 0;border-top:1px solid #23402f;align-items:baseline}
+.resume dt{font-size:18px;color:#d9e8e0}
+.resume dd{font-family:Outfit,sans-serif;font-weight:600;font-size:18px;color:#fff;text-align:right}
+
+.faq details{border-top:1.5px solid var(--ligne);padding:18px 0}
+.faq details:last-child{border-bottom:1.5px solid var(--ligne)}
+.faq summary{font-family:Outfit,sans-serif;font-weight:600;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .ico{transition:transform .2s;color:var(--canopee)}
+.faq details[open] summary .ico{transform:rotate(180deg)}
+.faq details p{margin-top:10px;font-size:18px}
+
+.ask{margin-top:2.4em;background:var(--canopee);color:#fff;border-radius:var(--r-lg);padding:32px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;position:relative;overflow:hidden}
+.ask::before{content:"";position:absolute;inset:0;background-image:url("{{ARCHES}}");background-size:150px 96px}
+.ask>*{position:relative}
+.ask b{font-family:Outfit,sans-serif;font-size:26px;letter-spacing:-.02em;line-height:1.15;display:block}
+.ask p{color:#cfe1d7;margin-top:6px;font-size:17px}
+.ask .acts{display:flex;gap:10px;flex-wrap:wrap}
+
+.lire{padding-block:32px 96px;border-top:1px solid #e7efeb}
+.lire h2{font-size:clamp(28px,3vw,36px);font-weight:700;margin-bottom:28px}
+
+@media (max-width:1024px){
+  .a-layout{grid-template-columns:1fr;gap:32px}
+  .toc{position:static;order:-1}
+  .toc-cta{display:none}
+  .ask{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .a-head{padding-block:20px 24px}
+  .a-head h1{font-size:36px}
+  .a-head .lede{font-size:18px}
+  .share{margin-left:0}
+  .cover{margin-inline:-20px}
+  .cover img{border-radius:0;aspect-ratio:4/3}
+  .cover figcaption{padding-inline:20px}
+  .a-layout{padding-block:28px 24px}
+  .prose{font-size:18px}
+  .prose .chapo{font-size:19px}
+  .saisons{margin-inline:-6px;padding:18px 14px 16px}
+  .cal-grid{grid-template-columns:repeat(24,1fr);row-gap:6px}
+  .cal-l{grid-column:1/-1;margin-top:8px}
+  .cal-m{font-size:11px}
+  .bar{height:26px;color:transparent!important;padding:0;border-radius:6px}
+  .astuces{grid-template-columns:1fr}
+  .mini{--n:104px;grid-template-columns:104px 1fr}
+  .mini-b{padding:14px}
+  .mini-b h3{font-size:17px}
+  .resume{padding:22px 20px 10px}
+  .resume dl>div{grid-template-columns:1fr;gap:2px}
+  .resume dd{text-align:left}
+  .ask{padding:26px 22px;border-radius:var(--r-md)}
+  .ask b{font-size:23px}
+  .lire{padding-block:24px 64px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../accueil/index.html" aria-label="Tropixory, accueil">{{LOGO}}</a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#">Départs</a><a href="#">Rayons</a><a href="#">Testé par l'équipe</a><a href="#">Groupes</a><a href="index.html" aria-current="page">Carnet de route</a><a href="#">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <a class="wa" href="#"><span class="ico" aria-hidden="true">chat</span><span class="wa-label">WhatsApp</span></a>
+      <a class="lang" href="#" lang="en">EN</a>
+      <a class="btn btn-o" href="#">Embarquer</a>
+      <button class="burger" aria-label="Ouvrir le menu"><span class="ico" aria-hidden="true">menu</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<article>
+  <header class="wrap a-head">
+    <p class="crumb"><a href="../accueil/index.html">Accueil</a><span aria-hidden="true">›</span><a href="index.html">Carnet de route</a><span aria-hidden="true">›</span>Quand partir</p>
+    <h1>Quand partir en Guyane ? La meilleure période pour voyager</h1>
+    <p class="lede">Il n'y a pas de mauvaise période, mais chaque saison a ses particularités et ses atouts. Voici nos conseils d'équipe pour choisir ton moment.</p>
+    <div class="byline">
+      <span class="avatar">{{SYMBOL}}</span>
+      <div><b>L'équipe Tropixory</b><p class="meta"><span>3 janvier 2026</span><span><span class="ico" aria-hidden="true">schedule</span>7 min de lecture</span></p></div>
+      <button class="share"><span class="ico" aria-hidden="true">share</span>Partager</button>
+    </div>
+  </header>
+
+  <figure class="wrap cover">
+    <img src="photos/tortue.jpg" alt="Une tortue marine sur une plage de sable, face à la mer">
+    <figcaption>Les tortues marines viennent pondre sur les plages de Guyane de janvier à octobre.</figcaption>
+  </figure>
+
+  <div class="wrap a-layout">
+    <div class="prose">
+      <p class="chapo">Chez Tropixory, on vit la Guyane au quotidien, et comme toi, on s'est déjà demandé quelle était la meilleure période pour découvrir ce territoire. La réponse est simple : ça dépend de ce que tu as envie de vivre.</p>
+
+      <h2 id="saisons">Comprendre les saisons en Guyane</h2>
+      <p>Ici, pas de printemps, d'été, d'automne ni d'hiver : la Guyane vit au rythme de quatre saisons équatoriales. Et chaque grande expérience a aussi sa période.</p>
+
+      <figure class="saisons" aria-labelledby="cal-t">
+        <h3 id="cal-t">Le calendrier de la Guyane</h3>
+        <div class="cal-grid">
+          <span class="cal-m" style="grid-column:2/span 2">J</span><span class="cal-m">F</span><span class="cal-m">M</span><span class="cal-m">A</span><span class="cal-m">M</span><span class="cal-m">J</span><span class="cal-m">J</span><span class="cal-m">A</span><span class="cal-m">S</span><span class="cal-m">O</span><span class="cal-m">N</span><span class="cal-m">D</span>
+
+          <span class="cal-l">Saisons</span>
+          <span class="bar pluie2" style="grid-column:2/6" title="Petite saison des pluies">Petites pluies</span>
+          <span class="bar ete" style="grid-column:6/8" title="Petit été de mars"></span>
+          <span class="bar pluie" style="grid-column:8/16" title="Grande saison des pluies, avril à juillet">Grande saison des pluies</span>
+          <span class="bar seche" style="grid-column:16/23" title="Grande saison sèche, août à mi-novembre">Grande saison sèche</span>
+          <span class="bar pluie2" style="grid-column:24/26" title="Petite saison des pluies, à partir de décembre"></span>
+
+          <span class="cal-sep"></span>
+
+          <span class="cal-l">Tortues marines<small>pic d'avril à juillet</small></span>
+          <span class="bar oui" style="grid-column:2/8"></span>
+          <span class="bar pic" style="grid-column:8/16">Ponte et éclosions</span>
+          <span class="bar oui" style="grid-column:16/22"></span>
+
+          <span class="cal-l">Carnaval<small>jusqu'au mercredi des Cendres</small></span>
+          <span class="bar pic" style="grid-column:2/6">Week-ends</span>
+          <span class="bar oui" style="grid-column:6/8"></span>
+
+          <span class="cal-l">Pêche en mer<small>d'août à mi-décembre</small></span>
+          <span class="bar pic" style="grid-column:16/25">Mer plus calme</span>
+
+          <span class="cal-l">Lancements de fusée<small>depuis Kourou</small></span>
+          <span class="bar tout" style="grid-column:2/26">Toute l'année, selon le calendrier des tirs</span>
+        </div>
+        <div class="cal-key">
+          <span><i style="background:var(--canopee)"></i>Grande saison sèche</span>
+          <span><i style="background:repeating-linear-gradient(135deg,#fff 0 3px,#9dbfae 3px 5px)"></i>Petit été de mars</span>
+          <span><i style="background:#cfe1d7"></i>Petite saison des pluies</span>
+          <span><i style="background:#9dbfae"></i>Grande saison des pluies</span>
+        </div>
+        <div class="cal-key">
+          <span><i style="background:var(--canopee)"></i>Meilleure période</span>
+          <span><i style="background:var(--feuille)"></i>Possible</span>
+        </div>
+      </figure>
+
+      <aside class="tip"><span class="ico" aria-hidden="true">lightbulb</span><p><b>Notre conseil</b>Si tu cherches une période simple, la grande saison sèche, d'août à mi-novembre, reste le meilleur choix.</p></aside>
+
+      <h2 id="foret"><span class="ico" aria-hidden="true">forest</span>Pour la forêt et la randonnée</h2>
+      <p>Si tu aimes marcher et explorer, la saison sèche est la plus confortable : les sentiers sont plus praticables, les rivières plus basses et les averses moins fréquentes.</p>
+      <p>Ne te prive pas pour autant de randonner en saison des pluies : les cascades ont plus de débit, la végétation est encore plus dense et les sons de la forêt se multiplient. Prévois des chaussures qui sèchent vite et des vêtements légers, et prends ton temps. Sentier du Rorota, bagne des Annamites ou pripris de Yiyi : chaque saison a ses charmes.</p>
+      <figure>
+        <img src="photos/foret.jpg" alt="Sentier de forêt tropicale entre de grands arbres couverts de lianes">
+      </figure>
+
+      <div class="mini-wrap">
+        <article class="mini">
+          <img src="../accueil/assets/photos/voltaire.jpg" alt="">
+          <div class="mini-b">
+            <small>À réserver</small>
+            <div class="t-route"><span class="code">SLM</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">VOL</span></div>
+            <h3><a href="#">Les chutes Voltaire, deux jours en forêt</a></h3>
+            <div class="mini-f"><span class="t-price">dès <b>150 €</b></span><a class="btn btn-o" href="#">Embarquer</a></div>
+          </div>
+        </article>
+      </div>
+
+      <h2 id="tortues"><span class="ico" aria-hidden="true">water</span>Pour voir les tortues marines</h2>
+      <p>Assister à la ponte ou à l'émergence des tortues marines est une expérience inoubliable. En Guyane, la saison s'étend de janvier à octobre, avec un pic d'avril à juillet. Awala-Yalimapo accueille les premières tortues, puis Rémire-Montjoly.</p>
+      <p>À cette période, tu as de grandes chances de voir une tortue pondre ses œufs dans le sable, ou des centaines de bébés regagner la mer. Adopte les bonnes pratiques d'observation : l'<a href="#">association Kwata</a> les détaille, et c'est l'occasion de découvrir le travail de protection mené par les associations locales.</p>
+
+      <h2 id="peche"><span class="ico" aria-hidden="true">sailing</span>Pour la pêche sportive</h2>
+      <p>La meilleure saison en mer va d'août à mi-décembre, quand la mer est plus calme. C'est le moment des grands tarpons, des carangues et des mérous goliath. En saison des pluies, on pêche aussi, mais les sorties sont plus sportives et dépendent de la météo.</p>
+
+      <h2 id="carnaval"><span class="ico" aria-hidden="true">group</span>Pour vivre le Carnaval</h2>
+      <p>Le Carnaval de Guyane est l'un des plus longs et des plus festifs du monde, et il vaut à lui seul le voyage. Il dure de janvier au mercredi des Cendres, en février ou en mars selon les années. Chaque week-end, les rues se remplissent de défilés, de musique et de danse ; les bals paré-masqués ont lieu désormais toute la semaine, et les « vidés » commencent dès 6 h du matin.</p>
+      <figure>
+        <img src="photos/carnaval.jpg" alt="Une carnavalière souriante avec une grande coiffe de plumes colorées" style="aspect-ratio:4/3;object-position:50% 25%">
+      </figure>
+      <p>Touloulous, nèg marrons, balayeuses, zombis baréyo : c'est une vraie immersion dans l'âme guyanaise. C'est la petite saison des pluies, alors prévois un imperméable et de bonnes chaussures. La pluie n'arrête jamais le carnaval.</p>
+
+      <h2 id="fusee"><span class="ico" aria-hidden="true">rocket_launch</span>Pour voir un lancement de fusée</h2>
+      <p>Depuis Kourou, les lancements ont lieu toute l'année. On aime dire qu'il y a deux battements de cœur en Guyane : celui de la forêt et celui de la base spatiale. Le sol tremble, le ciel s'embrase et la fusée disparaît dans les nuages. Les dates de tir peuvent bouger, mais ça vaut le coup d'organiser ton voyage pour tenter l'expérience, souvent avec la visite du Centre spatial guyanais.</p>
+
+      <h2 id="astuces">Nos astuces pratiques</h2>
+      <ul class="astuces">
+        <li><span class="ico" aria-hidden="true">hiking</span><b>Équipement</b>Un imper léger, un bon anti-moustique et une crème solaire haute protection.</li>
+        <li><span class="ico" aria-hidden="true">partly_cloudy_day</span><b>Plan B météo</b>Même en saison des pluies, il y a toujours des éclaircies. Sinon : musées, distillerie, marchés.</li>
+        <li><span class="ico" aria-hidden="true">calendar_month</span><b>Souplesse</b>Les saisons varient un peu chaque année. Ici, on apprend à s'adapter.</li>
+      </ul>
+
+      <h2 id="resume">En résumé</h2>
+      <div class="resume">
+        <h3>Tes prochains départs</h3>
+        <dl>
+          <div><dt>Première visite</dt><dd>août à novembre</dd></div>
+          <div><dt>Voyage bonus, si la météo suit</dt><dd>petit été de mars</dd></div>
+          <div><dt>Tortues marines</dt><dd>avril à juillet</dd></div>
+          <div><dt>Carnaval</dt><dd>janvier à février ou mars</dd></div>
+          <div><dt>Pêche en mer</dt><dd>août à décembre</dd></div>
+        </dl>
+      </div>
+      <p>La Guyane se découvre toute l'année : parfois humide et puissante, parfois claire et lumineuse. Alors plutôt que de chercher la « meilleure » période, demande-toi ce que tu as envie d'y vivre. On sera là pour te guider.</p>
+
+      <h2 id="faq">Questions fréquentes</h2>
+      <div class="faq">
+        <details open><summary>Quelle est la meilleure période pour randonner en Guyane ?<span class="ico" aria-hidden="true">expand_more</span></summary><p>La saison sèche, d'août à mi-novembre : le climat est plus clément, les sentiers sont moins boueux et les risques d'averse plus faibles.</p></details>
+        <details><summary>Faut-il un guide pour explorer les sentiers ?<span class="ico" aria-hidden="true">expand_more</span></summary><p>Sur les sentiers balisés et bien entretenus, tu peux partir en autonomie si tu es bien préparé. Pour les parcours isolés ou en pleine forêt, pars avec un guide local : c'est plus sûr, et tu comprends mieux la faune, la flore et les traditions.</p></details>
+        <details><summary>Quel équipement prévoir pour randonner ?<span class="ico" aria-hidden="true">expand_more</span></summary><p>Des chaussures antidérapantes, des vêtements légers à manches longues, un chapeau, un répulsif anti-moustiques, de la crème solaire et une gourde. Pour les longues randonnées, ajoute des encas et une lampe frontale.</p></details>
+      </div>
+
+      <div class="ask">
+        <div><b>Tu hésites encore sur la période ?</b><p>Dis-nous ce que tu veux vivre, on te répond sur WhatsApp.</p></div>
+        <div class="acts"><a class="btn btn-w" href="#"><span class="ico" aria-hidden="true">chat</span>Écrire sur WhatsApp</a></div>
+      </div>
+    </div>
+
+    <aside class="toc" aria-label="Dans cet article">
+      <details open>
+        <summary>Dans cet article<span class="ico" aria-hidden="true">expand_more</span></summary>
+        <ol>
+          <li><a href="#saisons" aria-current="true">Comprendre les saisons</a></li>
+          <li><a href="#foret">Forêt et randonnée</a></li>
+          <li><a href="#tortues">Tortues marines</a></li>
+          <li><a href="#peche">Pêche sportive</a></li>
+          <li><a href="#carnaval">Carnaval</a></li>
+          <li><a href="#fusee">Lancement de fusée</a></li>
+          <li><a href="#astuces">Astuces pratiques</a></li>
+          <li><a href="#resume">En résumé</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+        </ol>
+      </details>
+      <div class="toc-cta">
+        <b>Pas de départ le jour où tu es libre ?</b>
+        <p>Propose ta date, on demande au guide.</p>
+        <a class="btn btn-o" href="#"><span class="ico" aria-hidden="true">edit_calendar</span>Propose ta date</a>
+      </div>
+    </aside>
+  </div>
+</article>
+
+<section class="lire" aria-labelledby="h-lire">
+  <div class="wrap">
+    <h2 id="h-lire">À lire aussi</h2>
+    <div class="posts">
+      <article class="post">
+        <div class="post-photo"><img src="photos/rando.jpg" alt="Vue depuis un sentier en hauteur sur la forêt et la mer, un îlet au loin"></div>
+        <span><span class="rub"><span class="ico" aria-hidden="true">hiking</span>Randonnée</span></span>
+        <h3><a href="#">Top 10 des plus belles randonnées en Guyane</a></h3>
+        <p class="meta"><span><span class="ico" aria-hidden="true">schedule</span>16 min de lecture</span><span>23 août 2025</span></p>
+      </article>
+      <article class="post">
+        <div class="post-photo"><img src="photos/conges.jpg" alt="Une punaise rouge plantée dans un calendrier"></div>
+        <span><span class="rub"><span class="ico" aria-hidden="true">lightbulb</span>Infos pratiques</span></span>
+        <h3><a href="#">Comment avoir 54 jours de congés en posant seulement 24 jours</a></h3>
+        <p class="meta"><span><span class="ico" aria-hidden="true">schedule</span>5 min de lecture</span><span>3 février 2026</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand"><a class="logo" href="#" aria-label="Tropixory">{{LOGO}}</a><p class="sign">Ta story commence ici.</p></div>
+      <div><h3>Départs</h3><ul><li><a href="#">Fleuve</a></li><li><a href="#">Forêt</a></li><li><a href="#">Mer &amp; îles</a></li><li><a href="#">Culture</a></li></ul></div>
+      <div><h3>Tropixory</h3><ul><li><a href="#">Le concept</a></li><li><a href="#">Testé par l'équipe</a></li><li><a href="index.html">Carnet de route</a></li><li><a href="#">Groupes et entreprises</a></li></ul></div>
+      <div><h3>Aide</h3><ul><li><a href="#">Contact</a></li><li><a href="#">Questions fréquentes</a></li><li><a href="#">CGV et mentions légales</a></li></ul></div>
+    </div>
+    <div class="foot-bot"><span>© Tropixory · Guyane · 973</span><div class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div></div>
+  </div>
+</footer>
+</body>
+</html>

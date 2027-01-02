@@ -1,0 +1,26 @@
+/* ---- Carnet de route (commun liste + article) ---- */
+.nav a[aria-current]{color:var(--canopee);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.crumb{font-size:15px;color:var(--gris)}
+.crumb a{text-decoration:none}.crumb a:hover{text-decoration:underline}
+.crumb span{margin:0 6px}
+.rub{display:inline-flex;align-items:center;gap:6px;font-family:Outfit,sans-serif;font-weight:600;font-size:14px;color:var(--canopee);background:var(--feuille);border-radius:999px;padding:5px 12px 5px 9px}
+.rub .ico{font-size:18px}
+.meta{font-size:15px;color:var(--gris);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.meta .ico{font-size:18px;color:var(--canopee);margin-right:4px;vertical-align:-3px}
+
+/* Carte d'article */
+.posts{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}
+.post{position:relative;display:flex;flex-direction:column}
+.post-photo{border-radius:var(--r-md);overflow:hidden;aspect-ratio:16/10;margin-bottom:18px}
+.post-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.post:hover .post-photo img{transform:scale(1.03)}
+.post h3{font-size:24px;font-weight:600;letter-spacing:-.02em;line-height:1.2;margin:12px 0 8px}
+.post h3 a{text-decoration:none}
+.post h3 a::after{content:"";position:absolute;inset:0}
+.post h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.post p.ex{color:#3c4a44;margin-bottom:12px;max-width:56ch}
+
+@media (max-width:640px){
+  .posts{grid-template-columns:1fr;gap:36px}
+  .post h3{font-size:22px}
+}
