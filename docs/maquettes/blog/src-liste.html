@@ -12,11 +12,11 @@
 /* ---- Liste ---- */
 .b-head{padding-block:32px 8px}
 .b-head h1{font-size:clamp(44px,5vw,72px);font-weight:700;margin-top:14px;letter-spacing:-.035em}
-.b-head .lead{font-size:20px;color:#3c4a44;max-width:52ch;margin-top:14px}
+.b-head .lead{font-size:20px;color:#3B4456;max-width:52ch;margin-top:14px}
 .filters{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin-top:28px}
 .filters a{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border:1.5px solid var(--ligne);border-radius:999px;text-decoration:none;font-family:Outfit,sans-serif;font-weight:600;font-size:16px;white-space:nowrap;transition:background-color .2s,border-color .2s}
-.filters a:hover{border-color:var(--canopee);background:var(--feuille)}
-.filters a[aria-current]{background:var(--canopee);border-color:var(--canopee);color:#fff}
+.filters a:hover{border-color:var(--bleu);background:var(--brume)}
+.filters a[aria-current]{background:var(--bleu);border-color:var(--bleu);color:#fff}
 .filters .ico{font-size:20px}
 
 .une{padding-block:40px 24px}
@@ -27,13 +27,13 @@
 .une h2{font-size:clamp(32px,3.4vw,46px);font-weight:700;margin:16px 0 14px;letter-spacing:-.03em}
 .une h2 a{text-decoration:none}
 .une h2 a::after{content:"";position:absolute;inset:0}
-.une .ex{font-size:19px;color:#3c4a44;max-width:44ch;margin-bottom:18px}
+.une .ex{font-size:19px;color:#3B4456;max-width:44ch;margin-bottom:18px}
 .une .btn{margin-top:26px;position:relative;z-index:1}
 
 .all{padding-block:56px 96px}
 .all h2.t{font-size:clamp(28px,3vw,36px);font-weight:700;margin-bottom:28px}
 
-.partir{background:var(--feuille)}
+.partir{background:var(--brume)}
 
 @media (max-width:1024px){
   .une-card{grid-template-columns:1fr;gap:24px}
@@ -57,12 +57,12 @@
   <div class="wrap">
     <a class="logo" href="../accueil/index.html" aria-label="Tropixory, accueil">{{LOGO}}</a>
     <nav class="nav" aria-label="Menu principal">
-      <a href="#">Départs</a><a href="#">Rayons</a><a href="#">Testé par l'équipe</a><a href="#">Groupes</a><a href="index.html" aria-current="page">Carnet de route</a><a href="#">Contact</a>
+      <a href="#">Départs</a><a href="#">Rayons</a><a href="#">L'équipe</a><a href="#">Groupes</a><a href="index.html" aria-current="page">Carnet de route</a><a href="#">Contact</a>
     </nav>
     <div class="top-actions">
       <a class="wa" href="#"><span class="ico" aria-hidden="true">chat</span><span class="wa-label">WhatsApp</span></a>
       <a class="lang" href="#" lang="en">EN</a>
-      <a class="btn btn-o" href="#">Embarquer</a>
+      <a class="btn btn-o" href="#">Réserver</a>
       <button class="burger" aria-label="Ouvrir le menu"><span class="ico" aria-hidden="true">menu</span></button>
     </div>
   </div>
@@ -132,7 +132,7 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot-top">
-      <div class="foot-brand"><a class="logo" href="#" aria-label="Tropixory">{{LOGO}}</a><p class="sign">Ta story commence ici.</p></div>
+      <div class="foot-brand"><a class="logo" href="#" aria-label="Tropixory">{{LOGO}}</a><p class="sign">Le guide de ceux qui veulent découvrir la Guyane.</p></div>
       <div><h3>Départs</h3><ul><li><a href="#">Fleuve</a></li><li><a href="#">Forêt</a></li><li><a href="#">Mer &amp; îles</a></li><li><a href="#">Culture</a></li></ul></div>
       <div><h3>Tropixory</h3><ul><li><a href="#">Le concept</a></li><li><a href="#">Testé par l'équipe</a></li><li><a href="index.html">Carnet de route</a></li><li><a href="#">Groupes et entreprises</a></li></ul></div>
       <div><h3>Aide</h3><ul><li><a href="#">Contact</a></li><li><a href="#">Questions fréquentes</a></li><li><a href="#">CGV et mentions légales</a></li></ul></div>

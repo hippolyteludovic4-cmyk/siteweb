@@ -24,16 +24,16 @@
 .f-route{display:flex;align-items:center;gap:12px;min-width:340px}
 .f-route .code{font-size:46px}
 .f-route small{display:block;font-size:13px;color:var(--gris);margin-top:4px}
-.f-route .dash{flex:1;border-top:2px dashed #9fb3a9;position:relative;min-width:70px}
-.f-route .dash .ico{position:absolute;left:50%;top:50%;transform:translate(-50%,-55%);background:#fff;padding:0 6px;color:var(--canopee);font-size:28px}
+.f-route .dash{flex:1;border-top:2px dashed var(--orange);position:relative;min-width:70px}
+.f-route .dash .ico{position:absolute;left:50%;top:50%;transform:translate(-50%,-55%);background:#fff;padding:0 6px;color:var(--bleu);font-size:28px}
 .f-actions{display:flex;gap:10px}
-.iconbtn{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ligne);background:#fff;border-radius:999px;padding:8px 14px;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;color:var(--canopee);cursor:pointer}
+.iconbtn{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ligne);background:#fff;border-radius:999px;padding:8px 14px;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;color:var(--bleu);cursor:pointer}
 .iconbtn .ico{font-size:19px;font-variation-settings:"FILL" 0}
 
 .gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:230px 230px;gap:10px;border-radius:var(--r-lg);overflow:hidden;position:relative}
 .gallery img{width:100%;height:100%;object-fit:cover;display:block}
 .gallery .g1{grid-row:span 2}
-.gallery .more{position:absolute;right:16px;bottom:16px;background:#fff;border:0;border-radius:999px;padding:10px 16px;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;display:inline-flex;gap:8px;align-items:center;color:var(--nuit);box-shadow:0 8px 20px -10px rgba(0,0,0,.4)}
+.gallery .more{position:absolute;right:16px;bottom:16px;background:#fff;border:0;border-radius:999px;padding:10px 16px;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;display:inline-flex;gap:8px;align-items:center;color:var(--encre);box-shadow:0 8px 20px -10px rgba(0,0,0,.4)}
 .gallery .stamp{right:auto;left:20px;bottom:20px;top:auto}
 
 .f-layout{display:grid;grid-template-columns:1fr 400px;gap:64px;align-items:start;padding-block:48px 96px}
@@ -44,24 +44,24 @@
 .fact:last-child{border-right:0}
 .fact .ico{color:var(--orange);font-size:24px;margin-bottom:8px;display:block}
 .fact dt{font-family:Outfit,sans-serif;font-size:13px;font-weight:600;color:var(--gris)}
-.fact dd{font-family:Outfit,sans-serif;font-weight:600;font-size:18px;color:var(--nuit)}
-.prose p{margin-bottom:14px;max-width:66ch;color:#22312a}
-.prose p:first-child{font-size:20px;color:var(--nuit)}
-.tip{display:flex;gap:14px;background:var(--feuille);border-radius:var(--r-md);padding:18px 20px;margin-top:8px;max-width:66ch}
-.tip .ico{color:var(--canopee);font-size:26px}
-.tip b{font-family:Outfit,sans-serif;display:block;color:var(--canopee)}
+.fact dd{font-family:Outfit,sans-serif;font-weight:600;font-size:18px;color:var(--encre)}
+.prose p{margin-bottom:14px;max-width:66ch;color:#1F2B40}
+.prose p:first-child{font-size:20px;color:var(--encre)}
+.tip{display:flex;gap:14px;background:var(--brume);border-radius:var(--r-md);padding:18px 20px;margin-top:8px;max-width:66ch}
+.tip .ico{color:var(--bleu);font-size:26px}
+.tip b{font-family:Outfit,sans-serif;display:block;color:var(--bleu)}
 
-.timeline{list-style:none;padding:0;border-left:2px dashed #b3c6bc;margin-left:96px}
+.timeline{list-style:none;padding:0;border-left:2px dashed #B3BECF;margin-left:96px}
 .timeline li{position:relative;padding:0 0 26px 30px}
 .timeline li:last-child{padding-bottom:0}
-.timeline .h{position:absolute;left:-92px;top:-2px;width:72px;text-align:right;font-family:Anton,sans-serif;font-size:22px;color:var(--canopee)}
-.timeline li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--canopee)}
+.timeline .h{position:absolute;left:-92px;top:-2px;width:72px;text-align:right;font-family:Anton,sans-serif;font-size:22px;color:var(--bleu)}
+.timeline li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--bleu)}
 .timeline li.stop::before{background:var(--orange);border-color:var(--orange)}
 .timeline b{font-family:Outfit,sans-serif;font-size:18px;display:block}
-.timeline p{color:#3c4a44;font-size:16px}
+.timeline p{color:#3B4456;font-size:16px}
 .rot{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
 .rot span{border:1.5px solid var(--ligne);border-radius:999px;padding:6px 14px;font-family:Outfit,sans-serif;font-weight:600;font-size:14px}
-.rot span[aria-current]{background:var(--canopee);border-color:var(--canopee);color:#fff}
+.rot span[aria-current]{background:var(--bleu);border-color:var(--bleu);color:#fff}
 
 .two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .list-card{border:1px solid var(--ligne);border-radius:var(--r-md);padding:22px 24px}
@@ -69,12 +69,12 @@
 .list-card h3 .ico{color:var(--orange)}
 .list-card ul{list-style:none;padding:0;display:grid;gap:8px;font-size:16px}
 .list-card li{display:flex;gap:10px}
-.list-card li .ico{font-size:19px;color:var(--canopee);margin-top:2px}
+.list-card li .ico{font-size:19px;color:var(--bleu);margin-top:2px}
 
-.meet{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;background:var(--feuille);border-radius:var(--r-md);padding:22px 24px}
-.meet .pin{width:52px;height:52px;border-radius:50%;background:var(--canopee);color:#fff;display:grid;place-items:center}
+.meet{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;background:var(--brume);border-radius:var(--r-md);padding:22px 24px}
+.meet .pin{width:52px;height:52px;border-radius:50%;background:var(--bleu);color:#fff;display:grid;place-items:center}
 .meet b{font-family:Outfit,sans-serif;font-size:19px;display:block}
-.meet a{font-family:Outfit,sans-serif;font-weight:600;color:var(--canopee)}
+.meet a{font-family:Outfit,sans-serif;font-weight:600;color:var(--bleu)}
 
 .cancel{display:grid;grid-template-columns:repeat(3,1fr);border-radius:var(--r-md);overflow:hidden;border:1px solid var(--ligne)}
 .cancel div{padding:18px 20px;border-right:1px solid var(--ligne)}
@@ -83,7 +83,7 @@
 .cancel span{font-size:15px;color:var(--gris)}
 
 .host{display:flex;gap:18px;align-items:center;border:1px solid var(--ligne);border-radius:var(--r-md);padding:20px 24px}
-.host .av{width:64px;height:64px;border-radius:50%;background:var(--canopee);color:#fff;display:grid;place-items:center;font-family:Outfit,sans-serif;font-weight:700;font-size:22px;flex:none}
+.host .av{width:64px;height:64px;border-radius:50%;background:var(--bleu);color:#fff;display:grid;place-items:center;font-family:Outfit,sans-serif;font-weight:700;font-size:22px;flex:none}
 .host b{font-family:Outfit,sans-serif;font-size:19px}
 .host p{font-size:15px;color:var(--gris)}
 .host .link{margin-left:auto;white-space:nowrap}
@@ -95,14 +95,14 @@
 .review header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .review b{font-family:Outfit,sans-serif;font-size:17px}
 .review time{font-size:14px;color:var(--gris)}
-.review p{font-size:16px;color:#22312a}
+.review p{font-size:16px;color:#1F2B40}
 .review .stars i{font-size:17px}
 
 /* Carte de réservation */
 .book{position:sticky;top:104px}
-.book-card{background:#fff;border-radius:var(--r-md);box-shadow:0 24px 50px -24px rgba(11,31,24,.45);border:1px solid #e3ece7;overflow:hidden}
-.book-top{background:var(--canopee);color:#fff;padding:20px 24px;display:flex;justify-content:space-between;align-items:center}
-.book-top .tag{color:#cfe1d7}
+.book-card{background:#fff;border-radius:var(--r-md);box-shadow:0 24px 50px -24px rgba(16,26,44,.45);border:1px solid #E2E7EF;overflow:hidden}
+.book-top{background:var(--bleu);color:#fff;padding:20px 24px;display:flex;justify-content:space-between;align-items:center}
+.book-top .tag{color:#D8DFEA}
 .book-top .code{font-size:30px}
 .book-top .code .ico{font-size:22px;color:var(--orange);margin:0 6px;vertical-align:4px}
 .book-body{padding:22px 24px}
@@ -111,40 +111,40 @@
 .price-line span{color:var(--gris);font-size:15px}
 .mini-cal{margin-bottom:16px}
 .mini-cal .mhead{display:flex;justify-content:space-between;align-items:center;font-family:Outfit,sans-serif;font-weight:600;margin-bottom:10px}
-.mini-cal .mhead .ico{color:var(--canopee);cursor:pointer}
+.mini-cal .mhead .ico{color:var(--bleu);cursor:pointer}
 .mgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-family:Outfit,sans-serif;font-size:14px}
 .mgrid .dn{font-size:12px;color:var(--gris);font-weight:600;padding-bottom:4px}
 .mgrid span{padding:8px 0;border-radius:10px}
-.mgrid .ok{background:var(--feuille);color:var(--canopee);font-weight:600}
-.mgrid .off{color:#8a9590;background:repeating-linear-gradient(135deg,#eef3f0 0 5px,#fff 5px 10px)}
-.mgrid .sel{background:var(--canopee);color:#fff;font-weight:700}
+.mgrid .ok{background:var(--brume);color:var(--bleu);font-weight:600}
+.mgrid .off{color:#7E889A;background:repeating-linear-gradient(135deg,#F1F4F8 0 5px,#fff 5px 10px)}
+.mgrid .sel{background:var(--bleu);color:#fff;font-weight:700}
 .legend{display:flex;gap:16px;font-size:13px;color:var(--gris);margin-top:8px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:5px}
-.opt-label{font-family:Outfit,sans-serif;font-weight:600;font-size:14px;color:var(--canopee);margin:16px 0 8px}
+.opt-label{font-family:Outfit,sans-serif;font-weight:600;font-size:14px;color:var(--bleu);margin:16px 0 8px}
 .slots{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
-.slot{border:1.5px solid #c9dad1;border-radius:12px;padding:9px 10px;font-size:13px;color:var(--gris)}
-.slot b{display:block;font-family:Outfit,sans-serif;font-size:14px;color:var(--nuit);white-space:nowrap}
-.slot.sel{border-color:var(--canopee);background:var(--feuille)}
-.pax{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #edf3f0}
+.slot{border:1.5px solid #CBD4E1;border-radius:12px;padding:9px 10px;font-size:13px;color:var(--gris)}
+.slot b{display:block;font-family:Outfit,sans-serif;font-size:14px;color:var(--encre);white-space:nowrap}
+.slot.sel{border-color:var(--bleu);background:var(--brume)}
+.pax{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #F1F4F8}
 .pax:last-of-type{border-bottom:0}
 .pax b{font-family:Outfit,sans-serif;font-size:16px;display:block}
 .pax span{font-size:14px;color:var(--gris)}
 .step{display:flex;align-items:center;gap:12px;font-family:Outfit,sans-serif;font-weight:600;font-size:17px}
-.step button{width:34px;height:34px;border-radius:50%;border:1.5px solid #c9dad1;background:#fff;color:var(--canopee);font-size:20px;line-height:1;cursor:pointer}
-.total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px dashed #cddcd4;margin-top:14px;padding-top:14px;font-family:Outfit,sans-serif}
+.step button{width:34px;height:34px;border-radius:50%;border:1.5px solid #CBD4E1;background:#fff;color:var(--bleu);font-size:20px;line-height:1;cursor:pointer}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px dashed #CED6E2;margin-top:14px;padding-top:14px;font-family:Outfit,sans-serif}
 .total b{font-size:24px}
 .book-card .btn-o{width:100%;justify-content:center;margin-top:16px;font-size:18px;padding:15px}
 .book-alt{margin-top:14px;text-align:center;font-size:15px;color:var(--gris)}
-.book-alt a{font-weight:700;color:var(--canopee)}
-.assure{list-style:none;padding:14px 24px 20px;display:grid;gap:8px;font-size:14px;color:#3c4a44;border-top:1px solid #edf3f0}
+.book-alt a{font-weight:700;color:var(--bleu)}
+.assure{list-style:none;padding:14px 24px 20px;display:grid;gap:8px;font-size:14px;color:#3B4456;border-top:1px solid #F1F4F8}
 .assure li{display:flex;gap:10px;align-items:center}
-.assure .ico{font-size:19px;color:var(--canopee)}
+.assure .ico{font-size:19px;color:var(--bleu)}
 .ask{margin-top:16px;border:1px solid var(--ligne);border-radius:var(--r-md);padding:16px 20px;display:flex;gap:14px;align-items:center;font-size:15px}
-.ask .ico{width:42px;height:42px;border-radius:50%;background:var(--feuille);color:var(--canopee);display:grid;place-items:center;flex:none}
+.ask .ico{width:42px;height:42px;border-radius:50%;background:var(--brume);color:var(--bleu);display:grid;place-items:center;flex:none}
 .ask b{font-family:Outfit,sans-serif;display:block;font-size:16px}
-.ask a{color:var(--canopee);font-weight:700}
+.ask a{color:var(--bleu);font-weight:700}
 
-.similar{background:var(--feuille)}
+.similar{background:var(--brume)}
 .mbar{display:none}
 
 @media (max-width:1024px){
@@ -182,10 +182,10 @@
   .cancel div{border-right:0;border-bottom:1px solid var(--ligne)}
   .host{flex-wrap:wrap}
   .host .link{margin-left:82px}
-  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid #e3ece7;padding:12px 20px calc(12px + env(safe-area-inset-bottom));justify-content:space-between;align-items:center;box-shadow:0 -10px 30px -20px rgba(0,0,0,.4)}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid #E2E7EF;padding:12px 20px calc(12px + env(safe-area-inset-bottom));justify-content:space-between;align-items:center;box-shadow:0 -10px 30px -20px rgba(0,0,0,.4)}
   .mbar .p{font-size:14px;color:var(--gris)}
-  .mbar .p b{display:block;font-family:Outfit,sans-serif;font-size:20px;color:var(--nuit)}
-  .mbar .p a{color:var(--canopee);font-weight:700}
+  .mbar .p b{display:block;font-family:Outfit,sans-serif;font-size:20px;color:var(--encre)}
+  .mbar .p a{color:var(--bleu);font-weight:700}
   .mbar .btn{padding:13px 26px}
 }
 </style>
@@ -196,12 +196,12 @@
   <div class="wrap">
     <a class="logo" href="../accueil/index.html" aria-label="Tropixory, accueil">{{LOGO}}</a>
     <nav class="nav" aria-label="Menu principal">
-      <a href="#">Départs</a><a href="#">Rayons</a><a href="#">Testé par l'équipe</a><a href="#">Groupes</a><a href="../blog/index.html">Carnet de route</a><a href="#">Contact</a>
+      <a href="#">Départs</a><a href="#">Rayons</a><a href="#">L'équipe</a><a href="#">Groupes</a><a href="../blog/index.html">Carnet de route</a><a href="#">Contact</a>
     </nav>
     <div class="top-actions">
       <a class="wa" href="#"><span class="ico" aria-hidden="true">chat</span><span class="wa-label">WhatsApp</span></a>
       <a class="lang" href="#" lang="en">EN</a>
-      <a class="btn btn-o" href="#reserver">Embarquer</a>
+      <a class="btn btn-o" href="#reserver">Réserver</a>
       <button class="burger" aria-label="Ouvrir le menu"><span class="ico" aria-hidden="true">menu</span></button>
     </div>
   </div>
@@ -325,7 +325,7 @@
             <span class="off">8</span><span class="ok">9</span><span class="off">10</span><span class="ok">11</span><span class="ok">12</span><span class="sel">13</span><span class="ok">14</span>
             <span class="off">15</span><span class="ok">16</span><span class="off">17</span><span class="ok">18</span><span class="ok">19</span><span class="ok">20</span><span class="ok">21</span>
           </div>
-          <div class="legend"><span><i style="background:var(--feuille)"></i>Départ prévu</span><span><i style="background:repeating-linear-gradient(135deg,#dfe8e3 0 3px,#fff 3px 6px)"></i>À proposer</span></div>
+          <div class="legend"><span><i style="background:var(--brume)"></i>Départ prévu</span><span><i style="background:repeating-linear-gradient(135deg,#DFE4EC 0 3px,#fff 3px 6px)"></i>À proposer</span></div>
         </div>
         <p class="opt-label">Horaire</p>
         <div class="slots"><div class="slot sel"><b>7 h 30 – 17 h</b>Classique</div><div class="slot"><b>7 h 15 – 16 h</b>Rotation 1</div><div class="slot"><b>10 h 15 – 18 h 40</b>Rotation 2</div></div>
@@ -333,7 +333,7 @@
         <div class="pax"><div><b>Adultes</b><span>12 ans et plus · 56 €</span></div><div class="step"><button aria-label="Retirer un adulte">−</button>2<button aria-label="Ajouter un adulte">+</button></div></div>
         <div class="pax"><div><b>Enfants</b><span>1 à 11 ans · 39 €</span></div><div class="step"><button aria-label="Retirer un enfant">−</button>1<button aria-label="Ajouter un enfant">+</button></div></div>
         <div class="total"><span>Total</span><b>151 €</b></div>
-        <a class="btn btn-o" href="#">Embarquer</a>
+        <a class="btn btn-o" href="#">Réserver</a>
         <p class="book-alt">Pas de départ ce jour-là ? <a href="#">Propose ta date</a></p>
       </div>
       <ul class="assure">
@@ -350,21 +350,21 @@
   <div class="wrap">
     <div class="sec-head"><div><h2 id="h-sim">Tu aimeras aussi</h2></div><a class="link" href="#">Tout le rayon Mer &amp; îles <span class="ico" aria-hidden="true">arrow_forward</span></a></div>
     <div class="tickets">
-      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/ilet.jpg" alt="L'îlet la Mère vu du ciel"><span class="chip"><span class="ico" aria-hidden="true">sailing</span>Mer &amp; îles</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en bateau">directions_boat</span></span><span class="code">MÈRE</span></div><h3><a href="#">L'îlet la Mère et ses singes saïmiris</a></h3><p class="t-meta">Au départ de Cayenne</p><div class="t-stub"><span class="t-price">dès <b>39 €</b></span><a class="btn btn-o" href="#">Embarquer</a></div></div></article>
-      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/kite.jpg" alt="Kitefoil sur la plage de Rémire-Montjoly"><span class="chip"><span class="ico" aria-hidden="true">paragliding</span>Sensations</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">RÉM</span></div><h3><a href="#">Kitesurf et kitefoil à Rémire-Montjoly</a></h3><p class="t-meta">Avec un moniteur</p><div class="t-stub"><span class="t-price">dès <b>60 €</b></span><a class="btn btn-o" href="#">Embarquer</a></div></div></article>
-      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw"><span class="chip"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en pirogue">rowing</span></span><span class="code">KAW</span></div><h3><a href="#">Une nuit sur un lodge flottant à Kaw</a></h3><p class="t-meta">1 nuit · marais de Kaw</p><div class="t-stub"><span class="t-price">dès <b>95 €</b></span><a class="btn btn-o" href="#">Embarquer</a></div></div></article>
-      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/cacao.jpg" alt="Le marché du dimanche à Cacao"><span class="chip"><span class="ico" aria-hidden="true">museum</span>Culture</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">CAC</span></div><h3><a href="#">Cacao, un village entre Asie et Amazonie</a></h3><p class="t-meta">Visite guidée</p><div class="t-stub"><span class="t-price">dès <b>26,60 €</b></span><a class="btn btn-o" href="#">Embarquer</a></div></div></article>
+      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/ilet.jpg" alt="L'îlet la Mère vu du ciel"><span class="chip"><span class="ico" aria-hidden="true">sailing</span>Mer &amp; îles</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en bateau">directions_boat</span></span><span class="code">MÈRE</span></div><h3><a href="#">L'îlet la Mère et ses singes saïmiris</a></h3><p class="t-meta">Au départ de Cayenne</p><div class="t-stub"><span class="t-price">dès <b>39 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div></article>
+      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/kite.jpg" alt="Kitefoil sur la plage de Rémire-Montjoly"><span class="chip"><span class="ico" aria-hidden="true">paragliding</span>Sensations</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">RÉM</span></div><h3><a href="#">Kitesurf et kitefoil à Rémire-Montjoly</a></h3><p class="t-meta">Avec un moniteur</p><div class="t-stub"><span class="t-price">dès <b>60 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div></article>
+      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw"><span class="chip"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en pirogue">rowing</span></span><span class="code">KAW</span></div><h3><a href="#">Une nuit sur un lodge flottant à Kaw</a></h3><p class="t-meta">1 nuit · marais de Kaw</p><div class="t-stub"><span class="t-price">dès <b>95 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div></article>
+      <article class="ticket"><div class="t-photo"><img src="../accueil/assets/photos/cacao.jpg" alt="Le marché du dimanche à Cacao"><span class="chip"><span class="ico" aria-hidden="true">museum</span>Culture</span><button class="fav" aria-label="Ajouter aux favoris"><span class="ico" aria-hidden="true">favorite</span></button></div><div class="t-body"><div class="t-route"><span class="code">CAY</span><span class="dash"><span class="ico" aria-label="en voiture">directions_car</span></span><span class="code">CAC</span></div><h3><a href="#">Cacao, un village entre Asie et Amazonie</a></h3><p class="t-meta">Visite guidée</p><div class="t-stub"><span class="t-price">dès <b>26,60 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div></article>
     </div>
   </div>
 </section>
 </main>
 
-<div class="mbar"><div class="p">dès<b>39 €</b><a href="#">Propose ta date</a></div><a class="btn btn-o" href="#reserver">Embarquer</a></div>
+<div class="mbar"><div class="p">dès<b>39 €</b><a href="#">Propose ta date</a></div><a class="btn btn-o" href="#reserver">Réserver</a></div>
 
 <footer class="foot">
   <div class="wrap">
     <div class="foot-top">
-      <div class="foot-brand"><a class="logo" href="#" aria-label="Tropixory">{{LOGO}}</a><p class="sign">Ta story commence ici.</p></div>
+      <div class="foot-brand"><a class="logo" href="#" aria-label="Tropixory">{{LOGO}}</a><p class="sign">Le guide de ceux qui veulent découvrir la Guyane.</p></div>
       <div><h3>Départs</h3><ul><li><a href="#">Fleuve</a></li><li><a href="#">Forêt</a></li><li><a href="#">Mer &amp; îles</a></li><li><a href="#">Culture</a></li></ul></div>
       <div><h3>Tropixory</h3><ul><li><a href="#">Le concept</a></li><li><a href="#">Testé par l'équipe</a></li><li><a href="#">Groupes et entreprises</a></li></ul></div>
       <div><h3>Aide</h3><ul><li><a href="#">Contact</a></li><li><a href="#">Questions fréquentes</a></li><li><a href="#">CGV et mentions légales</a></li></ul></div>

@@ -1,60 +1,60 @@
-# Charte graphique Tropixory — résumé pour le site
+# Charte graphique Tropixory — résumé pour le web
 
-Source qui fait autorité : `charte-graphique-tropixory-v1.pdf` (version 1, novembre 2026, 30 pages). En cas de doute, le PDF l'emporte sur ce résumé.
+Source qui fait autorité : `charte-graphique-tropixory-v4.pdf` (version 4.0, janvier 2027, 33 pages). En cas de doute, le PDF l'emporte sur ce résumé. Elle remplace la version 1 (verte) de novembre 2026.
 
-## Couleurs (règle 60 · 30 · 10)
+## Marque
+
+- Mission : faire découvrir la Guyane à ceux qui veulent la vivre : trouver, choisir et réserver une activité sans effort.
+- Vision : devenir le guide de référence de ceux qui veulent découvrir la Guyane, qu'ils y vivent, y passent ou y viennent.
+- Promesse : « Toutes les aventures de Guyane, testées et approuvées par l'équipe, à réserver au même endroit. »
+- **Signature : « Le guide de ceux qui veulent découvrir la Guyane. »** (remplace « Ta story commence ici. »)
+- Garanties : Testé par l'équipe · Tout au même endroit · Des gens d'ici.
+- Ton : on tutoie, on raconte ce qu'on a vécu, on parle voyage, on est précis, on emploie et explique les mots d'ici.
+
+## Couleurs (60 · 30 · 10)
 
 | Nom | Hex | Part | Usage |
 |---|---|---|---|
-| Blanc | `#FFFFFF` | 60 % | Fonds de pages. La photo compte comme neutre. |
-| Canopée | `#0F4031` | 30 % (verts) | Logo, titres, moments forts (héros, citation, fin). |
-| Feuille | `#DCEBE3` | 30 % (verts) | Cartes, pastilles, zones calmes. |
-| Nuit | `#0B1F18` | | Textes, fonds de nuit. |
-| Orange | `#F95A39` | 10 % | Action : boutons, mots clés, numéros, pictos, progression. **Jamais en fond.** |
-| Jaune maracudja | `#F6B92B` | hors modèle | Étoiles de note uniquement. |
-| Gris | `#6B7670` | | Petites infos. |
+| Blanc | `#FFFFFF` | 60 % avec la brume | La majorité des fonds. |
+| Brume | `#EEF1F6` | | Cartes, pastilles, zones douces. |
+| Bleu départ | `#13233F` | 30 % (bleus) | Logo, moments forts, fonds sombres, en-tête du site. |
+| Encre | `#101A2C` | | Tous les textes. |
+| Corail | `#F95A39` | 10 % | Boutons, mots clés, numéros. Jamais en fond de page, jamais de texte foncé dessus. |
 
-Associations autorisées : nuit sur blanc (tous textes), blanc sur canopée (titres et textes), orange sur canopée (titres, mots clés), bouton orange à texte blanc gras.
-Interdit : petit texte orange sur blanc (contraste 3,2 : 1), orange en aplat, orange sur chaque élément, page toute verte.
+Étoiles de note en jaune `#F6B92B`. Associations autorisées : encre sur blanc, blanc sur bleu départ, encre sur brume, corail sur blanc (mots clés et titres), blanc gras sur corail (boutons), corail sur bleu départ (numéros, mots clés). Pas de page entièrement bleue sans respiration blanche.
 
 ## Typographie
 
-| Police | Rôle | Tailles |
-|---|---|---|
-| Outfit (Google Fonts) | Titres, boutons, étiquettes | Titre Bold 56–110 px ; sous-titre SemiBold 28–40 px ; étiquette SemiBold capitales espacées |
-| Calibri, ou Carlito (équivalent libre, même dessin) sur le web | Tous les textes | 18–30 px |
-| Anton (Google Fonts) | Codes de destination uniquement (CAY, KAW, SAÜL) | |
+- **Anton** : codes de destination, grands numéros, en capitales.
+- **Outfit Bold** : titres, repères, boutons.
+- **Calibri** (Carlito ou Lato en remplacement) : textes et légendes, 18 à 24 px.
 
 ## Logo
 
-- Quatre versions : horizontal (principale, en-tête du site), vertical, symbole seul (favicon), logotype seul.
-- Six poses : canopée sur blanc (principale), blanc sur canopée, symbole sur feuille, blanc sur nuit, canopée sur feuille, blanc sur photo dans une zone calme.
-- Zone de protection : au moins la hauteur du « o ». Tailles minimales à l'écran : horizontal 120 px, vertical 80 px, symbole 24 px.
-- Interdits : déformer, faire pivoter, ajouter une ombre ou un effet, poser sur une couleur hors charte, recomposer, logo canopée sur fond sombre.
-- Le motif des arches sert de papier peint (héros canopée).
+- Transmis intact : symbole des arches et logotype, versions horizontale, verticale, symbole seul, logotype seul.
+- Bleu départ sur fond clair, blanc sur fond sombre ; le corail seulement pour le symbole, en petit accent.
+- Tailles minimales écran : horizontal 120 px, vertical 80 px, symbole 24 px. Zone de protection : la hauteur du « o ».
+- Interdits : déformer, pivoter, ombre, couleur hors charte, fond corail, foncé sur foncé, recomposer, mélanger deux couleurs.
 
 ## Univers et composants
 
-- Objets du voyage : carte d'embarquement, passeport et tampons, étiquette de bagage, tableau des départs.
-- **Vignette-billet** (carte d'activité) : photo en héros avec étiquette de rayon et favori ; trajet en codes (CAY → ROU) avec le pictogramme du transport (avion, pirogue, voiture) ; titre = l'expérience, pas le prestataire ; embarquement, durée, note ; talon en pointillés avec prix discret « dès 45 € / pers. » et un seul bouton « Embarquer ».
-- Boutons : pilule orange avec un verbe de voyage ; secondaire en contour canopée.
-- Étiquettes de rayon : pictogramme Material Symbols Rounded + nom, en pilule ; le rayon choisi passe en canopée.
-- Note : étoiles jaune maracudja aux pointes arrondies, toujours avec le nombre d'avis.
-- Angles arrondis partout : la rondeur du logotype fixe celle de la marque.
+- Quatre objets du voyage : le motif du symbole (bleu sur bleu), le billet / carte d'embarquement, l'étiquette de bagage, le tableau des départs.
+- Boutons : pilule corail, texte blanc gras ; secondaire en contour bleu départ.
+- Pastilles de rayon : pictogramme + nom en pilule ; la pastille choisie passe en bleu départ.
+- Note : étoiles jaunes, toujours avec le nombre d'avis.
+- Pictogrammes : Material Symbols Rounded, pleins, dans un rond corail ou bleu.
+- **Code de destination** : trois lettres en Anton reliées par un pointillé corail.
+- **Fiche activité en billet**, dans cet ordre : photo avec le rayon et le favori ; le trajet en codes ; le titre (l'expérience, pas le prestataire) ; la confiance (note, avis, qui l'a testé) ; un seul bouton « Réserver », prix discret.
+- Site : en-tête bleu départ, la promesse, la recherche en pilule, les activités en billets.
 
-## Rayons d'activités
+## Photo
 
-Fleuve · Forêt · Faune · Mer & îles · Culture · Saveurs · Sensations · Espace.
+Du vécu (équipe et clients), lumière vraie, plein cadre, sans voile, filtre ni dégradé. Le texte se pose sur un aplat, jamais sur une zone chargée de la photo. Photos prises par l'équipe ou un client avec son accord, photographe et lieu crédités.
 
-## Photographie
+## Huit rayons
 
-À chercher : du vécu (l'équipe et les clients en activité), la lumière naturelle, le détail qui raconte.
-À éviter : les banques d'images (« si l'équipe n'y est pas allée, on ne la montre pas »), les filtres saturés et le HDR, le texte sur une zone chargée de la photo.
+Fleuve · Forêt · Faune · Mer et îles · Culture · Saveurs · Sensations · Espace, chacun avec son pictogramme.
 
-## Le site selon la charte (page 27)
+## Point à trancher
 
-En-tête : logo horizontal, menu « Départs · Rayons · Testé par l'équipe », bouton « Embarquer ». Héros canopée avec le motif des arches, titre « Toutes les aventures de Guyane, testées et approuvées. », recherche « Où veux-tu partir ? ». Section « Prochains départs » en billets. Favicon : le symbole. Pied de page : « Ta story commence ici. »
-
-## Fichiers à récupérer
-
-La charte cite des dossiers `02-identite-visuelle/logos/` (PNG transparents) et `02-identite-visuelle/papiers-peints/` (motif des arches). Ils ne sont pas encore dans ce dépôt.
+La charte dit « On ne réserve pas : on embarque » (ton de voix) mais nomme le bouton des billets et de l'en-tête « Réserver » (pages 23 et 31). Les maquettes suivent les pages 23 et 31.

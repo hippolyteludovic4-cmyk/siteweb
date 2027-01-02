@@ -59,10 +59,10 @@ Confirmé par le propriétaire, face à GetYourGuide, Airbnb ou le contact direc
 
 ## Brand Commitments
 
-**La charte graphique v1 (novembre 2026) fait autorité** : `docs/charte/charte-graphique-tropixory-v1.pdf`, résumée dans `docs/charte/README.md`.
+**La charte graphique v4 (janvier 2027) fait autorité** : `docs/charte/charte-graphique-tropixory-v4.pdf`, résumée dans `docs/charte/README.md`.
 
-- Concept : **l'univers du voyage**. Chaque activité est un départ : carte d'embarquement, passeport et tampons, étiquette de bagage, tableau des départs. Signature : « Ta story commence ici. » (Tropixory = tropique + story).
-- Promesse : « Toutes les aventures de Guyane, testées et approuvées, à réserver au même endroit. » Garantie : chaque activité proposée a été testée par l'équipe.
+- Concept : **l'univers du voyage**. Chaque activité est un départ : carte d'embarquement, passeport et tampons, étiquette de bagage, tableau des départs. Signature : « Le guide de ceux qui veulent découvrir la Guyane. » Couleurs : blanc et brume, bleu départ et encre, un accent corail.
+- Promesse : « Toutes les aventures de Guyane, testées et approuvées par l'équipe, à réserver au même endroit. » Garantie : chaque activité proposée a été testée par l'équipe.
 - Personnalité : authentique, aventure, nature, chaleureux. Enthousiaste mais jamais naïve ; proche mais jamais vulgaire ; experte mais jamais donneuse de leçons ; aventurière mais jamais imprudente.
 - **Ton : on tutoie**, comme un ami d'ici qui a déjà fait la sortie. On raconte ce qu'on a vécu, on parle voyage (on embarque, on ne réserve pas), on est précis (lieu, durée, pour qui), on emploie et explique les mots d'ici (carbet, dégrad, layon, pripri).
 - **Le logo est conservé tel qu'il a été dessiné** : symbole des arches et logotype rond, quatre versions, six façons de le poser, zone de protection, interdits.
