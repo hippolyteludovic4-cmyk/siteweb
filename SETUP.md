@@ -33,6 +33,7 @@ Dernière mise à jour : 1er janvier 2027
 - [x] Charte graphique v4 (bleue, janvier 2027) reçue : `docs/charte/` (PDF + résumé) ; maquettes mises à jour
 - [ ] **À faire par l'utilisateur** : envoyer les fichiers du logo (dossier `02-identite-visuelle/logos/`, idéalement en SVG) et le motif des arches (`papiers-peints/`)
 - [ ] Spécification de la refonte avec EGM (pages, fonctionnalités dont la proposition de date, redirections)
+- [x] Billets d'activité validés par le propriétaire (2 janvier 2027) : carte d'embarquement avec talon perforé et encoches, étoiles et nombre d'avis, infos d'embarquement, ombre portée
 - [ ] Maquette accueil v2 livrée (`docs/maquettes/accueil/`, charte v4) : en attente de validation
 - [ ] Maquette fiche activité v1 livrée (`docs/maquettes/fiche-activite/`) : en attente de validation
 - [x] Plan du site : `docs/plan-du-site.md` (41 pages et modèles, dont espace client et espace pro)
