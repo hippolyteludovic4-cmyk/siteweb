@@ -134,6 +134,9 @@
 .total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px dashed #CED6E2;margin-top:14px;padding-top:14px;font-family:Outfit,sans-serif}
 .total b{font-size:24px}
 .book-card .btn-o{width:100%;justify-content:center;margin-top:16px;font-size:18px;padding:15px}
+.gift{width:100%;justify-content:center;margin-top:10px}
+.gift .ico{font-variation-settings:"FILL" 1}
+.gift-note{font-size:14px;color:var(--gris);text-align:center;margin-top:8px}
 .book-alt{margin-top:14px;text-align:center;font-size:15px;color:var(--gris)}
 .book-alt a{font-weight:700;color:var(--bleu)}
 .assure{list-style:none;padding:14px 24px 20px;display:grid;gap:8px;font-size:14px;color:#3B4456;border-top:1px solid #F1F4F8}
@@ -187,6 +190,9 @@
   .mbar .p b{display:block;font-family:Outfit,sans-serif;font-size:20px;color:var(--encre)}
   .mbar .p a{color:var(--bleu);font-weight:700}
   .mbar .btn{padding:13px 26px}
+  .mbar-b{display:flex;gap:8px}
+  .mbar .mgift{padding:11px 13px}
+  .mgift .ico{font-variation-settings:"FILL" 1}
 }
 </style>
 </head>
@@ -334,6 +340,8 @@
         <div class="pax"><div><b>Enfants</b><span>1 à 11 ans · 39 €</span></div><div class="step"><button aria-label="Retirer un enfant">−</button>1<button aria-label="Ajouter un enfant">+</button></div></div>
         <div class="total"><span>Total</span><b>151 €</b></div>
         <a class="btn btn-o" href="#">Réserver</a>
+        <a class="btn btn-c gift" href="#"><span class="ico" aria-hidden="true">redeem</span>Offrir cette activité</a>
+        <p class="gift-note">Tu reçois une carte cadeau à imprimer ou à envoyer par e-mail. La personne choisit sa date.</p>
         <p class="book-alt">Pas de départ ce jour-là ? <a href="#">Propose ta date</a></p>
       </div>
       <ul class="assure">
@@ -403,7 +411,7 @@
 </section>
 </main>
 
-<div class="mbar"><div class="p">dès<b>39 €</b><a href="#">Propose ta date</a></div><a class="btn btn-o" href="#reserver">Réserver</a></div>
+<div class="mbar"><div class="p">dès<b>39 €</b><a href="#">Propose ta date</a></div><div class="mbar-b"><a class="btn btn-c mgift" href="#" aria-label="Offrir cette activité"><span class="ico" aria-hidden="true">redeem</span></a><a class="btn btn-o" href="#reserver">Réserver</a></div></div>
 
 <footer class="foot">
   <div class="wrap">

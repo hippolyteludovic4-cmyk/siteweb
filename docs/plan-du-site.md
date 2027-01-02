@@ -18,7 +18,7 @@ Légende : ✅ maquette v1 faite · ⬜ à faire · (WooCommerce) / (WCFM) = pag
 | 7 | Le concept / Testé par l'équipe | ⬜ | |
 | 8 | Groupes et entreprises | ⬜ | avec demande de devis |
 | 9 | Propose ta date | ✅ | pas une page à part : un volet de la fiche activité (page 4), pour les dates pas encore ouvertes. Uniquement pour les activités |
-| 10 | Cartes cadeaux (offrir) | ⬜ | |
+| 10 | Bons cadeaux (offrir) | ⬜ | bon cadeau d'un montant au choix, sans choisir d'activité, valable sur tout le site. Offrir une activité précise se fait depuis sa fiche (bouton « Offrir cette activité », page 4) |
 | 11 | Devenir prestataire | ⬜ | page de recrutement des guides et hébergeurs |
 | 12 | Carnet de route : liste des articles | ✅ | sert aussi aux pages de rubrique |
 | 13 | Carnet de route : article | ✅ | |

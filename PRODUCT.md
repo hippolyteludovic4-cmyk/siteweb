@@ -53,6 +53,7 @@ Confirmé par le propriétaire, face à GetYourGuide, Airbnb ou le contact direc
 
 - Existant à conserver : réservation et paiement en ligne, comptes clients, favoris, cartes cadeaux, inscription et tableau de bord prestataires, blog, newsletter, bandeau de consentement cookies.
 - **Nouvelle fonctionnalité demandée : proposition de date par le client.** Elle concerne uniquement les activités (pas les hébergements). Cas d'usage : l'activité n'a pas encore de date ouverte (par exemple dans 3 mois), mais le client sait déjà quand il vient. Il propose son jour et le nombre de voyageurs depuis la page de l'activité qui l'intéresse, sans payer ; il paie une fois la date confirmée. Non décidé : qui accepte (le prestataire, l'équipe Tropixory, ou les deux).
+- **Cadeaux** : depuis chaque page d'activité, on peut offrir cette activité (le bénéficiaire choisit sa date). On peut aussi acheter un bon cadeau d'un montant au choix, sans choisir d'activité, utilisable sur tout le site.
 - Le référencement existant doit être préservé : adresses des pages conservées ou redirigées.
 - Canaux de contact à mettre en avant : non décidés. Adresse officielle connue : contact@tropixory.com.
 - La charte range les activités en **huit rayons** (Fleuve, Forêt, Faune, Mer & îles, Culture, Saveurs, Sensations, Espace), différents des catégories actuelles : le passage demandera des redirections pour ne pas perdre le référencement.
