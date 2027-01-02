@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bons cadeaux · Espace pro · Tropixory</title>
+<meta name="robots" content="noindex">
+<style>
+{{BASE_CSS}}
+{{ESP_CSS}}
+.opt{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+@media (max-width:640px){.opt{grid-template-columns:1fr}}
+.opt button{display:flex;gap:12px;align-items:flex-start;text-align:left;background:#fff;border:1.5px solid var(--ligne);border-radius:var(--r-sm);padding:14px;cursor:pointer;font:inherit;color:var(--encre)}
+.opt button .ico{width:40px;height:40px;border-radius:50%;background:var(--brume);color:var(--bleu);display:grid;place-items:center;flex:none;font-variation-settings:"FILL" 1}
+.opt button b{font:600 16px Outfit,sans-serif;display:block}
+.opt button small{font-size:14px;color:var(--gris)}
+.opt button[aria-pressed="true"]{border-color:var(--bleu);background:#F7F9FC}
+.opt button[aria-pressed="true"] .ico{background:var(--orange);color:#fff}
+.amts{display:flex;gap:8px;flex-wrap:wrap}
+.amts span{font:600 16px Outfit,sans-serif;border:1.5px solid var(--ligne);border-radius:999px;padding:9px 16px}
+.amts span.on{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.gc-prev{background:var(--bleu);color:#fff;border-radius:var(--r-md);padding:24px;display:grid;gap:10px}
+.gc-prev .kv{color:#B7C2D3}
+.gc-prev .amt{font-family:Anton,sans-serif;font-size:56px;line-height:1}
+.gc-prev p{color:#D5DCE8;font-size:15px}
+.gc-prev .logo{color:#fff}
+.gc-prev .logo svg{height:22px;fill:#fff}
+</style>
+</head>
+<body class="pro-body">
+<div class="pro">
+  {{SIDE:cadeaux}}
+  <main class="pmain">
+    <p class="demo" style="margin:0 0 16px;border-radius:12px">Maquette : les montants et les bons sont des exemples.</p>
+    <div class="ptop">
+      <div><h1>Bons cadeaux</h1><p>Achète un bon à offrir : un montant au choix, ou une activité précise.</p></div>
+    </div>
+    <div class="pgrid">
+      <section class="card" aria-labelledby="h-buy">
+        <div class="card-h"><h2 id="h-buy">Acheter un bon cadeau</h2></div>
+        <div class="opt" role="group" aria-label="Type de bon">
+          <button aria-pressed="true"><span class="ico" aria-hidden="true">redeem</span><span><b>Un montant</b><small>Valable sur toutes les activités du site</small></span></button>
+          <button aria-pressed="false"><span class="ico" aria-hidden="true">local_activity</span><span><b>Une activité</b><small>Le bénéficiaire choisit sa date</small></span></button>
+        </div>
+        <form class="form" onsubmit="return false">
+          <div class="fl"><label>Montant</label><div class="amts"><span>50 €</span><span class="on">100 €</span><span>150 €</span><span>Autre montant</span></div></div>
+          <div class="frow">
+            <div class="fl"><label>Quantité</label><div class="in">5 bons</div><small>Pour tes clients, tes partenaires ou un jeu concours.</small></div>
+            <div class="fl"><label>Envoi</label><div class="in"><span class="ico" aria-hidden="true">mail</span>Par e-mail, à moi</div></div>
+          </div>
+          <div class="fl"><label>Message sur le bon (facultatif)</label><div class="in">Merci pour ta fidélité, bonne aventure !</div></div>
+          <p class="preview">Total : <b>500 €</b> · 5 bons de 100 €, chacun avec son propre code.</p>
+          <button class="btn btn-o" type="submit" style="justify-content:center">Payer 500 €</button>
+        </form>
+      </section>
+
+      <div class="pcol">
+        <section class="gc-prev" aria-label="Aperçu du bon">
+          {{LOGO_LINK}}
+          <p class="kv">Bon cadeau</p>
+          <p class="amt">100 €</p>
+          <p>Merci pour ta fidélité, bonne aventure !</p>
+          <p><span class="cp-code" style="background:#1C3156;color:#fff;border-color:#3A4A68">GUY-XXXX-XX</span></p>
+        </section>
+        <section class="card" aria-labelledby="h-mine">
+          <div class="card-h"><h2 id="h-mine">Bons achetés</h2></div>
+          <div class="tbl-wrap"><table class="tbl">
+            <thead><tr><th>Bon</th><th>Code</th><th class="r">État</th></tr></thead>
+            <tbody>
+              <tr><td><b>100 €</b></td><td><span class="cp-code" style="font-size:14px">GUY-7K2M-Q9</span></td><td class="r"><span class="chipst st-ok">Utilisé</span></td></tr>
+              <tr><td><b>Îles du Salut</b><br><small style="color:var(--gris)">2 adultes</small></td><td><span class="cp-code" style="font-size:14px">GUY-3HTR-P4</span></td><td class="r"><span class="chipst st-wait">Pas encore utilisé</span></td></tr>
+            </tbody>
+          </table></div>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+{{MNAV:cadeaux}}
+</body>
+</html>

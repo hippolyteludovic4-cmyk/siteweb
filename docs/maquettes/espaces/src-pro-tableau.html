@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord · Espace pro · Tropixory</title>
+<meta name="robots" content="noindex">
+<style>
+{{BASE_CSS}}
+{{ESP_CSS}}
+</style>
+</head>
+<body class="pro-body">
+<div class="pro">
+  {{SIDE:tableau}}
+  <main class="pmain">
+    <p class="demo" style="margin:0 0 16px;border-radius:12px">Maquette : les chiffres, les clients et les réservations sont des exemples.</p>
+    <div class="ptop">
+      <div><h1>Bonjour</h1><p>Samedi 2 janvier · 2 départs aujourd'hui</p></div>
+      <div class="ptop-a"><button class="bell" aria-label="Notifications, 3 nouvelles"><span class="ico" aria-hidden="true">notifications</span><i></i></button><a class="btn btn-o" href="pro-calendrier.html"><span class="ico" aria-hidden="true">add</span>Ouvrir des dates</a></div>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><p class="kv">Réservations · janvier</p><p class="v">18</p><small><b>+4</b> par rapport à décembre</small></div>
+      <div class="kpi"><p class="kv">Chiffre d'affaires · janvier</p><p class="v">1 284 €</p><small>versé le 5 février</small></div>
+      <div class="kpi"><p class="kv">Remplissage · 30 jours</p><p class="v">72 %</p><small>des places ouvertes</small></div>
+      <div class="kpi"><p class="kv">Note moyenne</p><p class="v">5,0</p><small>5 avis · 1 nouveau</small></div>
+    </div>
+
+    <div class="pgrid">
+      <div class="pcol">
+        <section class="card" aria-labelledby="h-dep">
+          <div class="card-h"><h2 id="h-dep">Prochains départs</h2><a href="pro-calendrier.html">Calendrier <span class="ico" aria-hidden="true">arrow_forward</span></a></div>
+          <div class="dep"><p class="h">07:30<small>Aujourd'hui</small></p><div><b>Îles du Salut, journée</b><span class="sub">Ponton de Kourou · 3 réservations</span></div><div class="fill"><span>12 / 12 places</span><span class="bar"><i class="full" style="width:100%"></i></span></div><a class="btn btn-g btn-s" href="#">Liste</a></div>
+          <div class="dep"><p class="h">10:15<small>Aujourd'hui</small></p><div><b>Îles du Salut, rotation 2</b><span class="sub">Ponton de Kourou · 2 réservations</span></div><div class="fill"><span>5 / 12 places</span><span class="bar"><i style="width:42%"></i></span></div><a class="btn btn-g btn-s" href="#">Liste</a></div>
+          <div class="dep"><p class="h">07:30<small>Demain</small></p><div><b>Îles du Salut, journée</b><span class="sub">Ponton de Kourou · 4 réservations</span></div><div class="fill"><span>9 / 12 places</span><span class="bar"><i style="width:75%"></i></span></div><a class="btn btn-g btn-s" href="#">Liste</a></div>
+        </section>
+
+        <section class="card" aria-labelledby="h-last">
+          <div class="card-h"><h2 id="h-last">Dernières réservations</h2><a href="#">Tout voir <span class="ico" aria-hidden="true">arrow_forward</span></a></div>
+          <div class="tbl-wrap"><table class="tbl">
+            <thead><tr><th>Client</th><th>Départ</th><th>Voyageurs</th><th>Coupon</th><th class="r">Montant</th></tr></thead>
+            <tbody>
+              <tr><td><b>Marie L.</b></td><td>14 nov. · 7 h 30</td><td>2 + 1 enfant</td><td><span class="cp-code" style="font-size:14px">BIENVENUE10</span></td><td class="r"><b>136 €</b></td></tr>
+              <tr><td><b>Julien R.</b></td><td>3 janv. · 7 h 30</td><td>4</td><td>—</td><td class="r"><b>224 €</b></td></tr>
+              <tr><td><b>Sofia M.</b></td><td>3 janv. · 10 h 15</td><td>2</td><td>—</td><td class="r"><b>112 €</b></td></tr>
+            </tbody>
+          </table></div>
+        </section>
+      </div>
+
+      <div class="pcol">
+        <section class="card" aria-labelledby="h-req">
+          <div class="card-h"><h2 id="h-req">Propositions de date <span class="chipst st-wait" style="margin-left:6px">3 à traiter</span></h2></div>
+          <div class="req"><div class="req-h"><b>sam. 10 avril 2027</b><span class="sub" style="font-size:14px;color:var(--gris)">il y a 2 h</span></div><p>Anaïs B. · 4 voyageurs · journée · pas encore de départ ce jour-là</p><div class="acts"><a class="btn btn-o btn-s" href="#">Accepter</a><a class="btn btn-g btn-s" href="#">Proposer une autre date</a><a class="btn btn-g btn-s" href="#">Refuser</a></div></div>
+          <div class="req"><div class="req-h"><b>jeu. 22 avril 2027</b><span class="sub" style="font-size:14px;color:var(--gris)">hier</span></div><p>Thomas G. · 2 voyageurs · rotation 2</p><div class="acts"><a class="btn btn-o btn-s" href="#">Accepter</a><a class="btn btn-g btn-s" href="#">Proposer une autre date</a><a class="btn btn-g btn-s" href="#">Refuser</a></div></div>
+          <div class="req"><div class="req-h"><b>dim. 2 mai 2027</b><span class="sub" style="font-size:14px;color:var(--gris)">il y a 3 jours</span></div><p>Léa P. · 6 voyageurs · journée</p><div class="acts"><a class="btn btn-o btn-s" href="#">Accepter</a><a class="btn btn-g btn-s" href="#">Proposer une autre date</a><a class="btn btn-g btn-s" href="#">Refuser</a></div></div>
+        </section>
+
+        <section class="card" aria-labelledby="h-ca">
+          <div class="card-h"><h2 id="h-ca">Chiffre d'affaires</h2><span class="kv">6 derniers mois</span></div>
+          <div class="chart" role="img" aria-label="Chiffre d'affaires par mois : août 640 €, septembre 820 €, octobre 1 050 €, novembre 930 €, décembre 1 120 €, janvier 1 284 €">
+            <div><i style="height:50%"></i>août</div><div><i style="height:64%"></i>sept.</div><div><i style="height:82%"></i>oct.</div><div><i style="height:72%"></i>nov.</div><div><i style="height:87%"></i>déc.</div><div><i style="height:100%"></i>janv.</div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+{{MNAV:tableau}}
+</body>
+</html>

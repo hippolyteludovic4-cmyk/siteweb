@@ -34,6 +34,7 @@ Dernière mise à jour : 1er janvier 2027
 - [ ] **À faire par l'utilisateur** : envoyer les fichiers du logo (dossier `02-identite-visuelle/logos/`, idéalement en SVG) et le motif des arches (`papiers-peints/`)
 - [ ] Spécification de la refonte avec EGM (pages, fonctionnalités dont la proposition de date, redirections)
 - [x] Billets d'activité validés par le propriétaire (2 janvier 2027) : carte d'embarquement avec talon perforé et encoches, étoiles et nombre d'avis, infos d'embarquement, ombre portée
+- [ ] Maquettes espace client et espace pro livrées (`docs/maquettes/espaces/`) : en attente de validation. À fixer : règles des points de fidélité
 - [x] Maquette accueil validée par le propriétaire (2 janvier 2027) : haut de page du modèle 3 (titre, barre de recherche, photo et billet qui changent toutes les secondes), fonds clairs, bleu réservé à l'en-tête, au pied de page et aux moments forts (`docs/maquettes/accueil/`, modèles comparés dans `docs/maquettes/accueil-modeles/`)
 - [ ] Maquette fiche activité v1 livrée (`docs/maquettes/fiche-activite/`) : en attente de validation
 - [x] Plan du site : `docs/plan-du-site.md` (41 pages et modèles, dont espace client et espace pro)

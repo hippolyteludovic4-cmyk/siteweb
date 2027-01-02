@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon compte · Tropixory</title>
+<meta name="robots" content="noindex">
+<style>
+{{BASE_CSS}}
+{{ESP_CSS}}
+.pts{background:#fff;border-radius:var(--r-md);padding:24px}
+.pts-top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.pts-top .v{font-family:Anton,sans-serif;font-size:52px;line-height:1;color:var(--encre)}
+.pts-top .v small{font:600 16px Outfit,sans-serif;color:var(--gris);margin-left:6px}
+.pts-bar{height:10px;border-radius:999px;background:var(--brume);margin:16px 0 8px;overflow:hidden}
+.pts-bar i{display:block;height:100%;width:64%;background:var(--orange);border-radius:999px}
+.pts p{font-size:15px;color:#3B4456}
+.pts-hist{list-style:none;padding:0;margin-top:16px;display:grid;gap:10px;font-size:15px}
+.pts-hist li{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--ligne);padding-top:10px}
+.pts-hist b{font-family:Outfit,sans-serif;color:#1D6B3F;white-space:nowrap}
+.pts-hist b.m{color:var(--gris)}
+.pts-rew{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.rew{border:1.5px solid var(--ligne);border-radius:var(--r-sm);padding:12px 14px}
+.rew b{font:600 15px Outfit,sans-serif;display:block}
+.rew small{color:var(--gris);font-size:13px}
+.rew.ok{border-color:var(--bleu);background:#F7F9FC}
+</style>
+</head>
+<body>
+<p class="demo">Maquette : Marie est une cliente fictive, les réservations et les points sont des exemples.</p>
+{{HEADER}}
+<main class="cl">
+  <div class="wrap">
+    <nav class="cl-nav" aria-label="Mon compte">
+      <a href="#" aria-current="page"><span class="ico" aria-hidden="true">dashboard</span>Vue d'ensemble</a>
+      <a href="#resa"><span class="ico" aria-hidden="true">confirmation_number</span>Mes réservations</a>
+      <a href="#props"><span class="ico" aria-hidden="true">edit_calendar</span>Mes propositions de date<span class="n">1</span></a>
+      <a href="#points"><span class="ico" aria-hidden="true">loyalty</span>Mes points</a>
+      <a href="#cadeaux"><span class="ico" aria-hidden="true">redeem</span>Bons cadeaux</a>
+      <a href="#favoris"><span class="ico" aria-hidden="true">favorite</span>Favoris</a>
+      <a href="#avis"><span class="ico" aria-hidden="true">star</span>Mes avis</a>
+      <hr>
+      <a href="#"><span class="ico" aria-hidden="true">person</span>Mon profil</a>
+      <a href="#"><span class="ico" aria-hidden="true">logout</span>Déconnexion</a>
+    </nav>
+
+    <div class="cl-main">
+      <div class="cl-hello"><h1>Bonjour Marie</h1><p>Ton prochain départ est dans 12 jours.</p></div>
+
+      <div class="cl-grid">
+        <div class="cl-col">
+          <section id="resa" aria-labelledby="h-next">
+            <div class="card-h"><h2 id="h-next">Ton prochain départ</h2><a href="#">Toutes mes réservations <span class="ico" aria-hidden="true">arrow_forward</span></a></div>
+            <div class="bp-wrap">
+              <article class="bp">
+                <div class="bp-main">
+                  <p class="bp-top"><span class="t-sym">{{SYMBOL}}tropixory</span><span class="kv">Carte d'embarquement</span></p>
+                  <div class="t-route"><span class="code">KOU</span><span class="dash"></span><span class="code">SALUT</span></div>
+                  <p class="t-cities"><span>Kourou</span><span>Îles du Salut</span></p>
+                  <h3>Une journée aux îles du Salut, entre bagne et lagon</h3>
+                  <dl>
+                    <div><dt class="kv">Date</dt><dd>sam. 14 nov.</dd></div>
+                    <div><dt class="kv">Embarq.</dt><dd>7 h 30</dd></div>
+                    <div><dt class="kv">Porte</dt><dd>Ponton de Kourou</dd></div>
+                    <div><dt class="kv">Voyageurs</dt><dd>2 adultes, 1 enfant</dd></div>
+                  </dl>
+                </div>
+                <div class="bp-stub">
+                  <div><span class="kv">Réservation</span><div class="big">TX-4821</div></div>
+                  <div class="qr" role="img" aria-label="Code à présenter à l'embarquement"></div>
+                  <a class="btn btn-o btn-s" href="#">Voir le billet</a>
+                </div>
+              </article>
+            </div>
+            <div class="bp-foot">
+              <a class="btn btn-g btn-s" href="#"><span class="ico" aria-hidden="true">location_on</span>Itinéraire</a>
+              <a class="btn btn-g btn-s" href="#"><span class="ico" aria-hidden="true">calendar_month</span>Ajouter à mon agenda</a>
+              <a class="btn btn-g btn-s" href="#"><span class="ico" aria-hidden="true">chat</span>Écrire au guide</a>
+            </div>
+          </section>
+
+          <section class="card" id="props" aria-labelledby="h-props">
+            <div class="card-h"><h2 id="h-props">Mes propositions de date</h2></div>
+            <div class="prop">
+              <div class="mini-t"><img src="../accueil/assets/photos/comte2.jpg" alt=""><div><b>La Comté en pirogue</b><small>2 voyageurs</small></div></div>
+              <p class="when">sam. 10 avril 2027<small>proposée le 2 janvier</small></p>
+              <div class="prop-r"><span class="chipst st-pay">Acceptée, à payer</span><a class="btn btn-o btn-s" href="#">Payer 178 €</a></div>
+            </div>
+            <div class="prop">
+              <div class="mini-t"><img src="../accueil/assets/photos/yiyi.jpg" alt=""><div><b>Les pripris de Yiyi en kayak</b><small>3 voyageurs</small></div></div>
+              <p class="when">dim. 11 avril 2027<small>proposée le 2 janvier</small></p>
+              <div class="prop-r"><span class="chipst st-wait">En attente</span><a class="btn btn-g btn-s" href="#">Annuler</a></div>
+            </div>
+            <div class="prop">
+              <div class="mini-t"><img src="../accueil/assets/photos/petitsaut.jpg" alt=""><div><b>En kayak sur Petit-Saut</b><small>2 voyageurs</small></div></div>
+              <p class="when">ven. 9 avril 2027<small>autre date proposée : sam. 10 avril</small></p>
+              <div class="prop-r"><span class="chipst st-no">Autre date proposée</span><a class="btn btn-g btn-s" href="#">Répondre</a></div>
+            </div>
+          </section>
+
+          <section class="card" id="favoris" aria-labelledby="h-fav">
+            <div class="card-h"><h2 id="h-fav">Mes favoris</h2><a href="#">Tout voir <span class="ico" aria-hidden="true">arrow_forward</span></a></div>
+            <div class="favs">
+              <a class="mini-t" href="#"><img src="../accueil/assets/photos/kaw.jpg" alt=""><div><b>Une nuit sur un lodge flottant, à Kaw</b><small><span class="st" aria-label="Note 4,7 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star_half</i></span> 4,7 · 3 avis · dès 95 €</small></div></a>
+              <a class="mini-t" href="#"><img src="../accueil/assets/photos/wapa.jpg" alt=""><div><b>Le Wapa Lodge, en pleine forêt</b><small><span class="st" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span> 5,0 · 4 avis · dès 196 €</small></div></a>
+            </div>
+          </section>
+        </div>
+
+        <div class="cl-col">
+          <section class="pts" id="points" aria-labelledby="h-pts">
+            <div class="card-h"><h2 id="h-pts">Mes points</h2><a href="#">Comment ça marche</a></div>
+            <div class="pts-top"><p class="v">320<small>points</small></p><span class="chipst st-ok">Voyageuse</span></div>
+            <div class="pts-bar" aria-hidden="true"><i></i></div>
+            <p>Encore <b>180 points</b> pour débloquer 10 € sur ta prochaine réservation.</p>
+            <div class="pts-rew">
+              <div class="rew"><b>5 € de réduction</b><small>250 points</small></div>
+              <div class="rew"><b>10 € de réduction</b><small>500 points</small></div>
+            </div>
+            <ul class="pts-hist" aria-label="Historique des points">
+              <li><span>Îles du Salut, 14 nov.</span><b>+151</b></li>
+              <li><span>Avis laissé sur l'îlet la Mère</span><b>+20</b></li>
+              <li><span>Îlet la Mère, 3 oct.</span><b>+149</b></li>
+            </ul>
+          </section>
+
+          <section class="gift-card" id="cadeaux" aria-labelledby="h-gift">
+            <p class="kv" id="h-gift">Mon bon cadeau</p>
+            <p class="amt">100 €</p>
+            <code>GUY-7K2M-Q9</code>
+            <div class="row"><small>Reçu de Paul, utilisable sur toutes les activités</small><a class="btn btn-o btn-s" href="#">Utiliser</a></div>
+          </section>
+
+          <section class="card" id="avis" aria-labelledby="h-avis">
+            <div class="card-h"><h2 id="h-avis">Ton avis compte</h2></div>
+            <div class="avis-box">
+              <img src="../accueil/assets/photos/ilet.jpg" alt="" style="width:56px;height:56px;border-radius:12px;object-fit:cover">
+              <div><b style="font-family:Outfit,sans-serif">Comment était l'îlet la Mère ?</b><br><span class="st" aria-hidden="true"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span></div>
+            </div>
+            <a class="btn btn-o btn-s" href="#" style="margin-top:14px">Laisser mon avis · +20 points</a>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{{FOOTER}}
+</body>
+</html>

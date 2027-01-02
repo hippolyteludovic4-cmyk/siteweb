@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coupons de réduction · Espace pro · Tropixory</title>
+<meta name="robots" content="noindex">
+<style>
+{{BASE_CSS}}
+{{ESP_CSS}}
+</style>
+</head>
+<body class="pro-body">
+<div class="pro">
+  {{SIDE:coupons}}
+  <main class="pmain">
+    <p class="demo" style="margin:0 0 16px;border-radius:12px">Maquette : les coupons et leurs chiffres sont des exemples.</p>
+    <div class="ptop">
+      <div><h1>Coupons de réduction</h1><p>Crée des codes à donner à tes clients, valables sur tes activités.</p></div>
+    </div>
+    <div class="pgrid">
+      <section class="card" aria-labelledby="h-cp">
+        <div class="card-h"><h2 id="h-cp">Mes coupons</h2><div class="seg" role="group" aria-label="Filtrer"><button aria-pressed="true">Actifs</button><button aria-pressed="false">Terminés</button></div></div>
+        <div class="tbl-wrap"><table class="tbl cps">
+          <thead><tr><th>Code</th><th>Réduction</th><th>Utilisation</th><th>Valable jusqu'au</th><th class="r">Actif</th></tr></thead>
+          <tbody>
+            <tr><td><span class="cp-code">BIENVENUE10</span><br><small style="color:var(--gris)">Toutes mes activités</small></td><td><b>−10 %</b></td><td><div class="use"><span>14 / 50</span><span class="fill"><span class="bar"><i style="width:28%"></i></span></span></div></td><td>30 juin 2027</td><td class="r"><button class="toggle" role="switch" aria-checked="true" aria-label="Coupon BIENVENUE10 actif"></button></td></tr>
+            <tr><td><span class="cp-code">FAMILLE</span><br><small style="color:var(--gris)">Îles du Salut · dès 3 voyageurs</small></td><td><b>−15 €</b></td><td><div class="use"><span>6 / illimité</span></div></td><td>31 août 2027</td><td class="r"><button class="toggle" role="switch" aria-checked="true" aria-label="Coupon FAMILLE actif"></button></td></tr>
+            <tr><td><span class="cp-code">SEMAINE</span><br><small style="color:var(--gris)">Du lundi au vendredi</small></td><td><b>−20 %</b></td><td><div class="use"><span>3 / 20</span><span class="fill"><span class="bar"><i style="width:15%"></i></span></span></div></td><td>28 févr. 2027</td><td class="r"><button class="toggle" role="switch" aria-checked="false" aria-label="Coupon SEMAINE en pause"></button></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section class="card" aria-labelledby="h-new">
+        <div class="card-h"><h2 id="h-new">Nouveau coupon</h2></div>
+        <form class="form" onsubmit="return false">
+          <div class="fl"><label for="c-code">Code</label><div class="in code-in">PRINTEMPS27</div><small>Lettres et chiffres, sans espace.</small></div>
+          <div class="frow">
+            <div class="fl"><label>Type</label><div class="seg" role="group" aria-label="Type de réduction" style="align-self:start"><button aria-pressed="true">%</button><button aria-pressed="false">€</button></div></div>
+            <div class="fl"><label>Réduction</label><div class="in">15 %</div></div>
+          </div>
+          <div class="fl"><label>Activités concernées</label><div class="chk"><span class="on"><span class="ico" aria-hidden="true">check</span>Îles du Salut, journée</span><span>Îles du Salut, rotation</span></div></div>
+          <div class="frow">
+            <div class="fl"><label>Début</label><div class="in"><span class="ico" aria-hidden="true">calendar_month</span>1er mars 2027</div></div>
+            <div class="fl"><label>Fin</label><div class="in"><span class="ico" aria-hidden="true">calendar_month</span>30 avril 2027</div></div>
+          </div>
+          <div class="frow">
+            <div class="fl"><label>Nombre d'utilisations</label><div class="in">30</div></div>
+            <div class="fl"><label>Voyageurs minimum</label><div class="in">1</div></div>
+          </div>
+          <p class="preview">Aperçu : avec <b>PRINTEMPS27</b>, un client paie <b>47,60 €</b> au lieu de 56 € pour un adulte.</p>
+          <button class="btn btn-o" type="submit" style="justify-content:center">Créer le coupon</button>
+        </form>
+      </section>
+    </div>
+  </main>
+</div>
+{{MNAV:coupons}}
+</body>
+</html>

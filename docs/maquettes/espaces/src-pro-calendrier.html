@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendrier · Espace pro · Tropixory</title>
+<meta name="robots" content="noindex">
+<style>
+{{BASE_CSS}}
+{{ESP_CSS}}
+</style>
+</head>
+<body class="pro-body">
+<div class="pro">
+  {{SIDE:calendrier}}
+  <main class="pmain">
+    <p class="demo" style="margin:0 0 16px;border-radius:12px">Maquette : les départs et les réservations sont des exemples.</p>
+    <div class="ptop">
+      <div><h1>Calendrier</h1><p>Îles du Salut, journée · 12 places par départ</p></div>
+      <div class="ptop-a"><a class="btn btn-g" href="#"><span class="ico" aria-hidden="true">block</span>Bloquer des dates</a><a class="btn btn-o" href="#"><span class="ico" aria-hidden="true">add</span>Ouvrir des départs</a></div>
+    </div>
+    <div class="pgrid cal-l">
+      <div class="pcol" style="gap:0">
+        <div class="cal-bar">
+          <div class="mo"><button class="icob" aria-label="Mois précédent"><span class="ico" aria-hidden="true">chevron_left</span></button><b>Avril 2027</b><button class="icob" aria-label="Mois suivant"><span class="ico" aria-hidden="true">chevron_right</span></button></div>
+          <div class="seg" role="group" aria-label="Activité affichée"><button aria-pressed="true">Îles du Salut</button><button aria-pressed="false">Toutes mes activités</button></div>
+        </div>
+        <div class="calg" role="grid" aria-label="Avril 2027"><div class="dh">lun.</div><div class="dh">mar.</div><div class="dh">mer.</div><div class="dh">jeu.</div><div class="dh">ven.</div><div class="dh">sam.</div><div class="dh">dim.</div><div class="d out"><span>29</span></div><div class="d out"><span>30</span></div><div class="d out"><span>31</span></div><div class="d"><span>1</span><span class="ev full"><span>7 h 30</span><span>12/12</span></span></div><div class="d"><span>2</span><span class="ev"><span>7 h 30</span><span>11/12</span></span></div><div class="d"><span>3</span><span class="ev full"><span>7 h 30</span><span>12/12</span></span><span class="ev"><span>10 h 15</span><span>2/12</span></span></div><div class="d"><span>4</span><span class="ev"><span>7 h 30</span><span>9/12</span></span><span class="ev"><span>10 h 15</span><span>2/12</span></span></div><div class="d"><span>5</span><span class="ev"><span>7 h 30</span><span>11/12</span></span></div><div class="d closed"><span>6</span><em>Fermé</em></div><div class="d"><span>7</span><span class="ev"><span>7 h 30</span><span>8/12</span></span></div><div class="d"><span>8</span><span class="ev"><span>7 h 30</span><span>10/12</span></span></div><div class="d"><span>9</span><span class="ev"><span>7 h 30</span><span>10/12</span></span></div><div class="d sel"><span>10</span><span class="ev prop"><span>Demande · 4 p.</span></span></div><div class="d"><span>11</span><span class="ev"><span>7 h 30</span><span>4/12</span></span><span class="ev"><span>10 h 15</span><span>2/12</span></span></div><div class="d"><span>12</span><span class="ev full"><span>7 h 30</span><span>12/12</span></span></div><div class="d closed"><span>13</span><em>Fermé</em></div><div class="d"><span>14</span><span class="ev full"><span>7 h 30</span><span>12/12</span></span></div><div class="d"><span>15</span><span class="ev"><span>7 h 30</span><span>8/12</span></span></div><div class="d"><span>16</span><span class="ev"><span>7 h 30</span><span>8/12</span></span></div><div class="d"><span>17</span><span class="ev"><span>7 h 30</span><span>10/12</span></span><span class="ev"><span>10 h 15</span><span>2/12</span></span></div><div class="d"><span>18</span><span class="ev"><span>7 h 30</span><span>10/12</span></span><span class="ev"><span>10 h 15</span><span>2/12</span></span></div><div class="d"><span>19</span><span class="ev"><span>7 h 30</span><span>8/12</span></span></div><div class="d closed"><span>20</span><em>Fermé</em></div><div class="d"><span>21</span><span class="ev"><span>7 h 30</span><span>6/12</span></span></div><div class="d"><span>22</span><span class="ev prop"><span>Demande · 2 p.</span></span></div><div class="d"><span>23</span><span class="ev"><span>7 h 30</span><span>10/12</span></span></div><div class="d"><span>24</span><span class="ev"><span>7 h 30</span><span>3/12</span></span><span class="ev"><span>10 h 15</span><span>5/12</span></span></div><div class="d"><span>25</span><span class="ev"><span>7 h 30</span><span>10/12</span></span><span class="ev"><span>10 h 15</span><span>5/12</span></span></div><div class="d"><span>26</span><span class="ev"><span>7 h 30</span><span>6/12</span></span></div><div class="d closed"><span>27</span><em>Fermé</em></div><div class="d"><span>28</span><span class="ev"><span>7 h 30</span><span>6/12</span></span></div><div class="d"><span>29</span><span class="ev"><span>7 h 30</span><span>8/12</span></span></div><div class="d"><span>30</span><span class="ev"><span>7 h 30</span><span>8/12</span></span></div><div class="d out"><span>1</span></div><div class="d out"><span>2</span></div></div>
+        <div class="agenda" aria-label="Avril 2027, jour par jour"><div class="ag"><p class="dn"><small>jeu.</small>1</p><div class="evs"><span class="ev full"><span>7 h 30</span><span>12/12</span></span></div></div><div class="ag"><p class="dn"><small>ven.</small>2</p><div class="evs"><span class="ev"><span>7 h 30</span><span>11/12</span></span></div></div><div class="ag"><p class="dn"><small>sam.</small>3</p><div class="evs"><span class="ev full"><span>7 h 30</span><span>12/12</span></span><span class="ev"><span>10 h 15</span><span>2/12</span></span></div></div><div class="ag"><p class="dn"><small>dim.</small>4</p><div class="evs"><span class="ev"><span>7 h 30</span><span>9/12</span></span><span class="ev"><span>10 h 15</span><span>2/12</span></span></div></div><div class="ag"><p class="dn"><small>lun.</small>5</p><div class="evs"><span class="ev"><span>7 h 30</span><span>11/12</span></span></div></div><div class="ag closed"><p class="dn"><small>mar.</small>6</p><div class="evs"><em>Fermé</em></div></div><div class="ag"><p class="dn"><small>mer.</small>7</p><div class="evs"><span class="ev"><span>7 h 30</span><span>8/12</span></span></div></div><div class="ag"><p class="dn"><small>jeu.</small>8</p><div class="evs"><span class="ev"><span>7 h 30</span><span>10/12</span></span></div></div><div class="ag"><p class="dn"><small>ven.</small>9</p><div class="evs"><span class="ev"><span>7 h 30</span><span>10/12</span></span></div></div><div class="ag"><p class="dn"><small>sam.</small>10</p><div class="evs"><span class="ev prop"><span>Demande · 4 p.</span></span></div></div><div class="ag"><p class="dn"><small>dim.</small>11</p><div class="evs"><span class="ev"><span>7 h 30</span><span>4/12</span></span><span class="ev"><span>10 h 15</span><span>2/12</span></span></div></div><div class="ag"><p class="dn"><small>lun.</small>12</p><div class="evs"><span class="ev full"><span>7 h 30</span><span>12/12</span></span></div></div></div>
+        <p class="legend"><span><i></i>Départ ouvert · places réservées</span><span><i style="background:#FDE9E4"></i>Complet</span><span><i style="background:#FFF4E5;border:1px dashed #E0A54A"></i>Proposition de date d'un client</span><span><i style="background:repeating-linear-gradient(135deg,#E6EAF0 0 3px,#fff 3px 6px)"></i>Fermé</span></p>
+      </div>
+      <aside class="card day-p" aria-labelledby="h-day">
+        <p class="kv">Jour sélectionné</p>
+        <h3 id="h-day">Samedi 10 avril</h3>
+        <p style="color:var(--gris);font-size:15px;margin:4px 0 16px">Aucun départ ouvert pour l'instant.</p>
+        <div class="req" style="background:#FFF4E5;border-radius:14px;padding:14px">
+          <div class="req-h"><b>Proposition d'Anaïs B.</b><span class="chipst st-wait">En attente</span></div>
+          <p>4 voyageurs · journée · 224 € si acceptée</p>
+          <div class="acts"><a class="btn btn-o btn-s" href="#">Accepter et ouvrir le départ</a><a class="btn btn-g btn-s" href="#">Autre date</a></div>
+        </div>
+        <div class="day-acts">
+          <a class="btn btn-c" href="#"><span class="ico" aria-hidden="true">add</span>Ouvrir un départ ce jour</a>
+          <a class="btn btn-g" href="#"><span class="ico" aria-hidden="true">block</span>Bloquer ce jour</a>
+        </div>
+        <hr style="border:0;border-top:1px solid var(--ligne);margin:20px 0">
+        <p class="kv">Jeudi 1er avril · 7 h 30</p>
+        <div class="fill" style="margin:8px 0"><span>11 / 12 places</span><span class="bar"><i style="width:92%"></i></span></div>
+        <ul class="pax-l" style="margin:8px 0 0">
+          <li><span>Julien R. · 4 pers.</span><span>payé</span></li>
+          <li><span>Sofia M. · 2 pers.</span><span>payé</span></li>
+          <li><span>Karim D. · 5 pers.</span><span>acompte</span></li>
+        </ul>
+        <a class="btn btn-g btn-s" href="#" style="margin-top:14px"><span class="ico" aria-hidden="true">download</span>Liste d'embarquement</a>
+      </aside>
+    </div>
+  </main>
+</div>
+{{MNAV:calendrier}}
+</body>
+</html>

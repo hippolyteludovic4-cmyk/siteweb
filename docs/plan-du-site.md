@@ -39,11 +39,11 @@ Légende : ✅ maquette v1 faite · ⬜ à faire · (WooCommerce) / (WCFM) = pag
 | # | Page | Statut | Remarque |
 |---|---|---|---|
 | 20 | Connexion, création de compte, mot de passe oublié | ⬜ | (WooCommerce) |
-| 21 | Mes voyages (accueil de l'espace) | ⬜ | prochains départs en cartes d'embarquement, voyages passés |
+| 21 | Mes voyages (accueil de l'espace) | ✅ | prochains départs en cartes d'embarquement, voyages passés |
 | 22 | Détail d'une réservation | ⬜ | billet, point de rendez-vous, annulation, contacter le prestataire |
-| 23 | Mes propositions de date | ⬜ | suivi : en attente, acceptée (à payer), refusée |
+| 23 | Mes propositions de date | ✅ | suivi : en attente, acceptée (à payer), refusée |
 | 24 | Mes favoris | ⬜ | |
-| 25 | Mes cartes cadeaux | ⬜ | solde et utilisation |
+| 25 | Mes bons cadeaux et mes points de fidélité | ✅ | solde et utilisation du bon ; points : solde, paliers, historique (règles à fixer) |
 | 26 | Mes avis | ⬜ | laisser un avis après le départ |
 | 27 | Mon profil | ⬜ | coordonnées, mot de passe, newsletter |
 
@@ -52,15 +52,17 @@ Légende : ✅ maquette v1 faite · ⬜ à faire · (WooCommerce) / (WCFM) = pag
 | # | Page | Statut | Remarque |
 |---|---|---|---|
 | 28 | Inscription prestataire | ⬜ | (WCFM) en plusieurs étapes |
-| 29 | Tableau de bord pro | ⬜ | (WCFM) départs à venir, demandes à traiter, revenus du mois |
+| 29 | Tableau de bord pro | ✅ | (WCFM) départs à venir, demandes à traiter, revenus du mois |
 | 30 | Mes offres + créer / modifier une offre | ⬜ | (WCFM) photos, prix adulte/enfant, horaires, inclus, rendez-vous, annulation |
-| 31 | Calendrier et disponibilités | ⬜ | (WCFM + Bookings) |
+| 31 | Calendrier et disponibilités | ✅ | (WCFM + Bookings) |
 | 32 | Réservations (liste et détail, liste des participants) | ⬜ | (WCFM) |
-| 33 | Propositions de date reçues | ⬜ | accepter, refuser ou proposer une autre date |
+| 33 | Propositions de date reçues | ✅ | accepter, refuser ou proposer une autre date |
 | 34 | Avis clients | ⬜ | (WCFM) répondre aux avis |
 | 35 | Paiements et versements | ⬜ | (WCFM) commissions, historique |
 | 36 | Ma vitrine (profil public) | ⬜ | (WCFM) règle l'affichage de la page 6 |
 | 37 | Messages et aide Tropixory | ⬜ | (WCFM) |
+| 37 b | Coupons de réduction (pro) | ✅ | (WCFM) créer, suivre, mettre en pause |
+| 37 c | Bons cadeaux (pro) | ✅ | acheter un bon d'un montant au choix ou pour une activité |
 
 ## 5. Pages de service
 
