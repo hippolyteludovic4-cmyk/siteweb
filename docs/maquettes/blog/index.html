@@ -133,9 +133,9 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 /* Nuits */
 .nuit-list{display:grid;grid-template-columns:1fr 1fr;gap:24px;filter:drop-shadow(0 0 .6px rgba(16,26,44,.35)) drop-shadow(0 14px 20px rgba(16,26,44,.16))}
 .nuit{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:var(--r-md);overflow:hidden;position:relative}
-.nuit-photo{--m:radial-gradient(circle 11px at 100% 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) bottom/100% 51% no-repeat;-webkit-mask:var(--m);mask:var(--m)}
+.nuit-photo{}
 .nuit-photo img{width:100%;height:100%;object-fit:cover;display:block;min-height:280px}
-.nuit-b{padding:22px;display:flex;flex-direction:column;gap:10px;border-left:2px dashed #CED6E2;--m:radial-gradient(circle 11px at 0 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at 0 100%,#0000 96%,#000) bottom/100% 51% no-repeat;-webkit-mask:var(--m);mask:var(--m)}
+.nuit-b{padding:22px;display:flex;flex-direction:column;gap:10px;}
 .nuit-b .t-route .code{font-size:26px}
 .nuit-b h3{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
 .nuit-b h3 a{text-decoration:none}
@@ -324,9 +324,8 @@ section{padding-block:96px}
   .tile-lab b{font-size:15px}
   .tile-lab small{display:none}
   .nuit{grid-template-columns:1fr}
-  .nuit-photo{--m:radial-gradient(circle 11px at 0 100%,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) right/51% 100% no-repeat}
   .nuit-photo img{min-height:0;aspect-ratio:16/10}
-  .nuit-b{border-left:0;border-top:2px dashed #CED6E2;--m:radial-gradient(circle 11px at 0 0,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 0,#0000 96%,#000) right/51% 100% no-repeat}
+
   .posts3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 8px;gap:14px;scrollbar-width:none}
   .posts3 .post{flex:0 0 78%;scroll-snap-align:start}
   body{font-size:17px}
