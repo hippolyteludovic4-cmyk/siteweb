@@ -56,6 +56,7 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 /* Héros */
 .hero{background:var(--bleu);color:#fff;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background-image:url("{{ARCHES}}");background-size:150px 96px;opacity:1;pointer-events:none}
+.hero .wrap>*{min-width:0}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-block:64px 72px}
 .hero h1{font-size:clamp(44px,5vw,70px);font-weight:700}
 .hero h1 em{font-style:normal;color:var(--orange)}
@@ -101,6 +102,57 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 .barcode{height:34px;background:repeating-linear-gradient(90deg,var(--bleu) 0 2px,transparent 2px 4px,var(--bleu) 4px 5px,transparent 5px 8px,var(--bleu) 8px 11px,transparent 11px 12px)}
 
 .dash .ico{display:none}
+
+/* Accès rapides */
+.quick{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin-top:18px}
+.quick a{display:inline-flex;align-items:center;gap:7px;padding:8px 15px 8px 11px;border:1.5px solid #3A4A68;border-radius:999px;color:#fff;text-decoration:none;font-family:Outfit,sans-serif;font-weight:600;font-size:15px;white-space:nowrap;transition:background-color .2s,border-color .2s}
+.quick a:hover{background:#1C3156;border-color:#fff}
+.quick .ico{font-size:19px;color:var(--orange)}
+
+/* Garanties */
+.promesses{padding-block:36px;border-bottom:1px solid #E6EAF1}
+.promesses ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.promesses li{display:flex;gap:14px;align-items:flex-start}
+.promesses .ico{flex:none;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:23px}
+.promesses b{font-family:Outfit,sans-serif;font-size:18px;display:block}
+.promesses p{font-size:16px;color:#3B4456;margin-top:2px}
+
+/* Rayons en tuiles */
+.rayons{padding-block:96px 0}
+.tiles{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tile{display:block;position:relative;border-radius:var(--r-md);overflow:hidden;aspect-ratio:4/4.4;text-decoration:none;background:var(--brume)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.tile:hover img{transform:scale(1.05)}
+.tile-lab{position:absolute;left:10px;right:10px;bottom:10px;background:#fff;border-radius:var(--r-sm);padding:10px 12px;display:flex;gap:10px;align-items:center}
+.tile-lab .ico{flex:none;width:36px;height:36px;border-radius:50%;background:var(--bleu);color:#fff;display:grid;place-items:center;font-size:20px}
+.tile-lab b{font-family:Outfit,sans-serif;font-size:17px;display:block;line-height:1.15}
+.tile-lab small{font-size:14px;color:var(--gris);display:block;line-height:1.25}
+.tile:hover .tile-lab .ico{background:var(--orange)}
+
+/* Nuits */
+.nuit-list{display:grid;grid-template-columns:1fr 1fr;gap:24px;filter:drop-shadow(0 0 .6px rgba(16,26,44,.45))}
+.nuit{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:var(--r-md);overflow:hidden;position:relative}
+.nuit-photo{--m:radial-gradient(circle 11px at 100% 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) bottom/100% 51% no-repeat;-webkit-mask:var(--m);mask:var(--m)}
+.nuit-photo img{width:100%;height:100%;object-fit:cover;display:block;min-height:280px}
+.nuit-b{padding:22px;display:flex;flex-direction:column;gap:10px;border-left:2px dashed #CED6E2;--m:radial-gradient(circle 11px at 0 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at 0 100%,#0000 96%,#000) bottom/100% 51% no-repeat;-webkit-mask:var(--m);mask:var(--m)}
+.nuit-b .t-route .code{font-size:26px}
+.nuit-b h3{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.nuit-b h3 a{text-decoration:none}
+.nuit-b h3 a::after{content:"";position:absolute;inset:0}
+.nuit-f{margin-top:auto;display:flex;justify-content:space-between;align-items:center}
+.nuit-f .btn{padding:9px 18px;font-size:15px;position:relative;z-index:1}
+
+/* Carnet de route */
+.posts3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.post{position:relative}
+.post-photo{border-radius:var(--r-md);overflow:hidden;aspect-ratio:16/10;margin-bottom:14px}
+.post-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.post:hover .post-photo img{transform:scale(1.03)}
+.rub{display:inline-block;font-family:Outfit,sans-serif;font-weight:600;font-size:14px;color:var(--bleu);background:var(--brume);border-radius:999px;padding:4px 12px}
+.post h3{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.2;margin:10px 0 6px}
+.post h3 a{text-decoration:none}
+.post h3 a::after{content:"";position:absolute;inset:0}
+.post .meta{font-size:15px;color:var(--gris)}
 
 /* Sections */
 section{padding-block:96px}
@@ -238,12 +290,31 @@ section{padding-block:96px}
   .burger{display:block}
 }
 @media (max-width:1024px){
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .nuit-list{grid-template-columns:1fr}
+  .posts3{grid-template-columns:1fr 1fr}
+  .promesses ul{grid-template-columns:1fr;gap:18px}
   .nav,.wa-label{display:none}
   .tickets{grid-template-columns:repeat(2,1fr)}
   .hero .wrap,.teste .wrap,.date .wrap{grid-template-columns:1fr;gap:48px}
   .foot-top{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){
+  .quick{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:2px 20px 6px;scrollbar-width:none}
+  .promesses{padding-block:28px}
+  .rayons{padding-block:64px 0}
+  .tiles{gap:12px}
+  .tile{aspect-ratio:4/5}
+  .tile-lab{left:6px;right:6px;bottom:6px;padding:8px;gap:8px}
+  .tile-lab .ico{width:30px;height:30px;font-size:17px}
+  .tile-lab b{font-size:15px}
+  .tile-lab small{display:none}
+  .nuit{grid-template-columns:1fr}
+  .nuit-photo{--m:radial-gradient(circle 11px at 0 100%,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) right/51% 100% no-repeat}
+  .nuit-photo img{min-height:0;aspect-ratio:16/10}
+  .nuit-b{border-left:0;border-top:2px dashed #CED6E2;--m:radial-gradient(circle 11px at 0 0,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% 0,#0000 96%,#000) right/51% 100% no-repeat}
+  .posts3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 8px;gap:14px;scrollbar-width:none}
+  .posts3 .post{flex:0 0 78%;scroll-snap-align:start}
   body{font-size:17px}
   .wrap{padding-inline:20px}
   .top .wrap{height:64px;gap:12px}
@@ -332,6 +403,12 @@ section{padding-block:96px}
         <div class="field"><label for="p">Voyageurs</label><input id="p" placeholder="2 personnes"></div>
         <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
       </form>
+      <ul class="quick" aria-label="Accès rapides">
+        <li><a href="#departs"><span class="ico" aria-hidden="true">event_available</span>Ce week-end</a></li>
+        <li><a href="#nuits"><span class="ico" aria-hidden="true">bedtime</span>Nuits insolites</a></li>
+        <li><a href="#"><span class="ico" aria-hidden="true">group</span>En famille</a></li>
+        <li><a href="#"><span class="ico" aria-hidden="true">sell</span>Moins de 40 €</a></li>
+      </ul>
       <p class="hero-note"><span class="ico" aria-hidden="true">edit_calendar</span>Pas de créneau le jour où tu es libre ? <a href="#date">Propose ta date</a></p>
     </div>
 
@@ -361,18 +438,12 @@ section{padding-block:96px}
   </div>
 </section>
 
-<section class="rayons" id="rayons" aria-labelledby="h-rayons">
+<section class="promesses" aria-label="Nos garanties">
   <div class="wrap">
-    <div class="sec-head"><div><h2 id="h-rayons">Choisis ton rayon</h2></div></div>
-    <ul class="rayon-list">
-      <li><a class="rayon" href="#" aria-current="true"><span class="ico" aria-hidden="true">kayaking</span>Fleuve</a></li>
-      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">forest</span>Forêt</a></li>
-      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">pets</span>Faune</a></li>
-      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">sailing</span>Mer &amp; îles</a></li>
-      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">museum</span>Culture</a></li>
-      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">restaurant</span>Saveurs</a></li>
-      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">paragliding</span>Sensations</a></li>
-      <li><a class="rayon" href="#"><span class="ico" aria-hidden="true">rocket_launch</span>Espace</a></li>
+    <ul>
+      <li><span class="ico" aria-hidden="true">verified</span><div><b>Testé par l'équipe</b><p>Aucune activité n'est en ligne avant d'avoir été vécue par l'un de nous.</p></div></li>
+      <li><span class="ico" aria-hidden="true">confirmation_number</span><div><b>Tout au même endroit</b><p>On choisit, on réserve et on paie sur le site, en quelques minutes.</p></div></li>
+      <li><span class="ico" aria-hidden="true">location_on</span><div><b>Des gens d'ici</b><p>Des guides et des prestataires guyanais, qu'on connaît par leur prénom.</p></div></li>
     </ul>
   </div>
 </section>
@@ -424,6 +495,51 @@ section{padding-block:96px}
   </div>
 </section>
 
+<section class="rayons" id="rayons" aria-labelledby="h-rayons">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="h-rayons">Huit façons de partir</h2><p>Choisis ton rayon : chacun a son pictogramme, partout le même.</p></div></div>
+    <ul class="tiles">
+      <li><a class="tile" href="#"><img src="assets/photos/petitsaut.jpg" alt="Kayaks sur le lac de Petit-Saut"><span class="tile-lab"><span class="ico" aria-hidden="true">kayaking</span><span><b>Fleuve</b><small>Kayak, pirogue, crique</small></span></span></a></li>
+      <li><a class="tile" href="#"><img src="assets/photos/voltaire.jpg" alt="Les chutes Voltaire au milieu de la forêt"><span class="tile-lab"><span class="ico" aria-hidden="true">forest</span><span><b>Forêt</b><small>Randonnée, carbet, survie</small></span></span></a></li>
+      <li><a class="tile" href="#"><img src="assets/photos/ilet.jpg" alt="L'îlet la Mère vu du ciel"><span class="tile-lab"><span class="ico" aria-hidden="true">pets</span><span><b>Faune</b><small>Tortues, oiseaux, caïmans</small></span></span></a></li>
+      <li><a class="tile" href="#"><img src="assets/photos/mer.jpg" alt="À l'avant d'un catamaran, en route vers les îles du Salut"><span class="tile-lab"><span class="ico" aria-hidden="true">sailing</span><span><b>Mer et îles</b><small>Îles, plages, bateau</small></span></span></a></li>
+      <li><a class="tile" href="#"><img src="assets/photos/perlerie.jpg" alt="Colliers de perles amérindiennes"><span class="tile-lab"><span class="ico" aria-hidden="true">museum</span><span><b>Culture</b><small>Patrimoine, savoir-faire</small></span></span></a></li>
+      <li><a class="tile" href="#"><img src="assets/photos/cacao.jpg" alt="Le marché du dimanche à Cacao"><span class="tile-lab"><span class="ico" aria-hidden="true">restaurant</span><span><b>Saveurs</b><small>Marchés, cuisine, ateliers</small></span></span></a></li>
+      <li><a class="tile" href="#"><img src="assets/photos/kite.jpg" alt="Kitefoil sur la plage de Rémire-Montjoly"><span class="tile-lab"><span class="ico" aria-hidden="true">paragliding</span><span><b>Sensations</b><small>Accrobranche, quad, parapente</small></span></span></a></li>
+      <li><a class="tile" href="#"><img src="assets/photos/espace.jpg" alt="Une fusée s'élève dans le ciel de Kourou"><span class="tile-lab"><span class="ico" aria-hidden="true">rocket_launch</span><span><b>Espace</b><small>Base spatiale, lancements</small></span></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="nuits" id="nuits" aria-labelledby="h-nuits">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 id="h-nuits">Dormir autrement</h2><p>Lodge flottant, carbet en forêt : la nuit fait partie du voyage.</p></div>
+      <a class="link" href="#">Toutes les nuits insolites <span class="ico" aria-hidden="true">arrow_forward</span></a>
+    </div>
+    <div class="nuit-list">
+      <article class="nuit">
+        <div class="nuit-photo"><img src="assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw"></div>
+        <div class="nuit-b">
+          <div class="t-route"><span class="code">CAY</span><span class="dash"></span><span class="code">KAW</span></div>
+          <h3><a href="#">Une nuit sur un lodge flottant, au cœur des marais de Kaw</a></h3>
+          <p class="t-meta"><span class="t-note" aria-hidden="true">★</span> 4,7 (3 avis) · 1 nuit · dîner et sortie sur le marais</p>
+          <div class="nuit-f"><span class="t-price">dès <b>95 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+        </div>
+      </article>
+      <article class="nuit">
+        <div class="nuit-photo"><img src="assets/photos/wapa.jpg" alt="Le Wapa Lodge au bord de l'eau, en pleine forêt"></div>
+        <div class="nuit-b">
+          <div class="t-route"><span class="code">KOU</span><span class="dash"></span><span class="code">WAPA</span></div>
+          <h3><a href="#">Le Wapa Lodge, une parenthèse en pleine forêt amazonienne</a></h3>
+          <p class="t-meta"><span class="t-note" aria-hidden="true">★</span> 5,0 (4 avis) · carbet sur la rivière</p>
+          <div class="nuit-f"><span class="t-price">dès <b>196 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="teste" id="teste" aria-labelledby="h-teste">
   <div class="wrap">
     <div class="teste-photo">
@@ -468,6 +584,20 @@ section{padding-block:96px}
         </div>
         <button class="btn btn-o" type="submit">Proposer ma date</button>
       </form>
+    </div>
+  </div>
+</section>
+
+<section class="carnet" aria-labelledby="h-carnet">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 id="h-carnet">Avant de partir, lis ça</h2><p>Les conseils de l'équipe dans le Carnet de route.</p></div>
+      <a class="link" href="../blog/index.html">Tout le Carnet de route <span class="ico" aria-hidden="true">arrow_forward</span></a>
+    </div>
+    <div class="posts3">
+      <article class="post"><div class="post-photo"><img src="../blog/photos/tortue.jpg" alt="Une tortue marine sur une plage de sable"></div><span class="rub">Quand partir</span><h3><a href="../blog/article.html">Quand partir en Guyane ? La meilleure période pour voyager</a></h3><p class="meta">7 min de lecture</p></article>
+      <article class="post"><div class="post-photo"><img src="../blog/photos/rando.jpg" alt="Vue sur la forêt et la mer depuis un sentier"></div><span class="rub">Randonnée</span><h3><a href="#">Top 10 des plus belles randonnées en Guyane</a></h3><p class="meta">16 min de lecture</p></article>
+      <article class="post"><div class="post-photo"><img src="../blog/photos/conges.jpg" alt="Une punaise rouge plantée dans un calendrier"></div><span class="rub">Infos pratiques</span><h3><a href="#">Comment avoir 54 jours de congés en posant seulement 24 jours</a></h3><p class="meta">5 min de lecture</p></article>
     </div>
   </div>
 </section>
