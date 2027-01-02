@@ -79,11 +79,9 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 .hero-credit{position:absolute;top:16px;right:16px;background:rgba(11,31,24,.7);color:#fff;font-size:14px;padding:6px 12px;border-radius:999px}
 
 /* Carte d'embarquement */
-.pass{display:grid;grid-template-columns:1fr 120px;background:#fff;color:var(--nuit);border-radius:var(--r-md);box-shadow:0 24px 50px -20px rgba(0,0,0,.5);position:relative}
+.pass{--stub:120px;display:grid;grid-template-columns:1fr var(--stub);background:#fff;color:var(--nuit);border-radius:var(--r-md);position:relative;-webkit-mask:radial-gradient(circle 10px at calc(100% - var(--stub)) 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 10px at calc(100% - var(--stub)) 100%,#0000 96%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 10px at calc(100% - var(--stub)) 0,#0000 96%,#000) top/100% 51% no-repeat,radial-gradient(circle 10px at calc(100% - var(--stub)) 100%,#0000 96%,#000) bottom/100% 51% no-repeat}
 .pass-main{padding:20px 24px 18px;min-width:0}
 .pass-stub{background:var(--feuille);border-radius:0 var(--r-md) var(--r-md) 0;border-left:2px dashed #9dbfae;padding:20px 16px;display:flex;flex-direction:column;justify-content:space-between;color:var(--canopee)}
-.pass::before,.pass::after{content:"";position:absolute;right:111px;width:18px;height:18px;border-radius:50%;background:var(--canopee)}
-.pass::before{top:-9px}.pass::after{bottom:-9px}
 .pass-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .pass-head svg{width:88px;fill:var(--canopee)}
 .pass-head .tag{white-space:nowrap;font-size:10px}
@@ -96,7 +94,7 @@ h1,h2,h3,.outfit{font-family:Outfit,sans-serif;letter-spacing:-.03em;line-height
 .pass-title{font-family:Outfit,sans-serif;font-weight:600;font-size:17px;color:var(--canopee);margin:10px 0 12px}
 .pass-meta{display:grid;grid-template-columns:repeat(3,auto);gap:4px 22px;justify-content:start}
 .pass-meta dt{font-family:Outfit,sans-serif;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
-.pass-meta dd{font-family:Outfit,sans-serif;font-weight:600;font-size:16px}
+.pass-meta dd{font-family:Outfit,sans-serif;font-weight:600;font-size:16px;white-space:nowrap}
 .stub-price{font-family:Outfit,sans-serif;font-size:13px;color:var(--canopee)}
 .stub-price b{display:block;font-size:26px;font-weight:700;letter-spacing:-.02em}
 .barcode{height:34px;background:repeating-linear-gradient(90deg,var(--canopee) 0 2px,transparent 2px 4px,var(--canopee) 4px 5px,transparent 5px 8px,var(--canopee) 8px 11px,transparent 11px 12px)}
@@ -120,8 +118,9 @@ section{padding-block:96px}
 
 /* Vignettes-billets */
 .tickets{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.ticket{background:#fff;border-radius:var(--r-md);border:1px solid #e3ece7;overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
-.ticket:hover{transform:translateY(-4px);box-shadow:var(--ombre)}
+.tickets{filter:drop-shadow(0 0 .6px rgba(11,31,24,.45))}
+.ticket{--n:75px;background:#fff;border-radius:var(--r-md);overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .25s cubic-bezier(.2,.8,.2,1);-webkit-mask:radial-gradient(circle 11px at 0 calc(100% - var(--n)),#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% calc(100% - var(--n)),#0000 96%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 11px at 0 calc(100% - var(--n)),#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 11px at 100% calc(100% - var(--n)),#0000 96%,#000) right/51% 100% no-repeat}
+.ticket:hover{transform:translateY(-4px)}
 .t-photo{position:relative;aspect-ratio:4/3.2;overflow:hidden}
 .t-photo img{width:100%;height:100%;object-fit:cover;display:block}
 .chip{position:absolute;left:12px;top:12px;background:#fff;border-radius:999px;padding:6px 12px 6px 8px;font-family:Outfit,sans-serif;font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center}
@@ -138,8 +137,6 @@ section{padding-block:96px}
 .t-body h3 a::after{content:"";position:absolute;inset:0}
 .t-meta{font-size:15px;color:var(--gris)}
 .t-stub{margin-top:auto;padding-top:14px;border-top:2px dashed #cddcd4;display:flex;justify-content:space-between;align-items:center;position:relative}
-.t-stub::before,.t-stub::after{content:"";position:absolute;top:-10px;width:18px;height:18px;border-radius:50%;background:#fff;border:1px solid #e3ece7}
-.t-stub::before{left:-28px}.t-stub::after{right:-28px}
 .t-price{font-size:15px;color:var(--gris)}
 .t-price b{font-family:Outfit,sans-serif;color:var(--nuit);font-size:18px}
 .t-stub .btn{padding:9px 18px;font-size:15px;position:relative;z-index:1}
@@ -252,8 +249,7 @@ section{padding-block:96px}
   .hero-visual{padding-bottom:96px}
   .hero-photo{aspect-ratio:4/3.4}
   .hero-visual .pass{left:10px;right:10px}
-  .pass{grid-template-columns:1fr 92px}
-  .pass::before,.pass::after{right:83px}
+  .pass{--stub:92px}
   .pass-main{padding:16px 16px 14px}
   .route .code{font-size:34px}
   .pass-head .tag{display:none}
