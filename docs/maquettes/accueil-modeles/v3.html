@@ -1,0 +1,79 @@
+<style>
+/* Modèle 3 : la carte */
+.v3-hero{background:var(--bleu);color:#fff;overflow:hidden;padding:0}
+.v3-hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-block:48px 40px}
+.v3-hero h1{font-size:clamp(42px,4.8vw,66px);font-weight:700}
+.v3-hero h1 em{font-style:normal;color:var(--orange)}
+.v3-hero .lead{font-size:20px;color:#D8DFEA;margin:16px 0 26px;max-width:44ch}
+.v3-legend{display:flex;gap:18px;margin-top:22px;font-size:15px;color:#B7C2D3;flex-wrap:wrap}
+.v3-legend span{display:inline-flex;align-items:center;gap:8px}
+.v3-legend i{width:12px;height:12px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 3px #fff}
+.v3-legend i.b{background:#fff;box-shadow:0 0 0 3px var(--orange)}
+.map{position:relative}
+.map svg{display:block;width:100%;height:auto;max-height:640px}
+.map .land{fill:#1C3156;stroke:#3A4A68;stroke-width:2}
+.map .route{fill:none;stroke:var(--orange);stroke-width:2;stroke-dasharray:6 6;opacity:.9}
+.map .pin{fill:var(--orange);stroke:#fff;stroke-width:3}
+.map .pin.home{fill:#fff;stroke:var(--orange)}
+.map .lab{font-family:Anton,sans-serif;font-size:22px;fill:#fff;letter-spacing:.02em}
+.map .sub{font-family:Carlito,sans-serif;font-size:13px;fill:#B7C2D3}
+.map .sea{font-family:Outfit,sans-serif;font-size:13px;letter-spacing:.3em;fill:#5B6E92;text-transform:uppercase}
+.pop{position:absolute;right:-6px;top:47%;width:250px;background:#fff;color:var(--encre);border-radius:var(--r-md);padding:14px 16px;box-shadow:0 24px 40px -18px rgba(0,0,0,.55)}
+.pop .t-route .code{font-size:22px}
+.pop b{display:block;font-family:Outfit,sans-serif;font-size:16px;line-height:1.25;margin:8px 0 6px}
+.pop .t-rate{margin-bottom:10px}
+.pop .row{display:flex;justify-content:space-between;align-items:center}
+.pop .btn{padding:8px 16px;font-size:14px}
+@media (max-width:1024px){.v3-hero .wrap{grid-template-columns:1fr}.map{max-width:520px;margin-inline:auto}}
+@media (max-width:640px){
+  .v3-hero .wrap{padding-block:32px 24px;gap:20px}
+  .v3-hero h1{font-size:38px}.v3-hero .lead{font-size:17px}
+  .map .lab{font-size:26px}.map .sub{display:none}
+  .pop{position:relative;right:auto;top:auto;width:auto;margin-top:-20px}
+}
+</style>
+<section class="v3-hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <h1 id="h1">De Saint-Laurent à Kaw, <em>toute la Guyane au départ.</em></h1>
+      <p class="lead">Chaque code sur la carte est un départ, testé et approuvé par l'équipe. Choisis ta destination, on s'occupe du reste.</p>
+      <form class="search" role="search" onsubmit="return false">
+        <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
+        <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
+        <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
+      </form>
+      <p class="v3-legend"><span><i class="b"></i>Cayenne, ton point de départ</span><span><i></i>Une destination à réserver</span></p>
+    </div>
+    <div class="map">
+      <svg viewBox="-40 -30 {{MW}} 780" role="img" aria-label="Carte de la Guyane avec les destinations au départ de Cayenne">
+        <text class="sea" x="330" y="-6">Océan Atlantique</text>
+        <path class="land" d="{{MAP}}"/>
+        <path class="route" d="M{{X:CAY}},{{Y:CAY}} Q{{X:KOU}},60 {{X:SALUT}},{{Y:SALUT}}"/>
+        <path class="route" d="M{{X:CAY}},{{Y:CAY}} Q560,200 {{X:KAW}},{{Y:KAW}}"/>
+        <path class="route" d="M{{X:CAY}},{{Y:CAY}} Q380,40 {{X:YIYI}},{{Y:YIYI}}"/>
+        <path class="route" d="M{{X:CAY}},{{Y:CAY}} Q360,170 {{X:PTS}},{{Y:PTS}}"/>
+        <path class="route" d="M{{X:CAY}},{{Y:CAY}} Q250,40 {{X:SLM}},{{Y:SLM}}"/>
+        <path class="route" d="M{{X:CAY}},{{Y:CAY}} Q360,300 {{X:SAÜL}},{{Y:SAÜL}}"/>
+        <path class="route" d="M{{X:CAY}},{{Y:CAY}} Q470,200 {{X:CMT}},{{Y:CMT}}"/>
+        <g><circle class="pin" cx="{{X:SALUT}}" cy="{{Y:SALUT}}" r="8"/><text class="lab" x="{{X:SALUT}}" y="{{Y:SALUT}}" dx="-22" dy="-16">SALUT</text></g>
+        <g><circle class="pin" cx="{{X:KOU}}" cy="{{Y:KOU}}" r="7"/><text class="lab" x="{{X:KOU}}" y="{{Y:KOU}}" dx="-52" dy="26">KOU</text></g>
+        <g><circle class="pin" cx="{{X:KAW}}" cy="{{Y:KAW}}" r="8"/><text class="lab" x="{{X:KAW}}" y="{{Y:KAW}}" dx="14" dy="8">KAW</text></g>
+        <g><circle class="pin" cx="{{X:YIYI}}" cy="{{Y:YIYI}}" r="7"/><text class="lab" x="{{X:YIYI}}" y="{{Y:YIYI}}" dx="-24" dy="-14">YIYI</text></g>
+        <g><circle class="pin" cx="{{X:PTS}}" cy="{{Y:PTS}}" r="7"/><text class="lab" x="{{X:PTS}}" y="{{Y:PTS}}" dx="-20" dy="32">PTS</text></g>
+        <g><circle class="pin" cx="{{X:SLM}}" cy="{{Y:SLM}}" r="7"/><text class="lab" x="{{X:SLM}}" y="{{Y:SLM}}" dx="12" dy="8">SLM</text><text class="sub" x="{{X:SLM}}" y="{{Y:SLM}}" dx="12" dy="26">Saint-Laurent</text></g>
+        <g><circle class="pin" cx="{{X:VOL}}" cy="{{Y:VOL}}" r="7"/><text class="lab" x="{{X:VOL}}" y="{{Y:VOL}}" dx="12" dy="8">VOL</text><text class="sub" x="{{X:VOL}}" y="{{Y:VOL}}" dx="12" dy="26">Chutes Voltaire</text></g>
+        <g><circle class="pin" cx="{{X:SAÜL}}" cy="{{Y:SAÜL}}" r="8"/><text class="lab" x="{{X:SAÜL}}" y="{{Y:SAÜL}}" dx="14" dy="8">SAÜL</text><text class="sub" x="{{X:SAÜL}}" y="{{Y:SAÜL}}" dx="14" dy="26">Au cœur de la forêt</text></g>
+        <g><circle class="pin" cx="{{X:CMT}}" cy="{{Y:CMT}}" r="7"/><text class="lab" x="{{X:CMT}}" y="{{Y:CMT}}" dx="-62" dy="10">CMT</text></g>
+        <g><circle class="pin" cx="{{X:CAC}}" cy="{{Y:CAC}}" r="7"/><text class="lab" x="{{X:CAC}}" y="{{Y:CAC}}" dx="-58" dy="14">CAC</text></g>
+        <g><circle class="pin" cx="{{X:AWA}}" cy="{{Y:AWA}}" r="7"/><text class="lab" x="{{X:AWA}}" y="{{Y:AWA}}" dx="14" dy="14">AWA</text></g>
+        <g><circle class="pin home" cx="{{X:CAY}}" cy="{{Y:CAY}}" r="10"/><text class="lab" x="{{X:CAY}}" y="{{Y:CAY}}" dx="16" dy="2">CAY</text><text class="sub" x="{{X:CAY}}" y="{{Y:CAY}}" dx="16" dy="20">Cayenne</text></g>
+      </svg>
+      <div class="pop" aria-label="Destination sélectionnée : Kaw">
+        <div class="t-route"><span class="code">CAY</span><span class="dash"></span><span class="code">KAW</span></div>
+        <b>Une nuit sur un lodge flottant, au cœur des marais</b>
+        <p class="t-rate"><span class="st" role="img" aria-label="Note 4,7 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star_half</i></span><b style="display:inline;margin:0">4,7</b>· 3 avis</p>
+        <div class="row"><span class="t-price">dès <b style="display:inline;margin:0">95 €</b></span><a class="btn btn-o" href="#">Réserver</a></div>
+      </div>
+    </div>
+  </div>
+</section>

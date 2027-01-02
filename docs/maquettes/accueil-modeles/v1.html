@@ -1,0 +1,76 @@
+<style>
+/* Modèle 1 : plein cadre */
+.v1-hero{position:relative;background:#fff;padding:0}
+.v1-photo{height:min(76vh,700px);min-height:520px;overflow:hidden}
+.v1-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.v1-hero .wrap{position:relative}
+.v1-card{position:relative;margin-top:-220px;background:#fff;border-radius:var(--r-lg);padding:40px 44px 36px;max-width:760px;box-shadow:0 30px 60px -30px rgba(16,26,44,.45)}
+.v1-card h1{font-size:clamp(40px,4.6vw,64px);font-weight:700;color:var(--encre)}
+.v1-card h1 em{font-style:normal;color:var(--orange)}
+.v1-card .lead{font-size:20px;color:#3B4456;margin:14px 0 24px;max-width:48ch}
+.v1-card .search{box-shadow:none;border:1.5px solid var(--ligne)}
+.v1-card .quick a{color:var(--encre);border-color:var(--ligne)}
+.v1-card .quick a:hover{background:var(--brume);border-color:var(--bleu)}
+.v1-card .hero-note{color:#3B4456}
+.v1-card .hero-note a{color:var(--bleu)}
+.v1-cap{position:absolute;right:40px;top:-210px;max-width:300px;background:#fff;border-radius:var(--r-sm);padding:10px 14px;font-size:14px;color:#3B4456;display:flex;gap:8px;align-items:center}
+.v1-cap .ico{color:var(--orange);font-size:20px}
+.v1-after{background:#fff;height:64px}
+.film{padding-block:96px 0}
+.film-strip{list-style:none;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.film-strip a{display:block;text-decoration:none;position:relative}
+.film-strip .ph{border-radius:var(--r-md);overflow:hidden;aspect-ratio:3/4.4}
+.film-strip img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.film-strip a:hover img{transform:scale(1.05)}
+.film-strip .code{display:block;font-size:30px;margin-top:12px;color:var(--encre)}
+.film-strip small{display:block;font-size:15px;color:var(--gris);line-height:1.3;margin-top:4px}
+@media (max-width:1024px){.film-strip{grid-template-columns:repeat(3,1fr)}.v1-cap{display:none}}
+@media (max-width:640px){
+  .v1-photo{height:58vh;min-height:360px}
+  .v1-card{margin:-90px -8px 0;padding:24px 20px;border-radius:var(--r-md)}
+  .v1-card h1{font-size:36px}
+  .v1-card .lead{font-size:17px}
+  .film{padding-block:64px 0}
+  .film-strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 8px;gap:12px;scrollbar-width:none}
+  .film-strip li{flex:0 0 62%;scroll-snap-align:start}
+}
+</style>
+<section class="v1-hero" aria-labelledby="h1">
+  <div class="v1-photo"><img src="../blog/photos/rando.jpg" alt="La forêt tropicale descend jusqu'à l'océan, un îlet au large"></div>
+  <div class="v1-bg">
+    <div class="wrap">
+      <p class="v1-cap"><span class="ico" aria-hidden="true">location_on</span>Forêt et océan, depuis un sentier du littoral guyanais</p>
+      <div class="v1-card">
+        <h1 id="h1">Entre fleuve, forêt et océan, <em>la Guyane t'attend.</em></h1>
+        <p class="lead">Toutes les aventures de Guyane, testées et approuvées par l'équipe, à réserver au même endroit.</p>
+        <form class="search" role="search" onsubmit="return false">
+          <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
+          <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
+          <div class="field"><label for="p">Voyageurs</label><input id="p" placeholder="2 personnes"></div>
+          <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
+        </form>
+        <ul class="quick" aria-label="Accès rapides">
+          <li><a href="#departs"><span class="ico" aria-hidden="true">event_available</span>Ce week-end</a></li>
+          <li><a href="#nuits"><span class="ico" aria-hidden="true">bedtime</span>Nuits insolites</a></li>
+          <li><a href="#"><span class="ico" aria-hidden="true">group</span>En famille</a></li>
+          <li><a href="#"><span class="ico" aria-hidden="true">sell</span>Moins de 40 €</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="v1-after"></div>
+</section>
+<!--SIG-->
+<section class="film" aria-labelledby="h-film">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="h-film">Six images, six départs</h2><p>Ce qu'on a vu, là où tu peux aller.</p></div></div>
+    <ul class="film-strip">
+      <li><a href="#"><div class="ph"><img src="../accueil/assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw"></div><span class="code">KAW</span><small>Le marais au coucher du soleil</small></a></li>
+      <li><a href="#"><div class="ph"><img src="../fiche-activite/photos/s7.jpg" alt="Un bâtiment du bagne sous les cocotiers, île Royale"></div><span class="code">SALUT</span><small>Le bagne et ses cocotiers</small></a></li>
+      <li><a href="#"><div class="ph"><img src="../accueil/assets/photos/voltaire.jpg" alt="Les chutes Voltaire vues du ciel"></div><span class="code">VOL</span><small>Les chutes, au cœur de la forêt</small></a></li>
+      <li><a href="#"><div class="ph"><img src="../blog/photos/tortue.jpg" alt="Une tortue marine sur une plage"></div><span class="code">AWA</span><small>Les tortues marines, d'avril à juillet</small></a></li>
+      <li><a href="#"><div class="ph"><img src="../accueil/assets/photos/cacao.jpg" alt="Le marché du dimanche à Cacao"></div><span class="code">CAC</span><small>Le marché hmong du dimanche</small></a></li>
+      <li><a href="#"><div class="ph"><img src="../blog/photos/fusee.jpg" alt="Une fusée s'élève dans le ciel de Kourou"></div><span class="code">KOU</span><small>Un lancement, depuis la côte</small></a></li>
+    </ul>
+  </div>
+</section>

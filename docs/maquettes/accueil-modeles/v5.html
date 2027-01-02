@@ -1,0 +1,88 @@
+<style>
+/* Modèle 5 : le carnet de voyage */
+.v5-hero{background:var(--bleu);color:#fff;padding:0;position:relative;z-index:1}
+.v5-hero .wrap{padding-block:56px 0}
+.v5-kicker{display:flex;align-items:center;gap:14px;font:600 14px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#B7C2D3}
+.v5-kicker .code{font-size:22px;color:var(--orange);letter-spacing:.02em}
+.v5-hero h1{font-size:clamp(48px,6.4vw,96px);font-weight:700;line-height:.98;margin:18px 0 0;max-width:13ch}
+.v5-hero h1 em{font-style:normal;color:var(--orange)}
+.v5-row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-top:28px}
+.v5-row .lead{font-size:20px;color:#D8DFEA;max-width:46ch}
+.v5-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:44px;transform:translateY(60px)}
+.v5-strip figure{margin:0}
+.v5-strip .ph{border-radius:var(--r-md);overflow:hidden;aspect-ratio:3/4}
+.v5-strip figure:nth-child(even) .ph{aspect-ratio:3/3.5;margin-top:40px}
+.v5-strip img{width:100%;height:100%;object-fit:cover;display:block}
+.v5-hero + .v5-pad{height:60px;background:#fff}
+.semaine{padding-block:110px 0}
+.jours{list-style:none;padding:0;position:relative;display:grid;gap:0}
+.jours::before{content:"";position:absolute;left:83px;top:10px;bottom:10px;border-left:2px dashed var(--orange)}
+.jour{display:grid;grid-template-columns:70px 28px 1fr 330px;gap:0 22px;align-items:start;padding:26px 0;border-bottom:1px solid var(--ligne)}
+.jour:last-child{border-bottom:0}
+.jour .j{font-family:Anton,sans-serif;font-size:40px;line-height:1;color:var(--encre);text-align:right}
+.jour .j small{display:block;font:600 11px Outfit,sans-serif;letter-spacing:.16em;color:var(--gris);text-transform:uppercase;margin-bottom:4px}
+.jour .dot{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--orange);margin:12px 0 0 6px;position:relative;z-index:1}
+.jour .txt .t-route{max-width:300px;margin-bottom:6px}
+.jour .txt .t-route .code{font-size:24px}
+.jour h3{font-size:24px;font-weight:700;letter-spacing:-.02em;margin-bottom:6px}
+.jour .txt p{color:#3B4456;font-size:17px;max-width:52ch}
+.jour .txt .t-rate{margin-top:10px}
+.jour .txt .act{display:flex;gap:16px;align-items:center;margin-top:14px}
+.jour .txt .act .btn{padding:9px 18px;font-size:15px}
+.jour .ph{border-radius:var(--r-md);overflow:hidden;aspect-ratio:4/3}
+.jour .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.semaine-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--brume);border-radius:var(--r-lg);padding:26px 30px;margin-top:28px}
+.semaine-foot b{font:700 22px Outfit,sans-serif}
+.semaine-foot p{color:#3B4456}
+@media (max-width:1024px){.jour{grid-template-columns:60px 28px 1fr}.jour .ph{grid-column:3;margin-top:14px;max-width:420px}.jours::before{left:73px}.v5-row{grid-template-columns:1fr;gap:20px}}
+@media (max-width:640px){
+  .v5-hero .wrap{padding-block:32px 0}
+  .v5-hero h1{font-size:46px}.v5-row .lead{font-size:17px}
+  .v5-strip{grid-template-columns:repeat(3,1fr);gap:8px;transform:translateY(40px)}
+  .v5-strip figure:nth-child(n+4){display:none}
+  .v5-strip figure:nth-child(even) .ph{margin-top:24px}
+  .v5-hero + .v5-pad{height:40px}
+  .semaine{padding-block:80px 0}
+  .jour{grid-template-columns:44px 22px 1fr;gap:0 10px}
+  .jours::before{left:54px}
+  .jour .j{font-size:30px}
+  .jour .dot{margin-left:3px}
+  .jour h3{font-size:20px}.jour .txt p{font-size:16px}
+  .semaine-foot{flex-direction:column;align-items:flex-start}
+}
+</style>
+<section class="v5-hero" aria-labelledby="h1">
+  <div class="wrap">
+    <p class="v5-kicker"><span class="code">973</span>Le guide de ceux qui veulent découvrir la Guyane</p>
+    <h1 id="h1">Une semaine, <em>mille façons</em> de la vivre.</h1>
+    <div class="v5-row">
+      <p class="lead">Toutes les aventures de Guyane, testées et approuvées par l'équipe, à réserver au même endroit. Voici par exemple la semaine qu'on te conseille.</p>
+      <form class="search" role="search" onsubmit="return false">
+        <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
+        <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
+      </form>
+    </div>
+    <div class="v5-strip" aria-hidden="true">
+      <figure><div class="ph"><img src="../fiche-activite/photos/s5.jpg" alt=""></div></figure>
+      <figure><div class="ph"><img src="../accueil/assets/photos/comte2.jpg" alt=""></div></figure>
+      <figure><div class="ph"><img src="../accueil/assets/photos/kaw.jpg" alt=""></div></figure>
+      <figure><div class="ph"><img src="../accueil/assets/photos/yiyi.jpg" alt=""></div></figure>
+      <figure><div class="ph"><img src="../accueil/assets/photos/cacao.jpg" alt=""></div></figure>
+    </div>
+  </div>
+</section>
+<div class="v5-pad"></div>
+<!--SIG-->
+<section class="semaine" aria-labelledby="h-sem">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="h-sem">Ta semaine en Guyane</h2><p>Cinq jours, cinq décors. Chaque étape se réserve seule, dans l'ordre que tu veux.</p></div></div>
+    <ol class="jours">
+      <li class="jour"><span class="j"><small>Jour</small>1</span><span class="dot"></span><div class="txt"><div class="t-route"><span class="code">KOU</span><span class="dash"></span><span class="code">SALUT</span></div><h3>Les îles du Salut, entre bagne et lagon</h3><p>Départ en catamaran depuis Kourou, baignade et visite de l'île Royale.</p><p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 5 avis</p><div class="act"><span class="t-price">dès <b>39 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div><div class="ph"><img src="../fiche-activite/photos/s7.jpg" alt="Un bâtiment du bagne sous les cocotiers, île Royale"></div></li>
+      <li class="jour"><span class="j"><small>Jour</small>2</span><span class="dot"></span><div class="txt"><div class="t-route"><span class="code">ROU</span><span class="dash"></span><span class="code">CMT</span></div><h3>La Comté en pirogue, au cœur de la forêt</h3><p>On remonte la rivière depuis le débarcadère de Roura.</p><p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 2 avis</p><div class="act"><span class="t-price">dès <b>89 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div><div class="ph"><img src="../accueil/assets/photos/comte2.jpg" alt="Une pirogue sur la rivière de la Comté"></div></li>
+      <li class="jour"><span class="j"><small>Jour</small>3</span><span class="dot"></span><div class="txt"><div class="t-route"><span class="code">CAY</span><span class="dash"></span><span class="code">KAW</span></div><h3>Une nuit sur un lodge flottant</h3><p>Le marais de Kaw au coucher du soleil, puis une sortie de nuit sur l'eau.</p><p class="t-rate"><span class="st" role="img" aria-label="Note 4,7 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star_half</i></span><b>4,7</b>· 3 avis</p><div class="act"><span class="t-price">dès <b>95 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div><div class="ph"><img src="../accueil/assets/photos/kaw.jpg" alt="Coucher de soleil sur les marais de Kaw"></div></li>
+      <li class="jour"><span class="j"><small>Jour</small>4</span><span class="dot"></span><div class="txt"><div class="t-route"><span class="code">SIN</span><span class="dash"></span><span class="code">YIYI</span></div><h3>Les pripris de Yiyi en kayak</h3><p>Rendez-vous à 9 h 30 à Sinnamary, six heures sur un marais classé Ramsar.</p><p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 1 avis</p><div class="act"><span class="t-price">dès <b>73 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div><div class="ph"><img src="../accueil/assets/photos/yiyi.jpg" alt="Les pripris de Yiyi vus du ciel"></div></li>
+      <li class="jour"><span class="j"><small>Jour</small>5</span><span class="dot"></span><div class="txt"><div class="t-route"><span class="code">KOU</span><span class="dash"></span><span class="code">WAPA</span></div><h3>Le Wapa Lodge, une nuit en pleine forêt</h3><p>Un carbet sur la rivière pour finir la semaine loin de tout.</p><p class="t-rate"><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><b>5,0</b>· 4 avis</p><div class="act"><span class="t-price">dès <b>196 €</b></span><a class="btn btn-o" href="#">Réserver</a></div></div><div class="ph"><img src="../accueil/assets/photos/wapa.jpg" alt="Le carbet du Wapa Lodge éclairé le soir"></div></li>
+    </ol>
+    <div class="semaine-foot"><div><b>Tu veux qu'on t'organise la semaine ?</b><p>Dis-nous tes dates, on te propose un programme et on réserve pour toi.</p></div><a class="btn btn-o" href="#date">Demander un programme</a></div>
+  </div>
+</section>

@@ -1,0 +1,84 @@
+<style>
+/* Modèle 2 : tableau des départs */
+.v2-hero{background:var(--bleu);color:#fff;position:relative;padding:0}
+.v2-hero .wrap{position:relative;padding-block:56px 72px}
+.v2-top{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end;margin-bottom:36px}
+.v2-top h1{font-size:clamp(44px,5vw,72px);font-weight:700}
+.v2-top h1 em{font-style:normal;color:var(--orange)}
+.v2-top .lead{font-size:20px;color:#D8DFEA;max-width:44ch}
+.board2{background:var(--encre);border-radius:var(--r-lg);padding:26px 30px 14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.b2-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.b2-head b{font-family:Outfit,sans-serif;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+.b2-head span{font-family:Outfit,sans-serif;font-size:14px;color:#9FB0CC;letter-spacing:.08em}
+.b2-cols,.b2-row{display:grid;grid-template-columns:120px 190px 1fr 170px 150px 190px;gap:18px;align-items:center}
+.b2-cols{font-family:Outfit,sans-serif;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#7E889A;padding:10px 0}
+.b2-row{padding:16px 0;border-top:1px solid #24324D;position:relative}
+.b2-row:hover{background:linear-gradient(90deg,transparent,#15223A 10%,#15223A 90%,transparent)}
+.b2-time{font-family:Anton,sans-serif;font-size:34px;color:var(--orange);line-height:1}
+.b2-dest .code{font-size:30px;color:#fff;display:block}
+.b2-dest small{font-size:13px;color:#9FB0CC}
+.b2-act a{font-family:Outfit,sans-serif;font-weight:600;font-size:18px;color:#fff;text-decoration:none;line-height:1.25}
+.b2-act a::after{content:"";position:absolute;inset:0}
+.b2-act .st{margin-top:4px}
+.b2-act .st i{font-size:14px}
+.b2-act small{font-size:13px;color:#9FB0CC;margin-left:6px}
+.b2-gate{font-size:16px;color:#D5DCE8}
+.b2-stat{font-family:Outfit,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#9FB0CC}
+.b2-stat.on{color:var(--orange)}
+.b2-stat.on::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--orange);margin-right:8px;vertical-align:1px}
+.b2-buy{display:flex;align-items:center;justify-content:flex-end;gap:14px}
+.b2-buy span{font-size:14px;color:#9FB0CC}.b2-buy b{font-family:Outfit,sans-serif;color:#fff;font-size:18px}
+.b2-buy .btn{padding:9px 18px;font-size:15px;position:relative;z-index:1}
+.v2-search{display:flex;gap:18px;align-items:center;margin-top:28px;flex-wrap:wrap}
+.v2-search .search{flex:1;max-width:720px}
+.v2-search .hero-note{margin:0}
+@media (max-width:1180px){.b2-cols{display:none}.b2-row{grid-template-columns:90px 1fr auto;grid-template-areas:"t d b" "t a b";gap:4px 16px}.b2-time{grid-area:t}.b2-dest{grid-area:d}.b2-act{grid-area:a}.b2-gate,.b2-stat{display:none}.b2-buy{grid-area:b}.b2-dest .code{display:inline;margin-right:8px}}
+@media (max-width:1024px){.v2-top{grid-template-columns:1fr;gap:16px}}
+@media (max-width:640px){
+  .v2-trio{grid-template-columns:1fr 1fr!important}.v2-trio a:first-child{grid-column:1/-1}
+  .v2-hero .wrap{padding-block:36px 48px}
+  .v2-top h1{font-size:40px}.v2-top .lead{font-size:17px}
+  .board2{padding:18px 16px 6px;margin-inline:-6px;border-radius:var(--r-md)}
+  .b2-head span{display:none}
+  .b2-row{grid-template-columns:64px 1fr;grid-template-areas:"t d" "t a" "t b"}
+  .b2-time{font-size:26px}.b2-dest .code{font-size:24px}
+  .b2-act a{font-size:16px}
+  .b2-buy{justify-content:space-between;margin-top:8px}
+  .v2-search .search{flex-direction:column;align-items:stretch;border-radius:var(--r-md)}
+}
+</style>
+<section class="v2-hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="v2-top">
+      <h1 id="h1">Ce week-end, <em>on part où ?</em></h1>
+      <p class="lead">Toutes les aventures de Guyane, testées et approuvées par l'équipe. Choisis ton départ sur le tableau, on s'occupe du reste.</p>
+    </div>
+    <div class="board2" role="table" aria-label="Prochains départs">
+      <div class="b2-head"><b>Prochains départs</b><span>Guyane · 973</span></div>
+      <div class="b2-cols" role="row"><span>Embarq.</span><span>Destination</span><span>Départ</span><span>Porte</span><span>Statut</span><span></span></div>
+      <div class="b2-row" role="row"><span class="b2-time">07:30</span><span class="b2-dest"><span class="code">SALUT</span><small>Îles du Salut</small></span><span class="b2-act"><a href="#">Une journée entre bagne et lagon</a><br><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><small>5,0 · 5 avis</small></span><span class="b2-gate">Kourou</span><span class="b2-stat on">Embarquement</span><span class="b2-buy"><span>dès <b>39 €</b></span><a class="btn btn-o" href="#">Réserver</a></span></div>
+      <div class="b2-row" role="row"><span class="b2-time">09:30</span><span class="b2-dest"><span class="code">YIYI</span><small>Pripris de Yiyi</small></span><span class="b2-act"><a href="#">Le marais en kayak, site Ramsar</a><br><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><small>5,0 · 1 avis</small></span><span class="b2-gate">Sinnamary</span><span class="b2-stat">À l'heure</span><span class="b2-buy"><span>dès <b>73 €</b></span><a class="btn btn-o" href="#">Réserver</a></span></div>
+      <div class="b2-row" role="row"><span class="b2-time">09:30</span><span class="b2-dest"><span class="code">PTS</span><small>Petit-Saut</small></span><span class="b2-act"><a href="#">En kayak sur la forêt engloutie</a><br><span class="st" role="img" aria-label="Note 5,0 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star</i></span><small>5,0 · 1 avis</small></span><span class="b2-gate">Débarcadère</span><span class="b2-stat">À l'heure</span><span class="b2-buy"><span>dès <b>75 €</b></span><a class="btn btn-o" href="#">Réserver</a></span></div>
+      <div class="b2-row" role="row"><span class="b2-time">NUIT</span><span class="b2-dest"><span class="code">KAW</span><small>Marais de Kaw</small></span><span class="b2-act"><a href="#">Une nuit sur un lodge flottant</a><br><span class="st" role="img" aria-label="Note 4,7 sur 5"><i>star</i><i>star</i><i>star</i><i>star</i><i>star_half</i></span><small>4,7 · 3 avis</small></span><span class="b2-gate">Dégrad de Kaw</span><span class="b2-stat">À l'heure</span><span class="b2-buy"><span>dès <b>95 €</b></span><a class="btn btn-o" href="#">Réserver</a></span></div>
+    </div>
+    <div class="v2-search">
+      <form class="search" role="search" onsubmit="return false">
+        <div class="field"><label for="q">Où veux-tu partir ?</label><input id="q" placeholder="Kaw, Saül, îles du Salut…"></div>
+        <div class="field"><label for="d">Quand ?</label><input id="d" placeholder="Ce week-end"></div>
+        <button class="btn btn-o" type="submit"><span class="ico" aria-hidden="true">search</span>Chercher</button>
+      </form>
+      <p class="hero-note"><span class="ico" aria-hidden="true">edit_calendar</span>Pas de départ le jour où tu es libre ? <a href="#date">Propose ta date</a></p>
+    </div>
+  </div>
+</section>
+<!--SIG-->
+<section class="v2-photos" aria-label="La Guyane en photos" style="padding-block:96px 0">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Trois décors, un seul départ</h2><p>Le fleuve, la forêt et l'océan : la Guyane tient tout entière en une semaine.</p></div></div>
+    <div style="display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px" class="v2-trio">
+      <a href="#" style="display:block;text-decoration:none"><div style="border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/3.4"><img src="../accueil/assets/photos/comte2.jpg" alt="Une pirogue sur la rivière de la Comté" style="width:100%;height:100%;object-fit:cover;display:block"></div><p style="font-family:Outfit,sans-serif;font-weight:700;font-size:22px;margin-top:12px"><span class="code" style="color:var(--orange);font-size:26px;margin-right:10px">01</span>Le fleuve</p></a>
+      <a href="#" style="display:block;text-decoration:none"><div style="border-radius:var(--r-lg);overflow:hidden;aspect-ratio:3/4"><img src="../blog/photos/foret.jpg" alt="Sentier de forêt tropicale entre les lianes" style="width:100%;height:100%;object-fit:cover;display:block"></div><p style="font-family:Outfit,sans-serif;font-weight:700;font-size:22px;margin-top:12px"><span class="code" style="color:var(--orange);font-size:26px;margin-right:10px">02</span>La forêt</p></a>
+      <a href="#" style="display:block;text-decoration:none"><div style="border-radius:var(--r-lg);overflow:hidden;aspect-ratio:3/4"><img src="../fiche-activite/photos/s5.jpg" alt="Baignade dans le lagon des îles du Salut" style="width:100%;height:100%;object-fit:cover;display:block"></div><p style="font-family:Outfit,sans-serif;font-weight:700;font-size:22px;margin-top:12px"><span class="code" style="color:var(--orange);font-size:26px;margin-right:10px">03</span>L'océan</p></a>
+    </div>
+  </div>
+</section>
