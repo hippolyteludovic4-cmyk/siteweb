@@ -8,7 +8,7 @@ sym = re.search(r'<span class="t-sym">(<svg.*?</svg>)', base, re.S).group(1)
 W, H = (here/'map-path.txt').read_text().split('\n')[0].split()
 mpath = (here/'map-path.txt').read_text().split('\n')[1]
 places = json.loads((here/'map-places.json').read_text())
-nav = ['Plein cadre', 'Tableau des départs', 'La carte', 'Par envie', 'Le carnet de voyage']
+nav = ['Plein cadre', 'Tableau des départs', 'Photo et billet', 'Par envie', 'Le carnet de voyage']
 for i in range(1, 6):
     src = (here/f'v{i}.html').read_text()
     css = re.search(r'<style>(.*?)</style>', src, re.S).group(1)
